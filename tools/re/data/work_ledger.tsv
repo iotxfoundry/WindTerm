@@ -15476,7 +15476,7 @@
 005d4f50	49	FUN_005d4f50	todo	
 005d4f82	8	FUN_005d4f82	todo	
 005d4f8a	5	FUN_005d4f8a	todo	
-005d4f90	54	FUN_005d4f90	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
+005d4f90	54	FUN_005d4f90	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
 005d4fc6	1425	FUN_005d4fc6	todo	
 005d5588	229	ToolButton_vt14	real	
 005d5676	45	FUN_005d5676	todo	
@@ -18256,13 +18256,13 @@
 006c2dc6	1547	s_session_oneKey_6c2dc6	real	src/Widgets/Dialogs/OneKeySessionTree.h
 006c348e	729	s_session__windows_6c348e	todo	
 006c37b0	997	expectDialog_saveRows	real	
-006c3c0e	653	FUN_006c3c0e	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h
-006c3eb6	1223	s_terminal_expect_username_6c3eb6	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h
+006c3c0e	653	FUN_006c3c0e	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
+006c3eb6	1223	s_terminal_expect_username_6c3eb6	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
 006c441a	372	FUN_006c441a	todo	
 006c458e	53	FUN_006c458e	todo	
 006c45c4	429	FUN_006c45c4	real	
-006c4792	642	FUN_006c4792	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
-006c4a56	227	FUN_006c4a56	todo	
+006c4792	642	FUN_006c4792	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
+006c4a56	227	FUN_006c4a56	real	
 006c4b51	1038	view_handleRowAction	todo	
 006c4fa0	776	s_OneKeyPageSession_6c4fa0	real	src/Widgets/Dialogs/OneKeyDialogPages.h
 006c5300	639	FUN_006c5300	real	
@@ -18273,8 +18273,8 @@
 006c56dc	16	FUN_006c56dc	todo	
 006c56ec	23	FUN_006c56ec	todo	
 006c5703	23	FUN_006c5703	todo	
-006c571a	1	FUN_006c571a	todo	
-006c571b	42	FUN_006c571b	todo	
+006c571a	1	FUN_006c571a	ref	src/Widgets/Dialogs/OneKeyVariantEntry.cpp,src/Widgets/Dialogs/OneKeyVariantEntry.h
+006c571b	42	FUN_006c571b	ref	src/Widgets/Dialogs/OneKeyVariantEntry.cpp,src/Widgets/Dialogs/OneKeyVariantEntry.h
 006c5745	42	FUN_006c5745	todo	
 006c576f	40	FUN_006c576f	todo	
 006c5797	53	FUN_006c5797	todo	
@@ -18292,7 +18292,7 @@
 006c5a41	51	FUN_006c5a41	todo	
 006c5a74	19	ComboBoxDelegate_vt13	qtplumb	
 006c5a88	37	ComboBoxDelegate_vt14	qtplumb	
-006c5aad	231	FUN_006c5aad	todo	
+006c5aad	231	FUN_006c5aad	ref	src/Widgets/Dialogs/OneKeyVariantEntry.cpp,src/Widgets/Dialogs/OneKeyVariantEntry.h
 006c5b94	93	FUN_006c5b94	todo	
 006c5c00	102	FUN_006c5c00	todo	
 006c5c70	108	FUN_006c5c70	todo	
@@ -18307,7 +18307,7 @@
 006c62f0	82	FUN_006c62f0	todo	
 006c6342	68	TableItemDialog_dtor_deleting	todo	
 006c6386	43	qstring_equals_utf8	todo	
-006c63b1	135	FUN_006c63b1	todo	
+006c63b1	135	FUN_006c63b1	real	
 006c644c	1062	filterPane_connectSignals	todo	
 006c6880	1728	ssh_authTabBuild	todo	
 006c7080	254	FUN_006c7080	real	src/Widgets/Dialogs/TableItemDialogFace.cpp,src/Widgets/Dialogs/TableItemDialogFace.h
@@ -19887,7 +19887,7 @@
 007611f5	92	FUN_007611f5	todo	
 0076125a	1467	urls_expandFiles	todo	
 0076185e	209	FUN_0076185e	ref	src/Sessions/Transports/ProxySetup.h
-00761950	903	s_application_masterPassword_761950	todo	
+00761950	903	s_application_masterPassword_761950	ref	src/Widgets/Dialogs/OneKeyLockLeg.cpp
 00761d5c	404	s_application_proxyPassword_761d5c	todo	
 00761f36	387	s_application_proxyPassword_761f36	todo	
 007620f2	1203	SuperApplication_vt6	qtplumb	
