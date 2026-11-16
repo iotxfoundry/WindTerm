@@ -1096,6 +1096,7 @@
 005bce74	src/Widgets/Settings/SettingsPageFace.cpp
 005bce74	src/Widgets/Settings/SettingsPageFace.h
 005beeac	src/Widgets/Views/TextEdit.h
+005bf6ee	src/Sessions/Core/SessionMessageHtml.h
 005c0f4c	src/Widgets/Views/TextView.h
 005c3320	src/Widgets/Views/TextView.h
 005c3409	src/Widgets/Views/TextView.h
@@ -5789,6 +5790,7 @@
 008c5e88	src/Widgets/Panes/ViewBase.h
 008c5ecc	src/Widgets/Panes/ViewBase.h
 008c6cc2	src/Widgets/Panes/ViewBase.h
+008c6f48	src/Sessions/Core/SessionMessageHtml.h
 008c6f48	src/Widgets/Panes/ViewBase.h
 008c81e8	src/Widgets/Panes/ViewBase.h
 008c99b6	src/Windows/Kit/KitWindowFace.h

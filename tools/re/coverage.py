@@ -217,6 +217,15 @@ def corpus_entries():
     return e
 
 
+# 函数定义行的识别:两种形态都要认
+#   ① 成员:`Foo::bar(` / `Foo::~bar(`
+#   ② 自由:`bar(`(返回类型在前面)
+# 以前只认 ①,导致**所有自由函数**(例如 format_message_html 2878B)
+# 在账本里完全不可见 —— 账面被系统性低估。2026-11-16 修正。
+FUNC_HEAD = re.compile(
+    r'^[\w:<>,*&\s]*?(?:\b\w+::~?\w+|\b\w+)\s*\(')
+
+
 def defs_status():
     """→ (real, stub)。按函数定义分两档:
 
@@ -230,7 +239,7 @@ def defs_status():
         L = open(f, encoding='utf-8', errors='ignore').read().split('\n')
         i = 0
         while i < len(L):
-            if not re.match(r'^[\w:<>,*&\s]*?\b\w+::~?\w+\s*\(', L[i]):
+            if not FUNC_HEAD.match(L[i]):
                 i += 1
                 continue
             j, depth, seen = i, 0, False
@@ -238,9 +247,21 @@ def defs_status():
                 depth += L[j].count('{') - L[j].count('}')
                 if '{' in L[j]:
                     seen = True
+                if not seen and ';' in L[j]:
+                    # 形如 `static void f(void);` 的**声明**:在见到 `{` 之前
+                    # 就先见到 `;` ⇒ 这一行不是定义,立刻收手。
+                    # 少了这一条,声明会一路扫到**下一个**函数的 `{`,
+                    # 把那个真函数整个吞掉(本轮 format_message_html 2878B
+                    # 就是这么被漏计的)。
+                    break
                 if seen and depth == 0:
                     break
                 j += 1
+            if not seen:
+                # 只是声明或调用(无函数体)—— 必须跳过,否则会一路扫到文件尾,
+                # 生成一条巨大的假条目。放宽到自由函数后这条是必需的。
+                i += 1
+                continue
             body = '\n'.join(L[i:j + 1])
             nb = re.sub(r'//[^\n]*', '', body)
             nb = re.sub(r'/\*.*?\*/', '', nb, flags=re.S)

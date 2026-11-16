@@ -13323,13 +13323,13 @@
 005212fc	328	FUN_005212fc	todo	
 0052145e	260	FUN_0052145e	todo	
 0052157a	368	FUN_0052157a	todo	
-00521702	2297	session_defaultDir	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
+00521702	2297	session_defaultDir	real	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 00522056	9063	s_session_uuid_522056	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 00524570	572	FUN_00524570	todo	
 005247c5	55	FUN_005247c5	ref	src/Widgets/Bars/AddressBarFace.cpp,src/Widgets/Bars/AddressBarFace.h
 005247fc	52	FUN_005247fc	todo	
 00524830	44	FUN_00524830	todo	
-0052485c	165	AddressListModel_dtor	real	
+0052485c	165	AddressListModel_dtor	todo	
 00524902	178	AddressListModel_dtor_deleting	todo	
 005249c0	39	qt_byte_array_unref	todo	
 005249f0	39	qt_array_data_unref	todo	
@@ -13432,7 +13432,7 @@
 00533a16	177	FUN_00533a16	todo	
 00533ac8	136	FUN_00533ac8	todo	
 00533b50	199	FUN_00533b50	todo	
-00533c18	130	TriggerActionEditPanel_vt6	qtplumb	
+00533c18	130	TriggerActionEditPanel_vt6	real	
 00533ca0	108	FUN_00533ca0	todo	
 00533d10	111	FUN_00533d10	todo	
 00533d80	102	FUN_00533d80	todo	
@@ -13476,7 +13476,7 @@
 005359b6	76	FUN_005359b6	todo	
 00535a02	108	FUN_00535a02	todo	
 00535a76	79	FUN_00535a76	ref	src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h
-00535ace	54	CheckListPanel_vt6	qtplumb	
+00535ace	54	CheckListPanel_vt6	real	
 00535b10	111	FUN_00535b10	todo	
 00535b80	102	FUN_00535b80	todo	
 00535bf0	59	FUN_00535bf0	todo	
@@ -13533,7 +13533,7 @@
 0053f14e	901	script_callItemDecorator	todo	
 0053f552	1379	FUN_0053f552	todo	
 0053fab6	325	FUN_0053fab6	todo	
-0053fbfc	51	CommandPalette_dtor	real	
+0053fbfc	51	CommandPalette_dtor	todo	
 0053fc2f	6	FUN_0053fc2f	todo	
 0053fc36	23	CommandPalette_dtor_deleting	todo	
 0053fc4d	6	FUN_0053fc4d	todo	
@@ -13542,7 +13542,7 @@
 0053feaa	756	FUN_0053feaa	todo	
 005401d6	527	FUN_005401d6	ref	src/Widgets/Controls/CommandPaletteFace.cpp,src/Widgets/Controls/CommandPaletteFace.h
 005403f6	241	s_CommandPalette_5403f6	todo	
-00540500	51	CommandPalette_vt6	qtplumb	
+00540500	51	CommandPalette_vt6	real	
 00540534	508	FUN_00540534	todo	
 00540770	1914	script_eventJS	todo	
 00540f82	678	FUN_00540f82	todo	
@@ -13770,7 +13770,7 @@
 00551d86	145	FUN_00551d86	todo	
 00551e18	6	VBoxLayout_vt15	qtplumb	
 00551e1e	6	FUN_00551e1e	todo	
-00551e24	29	VBoxLayout_dtor	todo	
+00551e24	29	VBoxLayout_dtor	real	
 00551e41	33	FUN_00551e41	todo	
 00551e62	47	VBoxLayout_dtor_deleting	todo	
 00551e91	51	FUN_00551e91	todo	
@@ -13841,7 +13841,7 @@
 00556570	29	FUN_00556570	ref	src/Widgets/Bars/HighlightTextBarFace.cpp,src/Widgets/Bars/HighlightTextBarFace.h
 00556590	124	FUN_00556590	todo	
 0055660c	496	FUN_0055660c	todo	
-0055682e	112	FontComboBox_dtor	real	
+0055682e	112	FontComboBox_dtor	todo	
 0055689e	6	FUN_0055689e	todo	
 005568a4	23	FontComboBox_dtor_deleting	todo	
 005568bb	6	FUN_005568bb	todo	
@@ -13894,7 +13894,7 @@
 0055afb3	145	FUN_0055afb3	todo	
 0055b044	1597	tabbar_updateIcon	todo	
 0055b72b	255	FUN_0055b72b	todo	
-0055b83a	858	HighlightTextBar_vt6	qtplumb	
+0055b83a	858	HighlightTextBar_vt6	real	
 0055bbce	41	FUN_0055bbce	ref	src/Actions/ActionRegistryFace.cpp,src/Actions/ActionRegistryFace.h,src/Windows/Kit/KitBar.cpp
 0055bbf8	360	FUN_0055bbf8	todo	
 0055bd60	423	FUN_0055bd60	todo	
@@ -13945,7 +13945,7 @@
 0055e3a0	55	FUN_0055e3a0	todo	
 0055e3e0	819	FUN_0055e3e0	todo	
 0055e736	373	s_ListWidget_55e736	todo	
-0055e8ce	677	ListWidget_dtor	real	src/Widgets/Controls/ListWidgetFace.h
+0055e8ce	677	ListWidget_dtor	ref	src/Widgets/Controls/ListWidgetFace.h
 0055eb73	9	FUN_0055eb73	todo	
 0055eb7c	23	ListWidget_dtor_deleting	todo	
 0055eb93	6	FUN_0055eb93	todo	
@@ -14017,7 +14017,7 @@
 005631dc	63	FUN_005631dc	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 0056321c	63	FUN_0056321c	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 0056325c	1268	s_king__visible_56325c	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
-0056376e	90	FUN_0056376e	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
+0056376e	90	FUN_0056376e	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 005637d0	1488	editor_lines_dedup	todo	
 00563df0	102	FUN_00563df0	todo	
 00563e60	41	FUN_00563e60	todo	
@@ -14045,7 +14045,7 @@
 00565919	65	FUN_00565919	todo	
 0056595a	121	FUN_0056595a	todo	
 005659d4	513	overlay_makeBusyWidget	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
-00565c0e	202	SlipButton_dtor	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
+00565c0e	202	SlipButton_dtor	ref	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
 00565cd8	9	FUN_00565cd8	todo	
 00565ce2	23	SlipButton_dtor_deleting	todo	
 00565cf9	6	FUN_00565cf9	todo	
@@ -14054,7 +14054,7 @@
 00565dc0	359	FUN_00565dc0	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
 00565f28	18	FUN_00565f28	todo	
 00565f3a	42	FUN_00565f3a	ref	src/Actions/SlipButtonFace.cpp
-00565f64	350	SlipButton_vt14	ref	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
+00565f64	350	SlipButton_vt14	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
 005660d6	5	SlipButton_vt15	ref	src/Actions/SlipButtonFace.cpp
 005660dc	443	FUN_005660dc	todo	
 005662a0	386	FUN_005662a0	todo	
@@ -14265,7 +14265,7 @@
 0057ceac	41	FileSystemSortFilterProxyModel_dtor	todo	
 0057ced6	54	FileSystemSortFilterProxyModel_dtor_deleting	todo	
 0057cf0c	135	FUN_0057cf0c	todo	
-0057cfa0	33	FileSystemItem_vt2	qtplumb	
+0057cfa0	33	FileSystemItem_vt2	real	
 0057cfc1	121	FUN_0057cfc1	todo	
 0057d040	86	urllist_dispose	todo	
 0057d096	257	FUN_0057d096	todo	
@@ -14291,7 +14291,7 @@
 0057eb02	9	FUN_0057eb02	ref	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
 0057eb0c	200	FUN_0057eb0c	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h,src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
 0057ebf0	102	FUN_0057ebf0	todo	
-0057ec60	284	FUN_0057ec60	ref	src/Widgets/Controls/HtmlListFace.cpp
+0057ec60	284	FUN_0057ec60	real	src/Widgets/Controls/HtmlListFace.cpp
 0057ed96	1516	HtmlDelegate_vt13	qtplumb	
 0057f3e6	5	FUN_0057f3e6	todo	
 0057f3ec	2951	HtmlDelegate_vt12	qtplumb	
@@ -14328,7 +14328,7 @@
 00582940	187	HtmlList_vt14	qtplumb	
 00582a00	46	FUN_00582a00	todo	
 00582a2e	556	FUN_00582a2e	todo	
-00582c72	718	ListView_dtor	real	src/Widgets/Controls/ListViewFace.h
+00582c72	718	ListView_dtor	ref	src/Widgets/Controls/ListViewFace.h
 00582f40	9	FUN_00582f40	todo	
 00582f4a	23	ListView_dtor_deleting	todo	
 00582f61	6	FUN_00582f61	todo	
@@ -14337,7 +14337,7 @@
 005830a8	9	FUN_005830a8	todo	
 005830b2	14	ListView_vt15	qtplumb	
 005830c0	52	FUN_005830c0	todo	
-005830f4	49	FUN_005830f4	ref	src/Widgets/Controls/CompleterFace.cpp
+005830f4	49	FUN_005830f4	real	src/Widgets/Controls/CompleterFace.cpp
 00583126	16	FUN_00583126	ref	src/Widgets/Controls/CompleterFace.cpp
 00583136	5	FUN_00583136	todo	
 0058313c	1346	FUN_0058313c	todo	
@@ -14472,7 +14472,7 @@
 0058c9de	121	FUN_0058c9de	todo	
 0058ca60	47	FUN_0058ca60	todo	
 0058ca90	65	FUN_0058ca90	todo	
-0058cad2	437	CategoryTree_vt6	qtplumb	
+0058cad2	437	CategoryTree_vt6	real	
 0058cc98	61	FUN_0058cc98	todo	
 0058ccd6	295	FUN_0058ccd6	todo	
 0058ce06	253	FUN_0058ce06	todo	
@@ -14488,7 +14488,7 @@
 0058d562	106	FUN_0058d562	todo	
 0058d5dc	60	FUN_0058d5dc	todo	
 0058d620	24	FUN_0058d620	todo	
-0058d638	105	SideSeparator_vt14	qtplumb	
+0058d638	105	SideSeparator_vt14	real	
 0058d6aa	124	FUN_0058d6aa	todo	
 0058d736	165	boxlayout_insertRtlAware	todo	
 0058d7dc	51	FUN_0058d7dc	todo	
@@ -14623,7 +14623,7 @@
 005a1876	563	FUN_005a1876	todo	
 005a1ac2	150	FUN_005a1ac2	todo	
 005a1b58	25	FUN_005a1b58	todo	
-005a1b72	19	ProxyStyle_dtor	todo	
+005a1b72	19	ProxyStyle_dtor	real	
 005a1b86	37	ProxyStyle_dtor_deleting	todo	
 005a1bac	71	FUN_005a1bac	todo	
 005a1c00	42	Splitter::Splitter(QWidget*)	todo	
@@ -14784,7 +14784,7 @@
 005abbd0	9	FUN_005abbd0	ref	src/Widgets/Controls/TabGroup.h,src/Windows/Kit/KitDockFace.cpp,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h
 005abbda	9	FUN_005abbda	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Widgets/Controls/TabGroup.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h,src/Windows/Mux/MuxWindow.cpp
 005abbe4	255	FUN_005abbe4	todo	
-005abce4	301	FUN_005abce4	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+005abce4	301	FUN_005abce4	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 005abe12	9	FUN_005abe12	ref	src/Widgets/Controls/TabGroup.cpp
 005abe1c	237	FUN_005abe1c	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 005abf12	22	FUN_005abf12	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxWindow.cpp
@@ -15262,7 +15262,7 @@
 005bf485	25	FUN_005bf485	todo	
 005bf49e	221	FUN_005bf49e	todo	
 005bf58c	355	FUN_005bf58c	todo	
-005bf6ee	115	FUN_005bf6ee	todo	
+005bf6ee	115	FUN_005bf6ee	ref	src/Sessions/Core/SessionMessageHtml.h
 005bf76a	109	FUN_005bf76a	todo	
 005bf7e0	275	FUN_005bf7e0	todo	
 005bf8fc	209	FUN_005bf8fc	todo	
@@ -15364,7 +15364,7 @@
 005c6ee6	200	FUN_005c6ee6	todo	
 005c6fae	408	FUN_005c6fae	ref	src/Widgets/Views/TextView.h
 005c7154	273	FUN_005c7154	todo	
-005c728e	2878	format_message_html	todo	
+005c728e	2878	format_message_html	real	
 005c7e84	411	FUN_005c7e84	todo	
 005c8030	35	FUN_005c8030	todo	
 005c8054	1661	s_text_unifyEolOnSave_5c8054	todo	
@@ -15472,7 +15472,7 @@
 005d4c71	261	FUN_005d4c71	todo	
 005d4d76	266	FUN_005d4d76	todo	
 005d4e80	50	FUN_005d4e80	todo	
-005d4eb2	141	FUN_005d4eb2	todo	
+005d4eb2	141	FUN_005d4eb2	real	
 005d4f50	49	FUN_005d4f50	todo	
 005d4f82	8	FUN_005d4f82	todo	
 005d4f8a	5	FUN_005d4f8a	todo	
@@ -15532,7 +15532,7 @@
 005d82ce	590	s_wind_variables_5d82ce	todo	
 005d8546	451	s_profile_config_5d8546	todo	
 005d8732	707	s_profiles_config_5d8732	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Editor/Config/ProfileLoader.h
-005d8a36	429	FUN_005d8a36	ref	src/App/StartupChain.cpp
+005d8a36	429	FUN_005d8a36	real	src/App/StartupChain.cpp
 005d8bfe	6	FUN_005d8bfe	ref	src/App/StateStore.h
 005d8c04	43	FUN_005d8c04	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 005d8c30	979	s_profiles_config_5d8c30	ref	src/Editor/Config/ProfileLoader.cpp,src/Editor/Config/ProfileLoader.h
@@ -15568,7 +15568,7 @@
 005dcda3	1120	FUN_005dcda3	todo	
 005dd203	306	FUN_005dd203	todo	
 005dd336	537	FUN_005dd336	todo	
-005dd560	236	FUN_005dd560	ref	src/App/StartupChain.cpp,src/App/StartupChain.h
+005dd560	236	FUN_005dd560	real	src/App/StartupChain.cpp,src/App/StartupChain.h
 005dd666	134	FUN_005dd666	todo	
 005dd6fc	250	FUN_005dd6fc	ref	src/App/StateStore.cpp,src/App/StateStore.h
 005dd80e	1	CGlobalConfig_dtor_deleting	todo	
@@ -15588,10 +15588,10 @@
 005de710	804	FUN_005de710	todo	
 005dea40	906	iconlist_splitHalf	todo	
 005dedee	687	FUN_005dedee	todo	
-005df09e	1006	iconCache_lookupEntry	ref	src/App/ThemeIcons.cpp,src/App/ThemeIcons.h
+005df09e	1006	iconCache_lookupEntry	real	src/App/ThemeIcons.cpp,src/App/ThemeIcons.h
 005df49f	304	FUN_005df49f	todo	
 005df5cf	586	FUN_005df5cf	todo	
-005df820	11	CKitConfig_dtor	todo	
+005df820	11	CKitConfig_dtor	real	
 005df82c	6	CEditorConfig_dtor_deleting	todo	
 005df832	124	FUN_005df832	todo	
 005df8ae	39	FUN_005df8ae	ref	src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.h
@@ -15776,7 +15776,7 @@
 005ecb46	44	FUN_005ecb46	todo	
 005ecb72	123	FUN_005ecb72	cleanup	
 005ecbf6	261	FUN_005ecbf6	todo	
-005ecd00	308	ForwardingCenter_dtor	real	
+005ecd00	308	ForwardingCenter_dtor	todo	
 005ece34	23	ForwardingCenter_dtor_deleting	todo	
 005ece4c	40	FUN_005ece4c	todo	
 005ece74	2937	FUN_005ece74	todo	
@@ -16282,7 +16282,7 @@
 0061588a	125	FUN_0061588a	todo	
 00615908	124	FUN_00615908	todo	
 00615984	331	FUN_00615984	todo	
-00615ad0	281	FUN_00615ad0	ref	src/Widgets/Dialogs/MsgBoxFace.cpp,src/Widgets/Dialogs/MsgBoxFace.h
+00615ad0	281	FUN_00615ad0	real	src/Widgets/Dialogs/MsgBoxFace.cpp,src/Widgets/Dialogs/MsgBoxFace.h
 00615c0a	103	FUN_00615c0a	todo	
 00615c79	127	FUN_00615c79	todo	
 00615d00	918	msgbox_buildRich	todo	
@@ -16290,8 +16290,8 @@
 006162a6	51	FUN_006162a6	todo	
 006162da	262	FUN_006162da	todo	
 006163e0	561	FUN_006163e0	todo	
-00616636	603	FUN_00616636	ref	src/Sessions/Transfers/Modem.cpp,src/Utility/Format.cpp,src/Utility/Format.h
-006168b6	526	FUN_006168b6	ref	src/Sessions/Transfers/Modem.cpp,src/Utility/Format.cpp,src/Utility/Format.h
+00616636	603	FUN_00616636	real	src/Sessions/Transfers/Modem.cpp,src/Utility/Format.cpp,src/Utility/Format.h
+006168b6	526	FUN_006168b6	real	src/Sessions/Transfers/Modem.cpp,src/Utility/Format.cpp,src/Utility/Format.h
 00616af6	54	FUN_00616af6	todo	
 00616b2c	471	FUN_00616b2c	todo	
 00616d52	187	FUN_00616d52	todo	
@@ -16377,7 +16377,7 @@
 00622724	1767	fsitem_mimeType	real	
 00622e74	4	FileSystemItem_dtor	todo	
 00622e78	621	FileSystemItem_qt_metacast	qtplumb	
-006230f0	596	FileSystemItem_metaObject	real	
+006230f0	596	FileSystemItem_metaObject	qtplumb	
 00623350	124	FUN_00623350	todo	
 006233cc	492	FUN_006233cc	todo	
 006235c0	87	FUN_006235c0	todo	
@@ -16534,13 +16534,13 @@
 00628588	123	FUN_00628588	todo	
 0062860c	144	ssh_errorToStruct	ref	src/Sessions/Transports/SshSession.cpp
 006286a4	95	FUN_006286a4	cleanup	
-0062870c	82	FUN_0062870c	ref	src/Sessions/Transports/SshSession.cpp
+0062870c	82	FUN_0062870c	real	src/Sessions/Transports/SshSession.cpp
 00628766	57	FUN_00628766	todo	
 006287a0	20	FUN_006287a0	todo	
 006287b4	22	FUN_006287b4	todo	
 006287ca	44	FUN_006287ca	todo	
 006287f6	264	FUN_006287f6	todo	
-00628906	90	FUN_00628906	ref	src/Sessions/Transports/SshSession.cpp
+00628906	90	FUN_00628906	real	src/Sessions/Transports/SshSession.cpp
 00628968	90	FUN_00628968	cleanup	
 006289ca	82	FUN_006289ca	cleanup	
 00628a24	95	FUN_00628a24	cleanup	
@@ -16610,7 +16610,7 @@
 0062cb90	514	FUN_0062cb90	todo	
 0062cd9a	55	FUN_0062cd9a	ref	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 0062cdd2	324	FUN_0062cdd2	todo	
-0062cf3c	85	AddressListModel_vt15	qtplumb	
+0062cf3c	85	AddressListModel_vt15	real	
 0062cf92	183	FUN_0062cf92	todo	
 0062d04a	67	FUN_0062d04a	todo	
 0062d08d	2616	FUN_0062d08d	todo	
@@ -16645,9 +16645,9 @@
 00634606	50	FUN_00634606	todo	
 00634638	924	logfile_openDated	todo	
 00634a20	596	LocalFileSystemItem_metaObject	qtplumb	
-00634c74	621	LocalFileSystemItem_qt_metacast	real	
+00634c74	621	LocalFileSystemItem_qt_metacast	qtplumb	
 00634ef0	694	FUN_00634ef0	todo	
-006351c0	596	SftpFileSystemItem_metaObject	real	
+006351c0	596	SftpFileSystemItem_metaObject	qtplumb	
 00635414	621	SftpFileSystemItem_qt_metacast	qtplumb	
 00635690	61	FUN_00635690	todo	
 006356ce	124	FUN_006356ce	todo	
@@ -16767,7 +16767,7 @@
 00641fd6	5	operator.delete	todo	
 00641fdc	5	operator.delete	todo	
 00641ff0	33	FUN_00641ff0	todo	
-00642020	33	LocalFolder_vt12	qtplumb	
+00642020	33	LocalFolder_vt12	real	
 00642042	418	FUN_00642042	todo	
 006421e4	323	qstring_to_stdstring	todo	
 0064233a	219	FUN_0064233a	todo	
@@ -16809,7 +16809,7 @@
 00643d36	11	FUN_00643d36	todo	
 00643d42	6	FUN_00643d42	todo	
 00643d48	71	FUN_00643d48	todo	
-00643d90	161	TreeModel_vt12	qtplumb	
+00643d90	161	TreeModel_vt12	real	
 00643e32	5	FUN_00643e32	ref	src/Editor/Engine/MarkersStore.h
 00643e38	135	TreeModel_vt13	real	
 00643ec0	45	TreeModel_vt15	qtplumb	
@@ -17024,7 +17024,7 @@
 0065c8c4	346	FUN_0065c8c4	todo	
 0065ca26	74	FUN_0065ca26	todo	
 0065ca80	587	FUN_0065ca80	ref	src/Sessions/Bridges/ProxyCommandSocket.cpp,src/Sessions/Bridges/ProxyCommandSocket.h
-0065ccfe	19	Process_dtor	stub	
+0065ccfe	19	Process_dtor	todo	
 0065cd12	37	Process_dtor_deleting	todo	
 0065cd40	69	FUN_0065cd40	ref	src/Sessions/Bridges/ProxyCommandSocket.cpp
 0065cd86	124	FUN_0065cd86	todo	
@@ -17072,7 +17072,7 @@
 006639de	766	FUN_006639de	todo	
 00663cfe	632	FUN_00663cfe	todo	
 00663f96	19	FUN_00663f96	todo	
-00663faa	39	SortFilterProxyModel_h663faa	qtplumb	
+00663faa	39	SortFilterProxyModel_h663faa	real	
 00663fd2	9	FUN_00663fd2	todo	
 00663fdb	764	FUN_00663fdb	todo	
 006642ef	114	FUN_006642ef	todo	
@@ -17087,7 +17087,7 @@
 0066586a	124	FUN_0066586a	todo	
 006658e6	98	FUN_006658e6	ref	src/Actions/ActionRegistryFace.cpp
 00665948	60	FUN_00665948	ref	src/Actions/ActionRegistryFace.cpp,src/Actions/ActionRegistryFace.h,src/App/StartupChain.cpp
-0066598c	902	action_registerDataType	ref	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
+0066598c	902	action_registerDataType	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
 00665d3e	68	FUN_00665d3e	todo	
 00665d8a	20	FUN_00665d8a	real	src/Actions/ActionFactory.cpp,src/Actions/ActionRegistryFace.h,src/Windows/Mux/MuxPane.cpp,src/Windows/Mux/MuxPane.h
 00665d9e	36	FUN_00665d9e	todo	
@@ -17096,10 +17096,10 @@
 00666de2	744	FUN_00666de2	ref	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
 00667102	7702	wind_actions_build	real	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h,src/Actions/ActionRegistryFace.cpp,src/App/StartupChain.cpp
 00668f28	18	FUN_00668f28	todo	
-00668f3a	305	FUN_00668f3a	ref	src/Actions/ActionFactory.cpp,src/Actions/ActionRegistryFace.h,src/Windows/Mux/MuxPane.h
-00669086	1739	js_actionState	ref	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h
-006697b2	2282	js_actionFire	ref	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h,src/Editor/Engine/SuperKeymap.cpp
-0066a116	49	FUN_0066a116	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+00668f3a	305	FUN_00668f3a	real	src/Actions/ActionFactory.cpp,src/Actions/ActionRegistryFace.h,src/Windows/Mux/MuxPane.h
+00669086	1739	js_actionState	real	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h
+006697b2	2282	js_actionFire	real	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h,src/Editor/Engine/SuperKeymap.cpp
+0066a116	49	FUN_0066a116	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 0066a148	103	FUN_0066a148	real	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h,src/Actions/ActionRegistryFace.cpp,src/Actions/ActionRegistryFace.h,src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h,src/Windows/Kit/KitBar.cpp
 0066a1b8	4162	actions_from_config_list	ref	src/Actions/ActionRegistryFace.cpp
 0066b36a	5	~QJSValue	todo	
@@ -17119,7 +17119,7 @@
 0066ba42	79	FUN_0066ba42	todo	
 0066ba92	176	FUN_0066ba92	cleanup	
 0066bb52	176	FUN_0066bb52	cleanup	
-0066bc12	176	FUN_0066bc12	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h
+0066bc12	176	FUN_0066bc12	real	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h
 0066bcd2	176	FUN_0066bcd2	ref	src/Editor/Engine/CodecMemo.cpp
 0066bd92	176	FUN_0066bd92	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h
 0066be52	176	FUN_0066be52	ref	src/Editor/Engine/CodecMemo.cpp
@@ -17147,7 +17147,7 @@
 00673c66	181	FUN_00673c66	todo	
 00673d20	104	FUN_00673d20	todo	
 00673da0	75	FUN_00673da0	todo	
-00673dec	129	FUN_00673dec	ref	src/Editor/Engine/SuperKeymap.cpp
+00673dec	129	FUN_00673dec	real	src/Editor/Engine/SuperKeymap.cpp
 00673e6e	49	FUN_00673e6e	todo	
 00673ea0	43	FUN_00673ea0	todo	
 00673ecc	43	FUN_00673ecc	ref	src/Editor/Engine/SuperKeymap.cpp
@@ -17162,13 +17162,13 @@
 006741e2	4	FUN_006741e2	ref	src/Editor/Engine/SuperKeymap.cpp
 006741e6	5	FUN_006741e6	todo	
 006741ec	26	FUN_006741ec	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
-00674206	204	FUN_00674206	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h,src/Windows/Kit/KitBar.cpp
+00674206	204	FUN_00674206	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h,src/Windows/Kit/KitBar.cpp
 006742d2	14	FUN_006742d2	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h,src/Windows/Kit/KitBar.cpp
-006742e0	322	FUN_006742e0	ref	src/Editor/Engine/SuperKeymap.cpp,src/Windows/Kit/KitBar.cpp
-00674442	20	FUN_00674442	ref	src/Editor/Engine/SuperKeymap.cpp
-00674456	87	FUN_00674456	ref	src/Editor/Engine/KeymapEngine.h,src/Editor/Engine/SuperKeymap.cpp
+006742e0	322	FUN_006742e0	real	src/Editor/Engine/SuperKeymap.cpp,src/Windows/Kit/KitBar.cpp
+00674442	20	FUN_00674442	real	src/Editor/Engine/SuperKeymap.cpp
+00674456	87	FUN_00674456	real	src/Editor/Engine/KeymapEngine.h,src/Editor/Engine/SuperKeymap.cpp
 006744ae	69	FUN_006744ae	todo	
-006744f4	67	SuperKeymap_dtor	todo	
+006744f4	67	SuperKeymap_dtor	real	
 00674538	23	SuperKeymap_dtor_deleting	todo	
 00674550	96	FUN_00674550	ref	src/Windows/Kit/KitWindowFace.h
 006745b0	106	FUN_006745b0	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
@@ -17178,12 +17178,12 @@
 00674738	15	FUN_00674738	todo	
 00674748	345	FUN_00674748	ref	src/Windows/Kit/KitBar.cpp
 006748b6	119	FUN_006748b6	ref	src/Editor/Engine/SuperKeymap.cpp
-0067492e	474	FUN_0067492e	ref	src/Windows/Kit/KitBar.cpp
-00674b1e	431	FUN_00674b1e	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+0067492e	474	FUN_0067492e	real	src/Windows/Kit/KitBar.cpp
+00674b1e	431	FUN_00674b1e	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 00674cce	14	FUN_00674cce	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
-00674cdc	753	keys_parseAngleNotation	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
-0067500e	9978	FUN_0067500e	ref	src/Editor/Engine/KeymapEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
-006777e6	1347	s_basic_string__substr_6777e6	ref	src/Editor/Engine/KeymapEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+00674cdc	753	keys_parseAngleNotation	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+0067500e	9978	FUN_0067500e	real	src/Editor/Engine/KeymapEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+006777e6	1347	s_basic_string__substr_6777e6	real	src/Editor/Engine/KeymapEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 00677d7e	3031	FUN_00677d7e	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 00678a56	4985	FUN_00678a56	real	src/Editor/Engine/KeymapEngine.cpp,src/Editor/Engine/KeymapEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 00679dd8	1151	FUN_00679dd8	todo	
@@ -17381,7 +17381,7 @@
 0067cc42	155	FUN_0067cc42	todo	
 0067ccde	134	FUN_0067ccde	todo	
 0067cd64	13	FUN_0067cd64	todo	
-0067cd71	107	FUN_0067cd71	ref	src/Editor/Engine/SuperKeymap.cpp
+0067cd71	107	FUN_0067cd71	real	src/Editor/Engine/SuperKeymap.cpp
 0067cdf0	29	FUN_0067cdf0	todo	
 0067ce0e	27	refcounted_vt_destroy	todo	
 0067ce30	27	FUN_0067ce30	ref	src/Editor/Engine/SuperKeymap.cpp
@@ -17415,17 +17415,17 @@
 0067db7c	266	FUN_0067db7c	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 0067dc90	196	FUN_0067dc90	ref	src/Editor/Engine/SuperKeymap.cpp
 0067de60	122	FUN_0067de60	ref	src/Editor/Engine/SuperKeymap.cpp
-0067df30	125	FUN_0067df30	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+0067df30	125	FUN_0067df30	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 0067dffe	19	FUN_0067dffe	todo	
-0067e011	260	FUN_0067e011	ref	src/Editor/Engine/SuperKeymap.cpp
+0067e011	260	FUN_0067e011	real	src/Editor/Engine/SuperKeymap.cpp
 0067e140	76	FUN_0067e140	todo	
 0067e1ed	204	FUN_0067e1ed	ref	src/Editor/Engine/SuperKeymap.cpp
-0067e2c0	210	FUN_0067e2c0	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+0067e2c0	210	FUN_0067e2c0	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 0067e392	39	FUN_0067e392	todo	
 0067e3b9	34	FUN_0067e3b9	todo	
 0067e3dc	90	FUN_0067e3dc	ref	src/Editor/Engine/SuperKeymap.cpp
 0067e45e	100	FUN_0067e45e	ref	src/Editor/Engine/SuperKeymap.cpp
-0067e4c2	215	FUN_0067e4c2	ref	src/Editor/Engine/SuperKeymap.cpp
+0067e4c2	215	FUN_0067e4c2	real	src/Editor/Engine/SuperKeymap.cpp
 0067e59a	140	_S_create	todo	
 0067e626	114	_M_clone	todo	
 0067e698	75	assign	todo	
@@ -17450,7 +17450,7 @@
 0067f904	271	FUN_0067f904	todo	
 0067fa14	129	FUN_0067fa14	ref	src/Editor/Engine/SuperKeymap.cpp
 0067faa0	67	FUN_0067faa0	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
-0067fae4	82	FUN_0067fae4	ref	src/Editor/Engine/SuperKeymap.cpp
+0067fae4	82	FUN_0067fae4	real	src/Editor/Engine/SuperKeymap.cpp
 0067fb36	61	FUN_0067fb36	todo	
 0067fb80	193	FUN_0067fb80	ref	src/Editor/Engine/SuperKeymap.cpp
 0067fc42	445	FUN_0067fc42	todo	
@@ -17551,7 +17551,7 @@
 006818b0	57	FUN_006818b0	todo	
 006818ea	108	FUN_006818ea	todo	
 00681960	210	FUN_00681960	ref	src/Editor/Engine/SuperKeymap.h
-00681a40	392	FUN_00681a40	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+00681a40	392	FUN_00681a40	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 00681c12	34	FUN_00681c12	ref	src/Editor/Engine/SuperKeymap.h
 00681c34	67	FUN_00681c34	todo	
 00681c78	67	FUN_00681c78	todo	
@@ -17608,9 +17608,9 @@
 00683694	230	FUN_00683694	todo	
 0068377a	384	FUN_0068377a	todo	
 006838fa	476	FUN_006838fa	todo	
-00683ad6	238	FUN_00683ad6	ref	src/Editor/Engine/SuperKeymap.cpp
+00683ad6	238	FUN_00683ad6	real	src/Editor/Engine/SuperKeymap.cpp
 00683bd0	109	FUN_00683bd0	ref	src/Editor/Engine/SuperKeymap.cpp
-00683c80	554	FUN_00683c80	ref	src/Editor/Engine/SuperKeymap.cpp
+00683c80	554	FUN_00683c80	real	src/Editor/Engine/SuperKeymap.cpp
 00683f2a	1099	FUN_00683f2a	todo	
 006843a0	107	FUN_006843a0	todo	
 0068440c	169	FUN_0068440c	todo	
@@ -17785,7 +17785,7 @@
 0069231a	878	FUN_0069231a	todo	
 006926a0	34	FUN_006926a0	real	src/Actions/ToolBarBuilder.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
 006926c2	164	FUN_006926c2	real	src/Actions/ToolBarBuilder.cpp,src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
-00692766	493	FUN_00692766	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+00692766	493	FUN_00692766	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 0069297e	166	FUN_0069297e	ref	src/Editor/Config/CGlobalConfigFace.h
 00692a24	75	FUN_00692a24	todo	
 00692a70	1119	FUN_00692a70	real	src/Actions/ActionRegistryFace.h,src/Actions/ToolBarBuilder.h,src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
@@ -17794,8 +17794,8 @@
 00693296	332	FUN_00693296	todo	
 006933ea	117	FUN_006933ea	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
 00693470	3293	s_ToolBarPopup_693470	ref	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
-006941d5	152	FUN_006941d5	ref	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
-00694276	2164	toolbar_build	ref	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
+006941d5	152	FUN_006941d5	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
+00694276	2164	toolbar_build	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
 00694b76	1	FUN_00694b76	todo	
 00694b78	10	FUN_00694b78	todo	
 00694b90	102	FUN_00694b90	ref	src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
@@ -17854,7 +17854,7 @@
 00696cc8	186	FUN_00696cc8	todo	
 00696d92	21	FUN_00696d92	todo	
 00696da8	21	FUN_00696da8	todo	
-00696dbe	208	ToolRunner_dtor	real	
+00696dbe	208	ToolRunner_dtor	todo	
 00696e8e	23	ToolRunner_dtor_deleting	todo	
 00696ea6	264	FUN_00696ea6	todo	
 00696fbe	222	FUN_00696fbe	todo	
@@ -17909,13 +17909,13 @@
 0069991e	103	FUN_0069991e	todo	
 00699996	270	FUN_00699996	todo	
 00699ac2	154	FUN_00699ac2	todo	
-00699b7a	151	TriggerData_metaObject	real	
+00699b7a	151	TriggerData_metaObject	qtplumb	
 00699c12	23	TriggerData_qt_metacast	qtplumb	
 00699c2a	448	s_terminal_ansiBrightBlack_699c2a	ref	src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h
 00699e1e	74	FUN_00699e1e	todo	
 00699e68	147	FUN_00699e68	todo	
 00699f0c	123	FUN_00699f0c	cleanup	
-00699f90	163	TriggerCenter_dtor	real	
+00699f90	163	TriggerCenter_dtor	todo	
 0069a034	23	TriggerCenter_dtor_deleting	todo	
 0069a04c	40	FUN_0069a04c	todo	
 0069a074	277	FUN_0069a074	todo	
@@ -17927,7 +17927,7 @@
 0069a4f4	302	FUN_0069a4f4	todo	
 0069a62a	225	FUN_0069a62a	todo	
 0069a72e	255	FUN_0069a72e	todo	
-0069a84e	1702	trigger_buildMenu	ref	src/Actions/ActionFactory.cpp
+0069a84e	1702	trigger_buildMenu	real	src/Actions/ActionFactory.cpp
 0069afb6	1343	jsaction_format_text	todo	
 0069b57e	512	FUN_0069b57e	real	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h,src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 0069b7c6	559	FUN_0069b7c6	todo	
@@ -18064,10 +18064,10 @@
 006a8b50	365	TunnelSession_metaObject	qtplumb	
 006a8cd6	19	SlipButtonAction_dtor	todo	
 006a8cea	37	SlipButtonAction_dtor_deleting	todo	
-006a8d10	54	TunnelSession_dtor	real	
+006a8d10	54	TunnelSession_dtor	todo	
 006a8d46	187	s_session_keepAlive_6a8d46	todo	
 006a8e22	202	TunnelSession_vt12	real	
-006a8f00	444	TunnelSession_vt7	qtplumb	
+006a8f00	444	TunnelSession_vt7	real	
 006a90fe	177	FUN_006a90fe	todo	
 006a91c2	177	FUN_006a91c2	todo	
 006a9290	39	FUN_006a9290	todo	
@@ -18201,7 +18201,7 @@
 006bb1e2	93	FUN_006bb1e2	todo	
 006bb240	7992	FUN_006bb240	todo	
 006bd178	213	FUN_006bd178	todo	
-006bd250	242	FUN_006bd250	ref	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.h
+006bd250	242	FUN_006bd250	real	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.h
 006bd34a	449	FUN_006bd34a	real	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h
 006bd50c	670	FUN_006bd50c	real	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h
 006bd7f6	319	FUN_006bd7f6	real	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h
@@ -18583,11 +18583,11 @@
 006ebd28	794	FUN_006ebd28	real	src/Widgets/Dialogs/HelpDialogFace.cpp,src/Widgets/Dialogs/HelpDialogFace.h
 006ec09d	41	FUN_006ec09d	todo	
 006ec0c6	325	s_terminal_autoComplete_preselectBestM_6ec0c6	todo	
-006ec240	29	CategoryPage_dtor	real	
+006ec240	29	CategoryPage_dtor	todo	
 006ec25d	33	FUN_006ec25d	todo	
 006ec27e	47	CategoryPage_dtor_deleting	todo	
 006ec2ad	51	FUN_006ec2ad	todo	
-006ec2e0	29	CategoryTree_dtor	real	
+006ec2e0	29	CategoryTree_dtor	todo	
 006ec2fd	33	FUN_006ec2fd	todo	
 006ec31e	47	CategoryTree_dtor_deleting	todo	
 006ec34d	51	FUN_006ec34d	todo	
@@ -18760,7 +18760,7 @@
 006f7e2d	97	FUN_006f7e2d	todo	
 006f7ea6	707	FUN_006f7ea6	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 006f816a	231	FUN_006f816a	todo	
-006f82c6	88	TriggerActionEditPanel_h6f82c6	real	
+006f82c6	88	TriggerActionEditPanel_h6f82c6	qtplumb	
 006f831e	6	FUN_006f831e	todo	
 006f8324	23	FUN_006f8324	todo	
 006f833b	115	FUN_006f833b	todo	
@@ -18858,7 +18858,7 @@
 00704f25	51	FUN_00704f25	todo	
 00704f60	110	FUN_00704f60	todo	
 00704fd0	192	FUN_00704fd0	todo	
-007050a6	86	MaskDialog_dtor	todo	
+007050a6	86	MaskDialog_dtor	real	
 007050fc	6	FUN_007050fc	todo	
 00705102	23	MaskDialog_dtor_deleting	todo	
 00705119	6	FUN_00705119	todo	
@@ -18922,7 +18922,7 @@
 0070a1f4	365	s_ProxyCommand_70a1f4	todo	
 0070a371	277	FUN_0070a371	todo	
 0070a48e	212	FUN_0070a48e	todo	
-0070a56a	323	colorMenu_addEntry	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
+0070a56a	323	colorMenu_addEntry	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 0070a6cd	466	s_session_color_70a6cd	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 0070a8d7	117	FUN_0070a8d7	todo	
 0070a954	591	s_session_autoLogin_70a954	todo	
@@ -19027,7 +19027,7 @@
 00719336	1425	s_ssh_x11Display_719336	todo	
 0071996f	435	s_terminal_bellStyle_71996f	todo	
 00719b35	665	s_xmodem_packetSize_719b35	todo	
-00719dee	1111	colorMenu_showPopup	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
+00719dee	1111	colorMenu_showPopup	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 0071a2d6	1622	s_session_autoLogin_71a2d6	todo	
 0071aa45	43	FUN_0071aa45	todo	
 0071aa70	1341	s_session_charset_71aa70	todo	
@@ -19085,13 +19085,13 @@
 00726e63	47	FUN_00726e63	todo	
 00726e92	87	FUN_00726e92	todo	
 00726ee9	149	FUN_00726ee9	todo	
-00726f86	19	IntValidator_dtor	real	
+00726f86	19	IntValidator_dtor	todo	
 00726f9a	37	IntValidator_dtor_deleting	todo	
 00726fc0	102	FUN_00726fc0	todo	
 00727030	44	FUN_00727030	todo	
 00727060	56	FUN_00727060	todo	
 00727098	54	FUN_00727098	todo	
-007270ce	124	IntValidator_vt13	qtplumb	
+007270ce	124	IntValidator_vt13	real	
 0072714a	89	cstr_toQStr	todo	
 007271a4	67	FUN_007271a4	todo	
 00727200	29	FUN_00727200	todo	
@@ -19344,7 +19344,7 @@
 007357b4	6	FUN_007357b4	todo	
 007357ba	157	FUN_007357ba	todo	
 00735858	188	FUN_00735858	todo	
-0073591c	164	SenderPane_dtor	real	
+0073591c	164	SenderPane_dtor	todo	
 007359c0	9	FUN_007359c0	todo	
 007359ca	23	SenderPane_dtor_deleting	todo	
 007359e1	6	FUN_007359e1	todo	
@@ -19549,7 +19549,7 @@
 007488da	124	FUN_007488da	todo	
 00748956	106	FUN_00748956	todo	
 007489c0	155	s_OutputPane_7489c0	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
-00748a66	29	OutputPane_dtor	real	
+00748a66	29	OutputPane_dtor	todo	
 00748a83	6	FUN_00748a83	todo	
 00748a8a	23	OutputPane_dtor_deleting	todo	
 00748aa1	6	FUN_00748aa1	todo	
@@ -19607,7 +19607,7 @@
 0074bebe	1194	s_king__new_74bebe	todo	
 0074c368	1269	FUN_0074c368	todo	
 0074c906	1656	s_CloseButton_74c906	todo	
-0074cffe	61	SearchPane_vt5	qtplumb	
+0074cffe	61	SearchPane_vt5	real	
 0074d03c	182	FUN_0074d03c	todo	
 0074d0fa	288	FUN_0074d0fa	todo	
 0074d21a	3	FUN_0074d21a	todo	
@@ -19717,7 +19717,7 @@
 00753550	437	FUN_00753550	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h
 00753706	470	FUN_00753706	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h,src/Windows/Mux/MuxPaneView.h
 007538f6	121	FUN_007538f6	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h,src/Windows/Mux/MuxPaneView.h
-00753978	312	ApplicationTheme_dtor	real	
+00753978	312	ApplicationTheme_dtor	todo	
 00753ab0	23	ApplicationTheme_dtor_deleting	todo	
 00753ac8	40	FUN_00753ac8	ref	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h
 00753af0	32	FUN_00753af0	todo	
@@ -19748,8 +19748,8 @@
 007563c0	956	s_gui_theme_7563c0	todo	
 007567dc	150	FUN_007567dc	cleanup	
 00756872	668	FUN_00756872	todo	
-00756b68	331	FUN_00756b68	ref	src/App/ThemeIcons.cpp,src/App/ThemeIcons.h
-00756cd6	1272	theme_icon_load_svg	ref	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h,src/App/ThemeIcons.cpp,src/App/ThemeIcons.h,src/Windows/Kit/KitBar.cpp
+00756b68	331	FUN_00756b68	real	src/App/ThemeIcons.cpp,src/App/ThemeIcons.h
+00756cd6	1272	theme_icon_load_svg	real	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h,src/App/ThemeIcons.cpp,src/App/ThemeIcons.h,src/Windows/Kit/KitBar.cpp
 00757216	94	FUN_00757216	todo	
 0075727c	47	FUN_0075727c	ref	src/Sessions/Core/SessionManager.cpp,src/Sessions/Core/SessionManager.h,src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h
 007572ac	769	King::iconFactory	todo	
@@ -19867,19 +19867,19 @@
 0075dc30	9	FUN_0075dc30	ref	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 0075dc3a	18	FUN_0075dc3a	ref	src/App/SuperApplicationFace.cpp
 0075dc4c	557	s_application_searchEngines_75dc4c	ref	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
-0075debe	529	FUN_0075debe	ref	src/App/SuperApplicationFace.cpp,src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
-0075e0f8	765	FUN_0075e0f8	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/SuperApplicationFace.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
+0075debe	529	FUN_0075debe	real	src/App/SuperApplicationFace.cpp,src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+0075e0f8	765	FUN_0075e0f8	real	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/SuperApplicationFace.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 0075e3fe	332	FUN_0075e3fe	real	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
 0075e56a	4882	s_application_searchEngines_75e56a	ref	src/App/SuperApplicationFace.cpp
 0075f8f0	1682	SuperApplication_dtor	cleanup	
 0075ffb4	23	SuperApplication_dtor_deleting	todo	
-0075ffcc	504	FUN_0075ffcc	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/Sessions/Core/WorkspaceLoader.cpp
+0075ffcc	504	FUN_0075ffcc	real	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/Sessions/Core/WorkspaceLoader.cpp
 007601ed	132	FUN_007601ed	todo	
 00760272	46	FUN_00760272	todo	
 007602a0	1138	s_application_lockScreenTimeout_7602a0	cleanup	
-0076073a	268	FUN_0076073a	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
+0076073a	268	FUN_0076073a	real	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 00760856	28	FUN_00760856	real	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
-00760872	344	FUN_00760872	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
+00760872	344	FUN_00760872	real	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 007609d2	134	FUN_007609d2	real	src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 00760a58	212	FUN_00760a58	todo	
 00760b2c	1141	s_text_preferThemeFonts_760b2c	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
@@ -19932,7 +19932,7 @@
 00765148	143	FUN_00765148	todo	
 007651d7	139	FUN_007651d7	todo	
 00765270	142	FUN_00765270	todo	
-00765350	138	PasswordDialog_dtor	todo	
+00765350	138	PasswordDialog_dtor	real	
 007653da	140	FUN_007653da	todo	
 00765466	144	PasswordDialog_dtor_deleting	todo	
 007654f6	158	FUN_007654f6	todo	
@@ -19956,7 +19956,7 @@
 007662ce	24	FUN_007662ce	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Windows/Kit/MainWindowFace.cpp,src/Windows/Kit/MainWindowFace.h,src/Windows/Mux/MuxPaneView.h
 007662e6	109	FUN_007662e6	real	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Sessions/Core/WorkspaceLoader.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/MainWindowFace.cpp,src/Windows/Kit/MainWindowFace.h,src/Windows/Mux/MuxWindow.h
 00766364	258	FUN_00766364	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
-00766466	60	FUN_00766466	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
+00766466	60	FUN_00766466	real	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 007664a2	244	s_HistoryHints_7664a2	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Windows/Kit/KitBar.cpp,src/Windows/Kit/KitBar.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h,src/Windows/Kit/MainWindowFace.h,src/Windows/Mux/MuxWindow.h
 007665ae	122	FUN_007665ae	ref	src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
 0076663e	114	FUN_0076663e	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/StateStore.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/MainWindowFace.cpp,src/Windows/Kit/MainWindowFace.h,src/Windows/Mux/MuxWindow.h
@@ -19966,8 +19966,8 @@
 0076679c	84	FUN_0076679c	todo	
 007667f0	9	FUN_007667f0	todo	
 007667fa	424	FUN_007667fa	todo	
-007669b2	571	FUN_007669b2	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/Windows/Kit/KitWindowFactory.cpp
-00766c26	1042	FUN_00766c26	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Windows/Kit/KitWindowFactory.cpp
+007669b2	571	FUN_007669b2	real	src/App/StateStore.cpp,src/App/StateStore.h,src/Windows/Kit/KitWindowFactory.cpp
+00766c26	1042	FUN_00766c26	real	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Windows/Kit/KitWindowFactory.cpp
 0076707e	18	FUN_0076707e	ref	src/Windows/Kit/KitBar.cpp
 00767090	18	FUN_00767090	todo	
 007670a2	18	FUN_007670a2	todo	
@@ -19980,7 +19980,7 @@
 0076734a	41	FUN_0076734a	todo	
 00767374	125	FUN_00767374	todo	
 007673fa	98	FUN_007673fa	todo	
-0076745c	104	FUN_0076745c	ref	src/Actions/ActionFactory.cpp,src/App/JsEngine.cpp,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Windows/Mux/MuxPane.h
+0076745c	104	FUN_0076745c	real	src/Actions/ActionFactory.cpp,src/App/JsEngine.cpp,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Windows/Mux/MuxPane.h
 007674cc	38	FUN_007674cc	todo	
 007674f2	28	FUN_007674f2	todo	
 0076750e	106	FUN_0076750e	todo	
@@ -19988,11 +19988,11 @@
 00767700	670	FUN_00767700	todo	
 007679ce	129	FUN_007679ce	todo	
 00767a58	23	FUN_00767a58	todo	
-00767a70	38	FUN_00767a70	ref	src/Actions/ActionRegistryFace.h,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Windows/Mux/MuxPane.h
+00767a70	38	FUN_00767a70	real	src/Actions/ActionRegistryFace.h,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Windows/Mux/MuxPane.h
 00767a96	18	FUN_00767a96	todo	
 00767aa8	142	FUN_00767aa8	todo	
 00767b36	9	FUN_00767b36	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitBar.cpp,src/Windows/Kit/KitBar.h
-00767b40	9	FUN_00767b40	ref	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
+00767b40	9	FUN_00767b40	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
 00767b4a	85	FUN_00767b4a	ref	src/App/StartupChain.cpp,src/App/StartupChain.h
 00767ba0	27	FUN_00767ba0	ref	src/App/StartupChain.cpp,src/App/StartupChain.h
 00767bbb	143	FUN_00767bbb	todo	
@@ -20001,7 +20001,7 @@
 00767c5e	51	FUN_00767c5e	todo	
 00767c92	17	FUN_00767c92	todo	
 00767ca4	100	FUN_00767ca4	todo	
-00767d08	38	FUN_00767d08	ref	src/Actions/ActionFactory.cpp,src/Editor/Engine/SuperKeymap.cpp,src/Windows/Mux/MuxPane.h
+00767d08	38	FUN_00767d08	real	src/Actions/ActionFactory.cpp,src/Editor/Engine/SuperKeymap.cpp,src/Windows/Mux/MuxPane.h
 00767d2e	38	FUN_00767d2e	ref	src/Actions/ActionFactory.cpp
 00767d54	283	FUN_00767d54	todo	
 00767e88	413	FUN_00767e88	todo	
@@ -20039,9 +20039,9 @@
 0076b7c0	457	s_wind_actions_76b7c0	ref	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h,src/Actions/ActionRegistryFace.cpp,src/Actions/ActionRegistryFace.h,src/App/StartupChain.cpp,src/App/StartupChain.h
 0076b9da	18	FUN_0076b9da	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Windows/Kit/MainWindowFace.cpp,src/Windows/Kit/MainWindowFace.h
 0076b9ec	1043	mainWindow_connectSignals	real	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/StateStore.h,src/Editor/Engine/KeymapEngine.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/MainWindowFace.h,src/Windows/Mux/MuxWindow.h
-0076bdff	212	FUN_0076bdff	stub	src/App/StartupChain.cpp,src/App/StartupChain.h
+0076bdff	212	FUN_0076bdff	ref	src/App/StartupChain.cpp,src/App/StartupChain.h
 0076bed4	166	FUN_0076bed4	ref	src/Windows/Kit/KitBar.cpp
-0076bf82	113	King::buildKeySequence	ref	src/Windows/Kit/KitBar.cpp
+0076bf82	113	King::buildKeySequence	real	src/Windows/Kit/KitBar.cpp
 0076bffc	466	MainWindow_dtor	todo	
 0076c1d3	9	FUN_0076c1d3	todo	
 0076c1dc	23	MainWindow_dtor_deleting	todo	
@@ -20839,7 +20839,7 @@
 007b4a70	458	FUN_007b4a70	todo	
 007b4c50	519	FUN_007b4c50	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
 007b4e70	984	FUN_007b4e70	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
-007b5270	601	FUN_007b5270	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
+007b5270	601	FUN_007b5270	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
 007b54ca	181	FUN_007b54ca	todo	
 007b5580	181	FUN_007b5580	todo	
 007b5636	181	FUN_007b5636	todo	
@@ -20909,7 +20909,7 @@
 007bc9e6	3782	s_application_proxyPassword_7bc9e6	todo	
 007bd9ce	1350	s_session_proxyJumpServer1_7bd9ce	todo	
 007bdf66	158	SessionConnector_h7bdf66	qtplumb	
-007be004	138	SessionConnector_dtor	real	
+007be004	138	SessionConnector_dtor	todo	
 007be08e	23	SessionConnector_dtor_deleting	todo	
 007be0a6	1922	s_session_proxyHost_7be0a6	ref	src/Sessions/Transports/TelnetSession.h
 007be8b8	43	FUN_007be8b8	todo	
@@ -21016,7 +21016,7 @@
 007c7e50	41	FUN_007c7e50	todo	
 007c7e7a	20	FUN_007c7e7a	todo	
 007c7e8e	83	FUN_007c7e8e	todo	
-007c7ee2	79	SessionThread_dtor	real	
+007c7ee2	79	SessionThread_dtor	todo	
 007c7f32	23	SessionThread_dtor_deleting	todo	
 007c7f4a	605	FUN_007c7f4a	todo	
 007c81b0	102	FUN_007c81b0	todo	
@@ -22000,7 +22000,7 @@
 007f51ba	270	FUN_007f51ba	todo	
 007f52c8	1082	terminal_buildLinesSnapshot	todo	
 007f5736	239	FUN_007f5736	ref	src/Sessions/Transfers/Modem.cpp
-007f582e	809	SuperTerm_dtor	stub	
+007f582e	809	SuperTerm_dtor	todo	
 007f5b58	23	SuperTerm_dtor_deleting	todo	
 007f5b70	437	FUN_007f5b70	real	src/Terminal/Screen.cpp,src/Terminal/Screen.h
 007f5d2e	1758	vt_decMode	real	src/Sessions/Commanders/SuperCommander.cpp,src/Terminal/Screen.cpp,src/Terminal/Screen.h
@@ -22019,9 +22019,9 @@
 007f6a2f	42	FUN_007f6a2f	todo	
 007f6a59	14	FUN_007f6a59	todo	
 007f6a67	19	FUN_007f6a67	todo	
-007f6a7a	19	XModem_dtor	stub	src/Sessions/Transfers/XModem.h
+007f6a7a	19	XModem_dtor	ref	src/Sessions/Transfers/XModem.h
 007f6a8e	37	XModem_dtor_deleting	todo	
-007f6ab4	19	YModem_dtor	stub	src/Sessions/Transfers/YModem.h
+007f6ab4	19	YModem_dtor	ref	src/Sessions/Transfers/YModem.h
 007f6ac8	37	YModem_dtor_deleting	todo	
 007f6aed	214	FUN_007f6aed	todo	
 007f6bc3	34	FUN_007f6bc3	todo	
@@ -23232,13 +23232,13 @@
 0084b276	505	FUN_0084b276	todo	
 0084b477	12	FUN_0084b477	todo	
 0084b483	1079	splitter_restoreState	ref	src/Windows/Mux/MuxWindow.cpp
-0084b8ed	1336	FUN_0084b8ed	ref	src/Windows/Mux/MuxWindow.cpp
-0084be6a	122	FUN_0084be6a	ref	src/Windows/Mux/MuxWindow.cpp
+0084b8ed	1336	FUN_0084b8ed	real	src/Windows/Mux/MuxWindow.cpp
+0084be6a	122	FUN_0084be6a	real	src/Windows/Mux/MuxWindow.cpp
 0084beec	384	FUN_0084beec	todo	
 0084c06c	71	FUN_0084c06c	todo	
 0084c0b3	146	FUN_0084c0b3	todo	
 0084c145	7044	FUN_0084c145	ref	src/Windows/Mux/MuxWindow.cpp
-0084dd5a	5076	FUN_0084dd5a	ref	src/Widgets/Controls/SplitterGroup.cpp,src/Widgets/Controls/SplitterGroup.h,src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
+0084dd5a	5076	FUN_0084dd5a	real	src/Widgets/Controls/SplitterGroup.cpp,src/Widgets/Controls/SplitterGroup.h,src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
 0084f226	1368	s_session_autoExecutionDelay_84f226	todo	
 0084f7b6	1752	s_window_altScreen_wordSeparators_84f7b6	todo	
 0084fede	223	FUN_0084fede	todo	
@@ -23371,7 +23371,7 @@
 00859638	68	FUN_00859638	todo	
 0085967c	31	FUN_0085967c	todo	
 0085969c	28	FUN_0085969c	todo	
-008596b8	395	FUN_008596b8	ref	src/App/StateStore.cpp,src/App/StateStore.h
+008596b8	395	FUN_008596b8	real	src/App/StateStore.cpp,src/App/StateStore.h
 0085985d	149	FUN_0085985d	todo	
 00859902	296	s_TerminalWindow_859902	ref	src/Windows/Kit/KitWindowFactory.h
 00859a42	603	FUN_00859a42	ref	src/Windows/Kit/KitWindowFactory.h
@@ -23385,8 +23385,8 @@
 0085aa18	782	s_ReplaceInFilesPane_85aa18	todo	
 0085ad2e	208	FUN_0085ad2e	real	src/App/StateStore.cpp,src/Windows/Kit/KitWindowFace.h
 0085ae06	97	FUN_0085ae06	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/Windows/Kit/KitWindowFace.h
-0085ae68	220	FUN_0085ae68	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/Windows/Kit/KitWindowFace.h
-0085af56	329	FUN_0085af56	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/Windows/Kit/KitWindowFace.h
+0085ae68	220	FUN_0085ae68	real	src/App/StateStore.cpp,src/App/StateStore.h,src/Windows/Kit/KitWindowFace.h
+0085af56	329	FUN_0085af56	real	src/App/StateStore.cpp,src/App/StateStore.h,src/Windows/Kit/KitWindowFace.h
 0085b0a8	666	FUN_0085b0a8	todo	
 0085b36a	303	FUN_0085b36a	todo	
 0085b4aa	4918	s_king__new_85b4aa	todo	
@@ -23428,7 +23428,7 @@
 0085fa60	349	FUN_0085fa60	ref	src/Sessions/Commanders/TelnetCommander.cpp,src/Sessions/Commanders/TelnetCommander.h
 0085fbd6	155	FUN_0085fbd6	real	src/Sessions/Commanders/TelnetCommander.cpp,src/Sessions/Commanders/TelnetCommander.h
 0085fc72	1137	FUN_0085fc72	todo	
-00860126	1251	s_session_term_860126	ref	src/Sessions/Commanders/TelnetCommander.cpp,src/Terminal/Screen.cpp
+00860126	1251	s_session_term_860126	real	src/Sessions/Commanders/TelnetCommander.cpp,src/Terminal/Screen.cpp
 00860642	188	FUN_00860642	real	src/Sessions/Commanders/TelnetCommander.cpp,src/Sessions/Commanders/TelnetCommander.h
 008606fe	460	FUN_008606fe	real	src/Sessions/Commanders/TelnetCommander.cpp,src/Sessions/Commanders/TelnetCommander.h
 008608ca	17	FUN_008608ca	todo	
@@ -23569,7 +23569,7 @@
 008699b0	35	FUN_008699b0	ref	src/Sessions/Bridges/SessionProtocol.h,src/Sessions/Core/SuperSessionPrivate.cpp,src/Sessions/Core/SuperSessionPrivate.h
 008699d4	65	FUN_008699d4	todo	
 00869a16	5	SshCommander_vt12	qtplumb	
-00869a1c	42	SshCommander_dtor	todo	
+00869a1c	42	SshCommander_dtor	real	
 00869a46	6	FUN_00869a46	todo	
 00869a4c	23	SshCommander_dtor_deleting	todo	
 00869a63	6	FUN_00869a63	todo	
@@ -23593,7 +23593,7 @@
 0086a58e	245	FUN_0086a58e	todo	
 0086a684	50	FUN_0086a684	todo	
 0086a6e0	119	FUN_0086a6e0	todo	
-0086a760	7	SshAuthOperator_vt12	qtplumb	
+0086a760	7	SshAuthOperator_vt12	real	
 0086a768	7	SshAuthOperator_vt13	real	
 0086a770	7	SshAuthOperator_vt14	real	
 0086a778	108	FUN_0086a778	todo	
@@ -23622,7 +23622,7 @@
 0086b3c0	102	FUN_0086b3c0	todo	
 0086b430	29	FUN_0086b430	todo	
 0086b450	29	FUN_0086b450	todo	
-0086b46e	19	SshAuthOperator_dtor	real	
+0086b46e	19	SshAuthOperator_dtor	todo	
 0086b482	37	SshAuthOperator_dtor_deleting	todo	
 0086b4a8	60	FUN_0086b4a8	todo	
 0086b506	245	FUN_0086b506	todo	
@@ -23727,7 +23727,7 @@
 0087526a	63	FUN_0087526a	todo	
 008752a9	177	FUN_008752a9	todo	
 00875362	150	FUN_00875362	todo	
-00875400	120	ShellExecutor_dtor	real	
+00875400	120	ShellExecutor_dtor	todo	
 00875478	23	ShellExecutor_dtor_deleting	todo	
 00875490	384	FUN_00875490	ref	src/Sessions/Bridges/ShellBridge.cpp
 00875620	137	FUN_00875620	todo	
@@ -23972,16 +23972,16 @@
 00889784	1	FUN_00889784	todo	
 00889786	22	FUN_00889786	ref	src/Editor/Config/DeepEngineFace.cpp
 0088979c	18	Uint8RunStyles_vt5	qtplumb	
-008897ae	18	FUN_008897ae	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
+008897ae	18	FUN_008897ae	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
 008897c0	26	Uint8RunStyles_vt10	qtplumb	
 008897da	25	Uint8RunStyles_vt9	qtplumb	
 008897f4	15	Uint8RunStyles_vt8	qtplumb	
 00889804	12	Uint8RunStyles_vt7	qtplumb	
-00889810	12	FUN_00889810	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
-0088981c	15	FUN_0088981c	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
+00889810	12	FUN_00889810	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
+0088981c	15	FUN_0088981c	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
 0088982c	26	FUN_0088982c	todo	
 00889846	25	FUN_00889846	todo	
-00889860	18	Uint8RunStyles_vt6	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
+00889860	18	Uint8RunStyles_vt6	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
 00889872	18	FUN_00889872	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h,src/Editor/Engine/ENodes.h
 00889884	75	Uint8RunStyles_vt13	qtplumb	
 008898d0	96	Uint8RunStyles_vt14	qtplumb	
@@ -23993,8 +23993,8 @@
 00889cde	280	FUN_00889cde	ref	src/Editor/Engine/ModTrack.h
 00889e02	44	FUN_00889e02	todo	
 00889e2e	95	gapbuf_shrink	ref	src/Editor/Engine/ModTrack.h
-00889e90	371	GapBuffer_reallocate1	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
-0088a016	221	FUN_0088a016	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h,src/Editor/Engine/ModTrack.h
+00889e90	371	GapBuffer_reallocate1	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
+0088a016	221	FUN_0088a016	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h,src/Editor/Engine/ModTrack.h
 0088a106	224	FUN_0088a106	todo	
 0088a1fd	94	list_indexOfFrom	todo	
 0088a25c	127	FUN_0088a25c	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
@@ -24017,7 +24017,7 @@
 0088d370	2773	gapbuffer_build_line_index	cleanup	
 0088de9a	116	FUN_0088de9a	cleanup	
 0088df30	1368	styles_cache_create8	todo	
-0088e5a0	3525	gapbuffer_reallocate	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
+0088e5a0	3525	gapbuffer_reallocate	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
 0088f430	1064	Uint8RunStyles_vt15	ref	src/Editor/Config/DeepEngineFace.cpp
 0088f860	29	FUN_0088f860	todo	
 0088f87e	181	FUN_0088f87e	todo	
@@ -24136,8 +24136,8 @@
 008997bc	25	FUN_008997bc	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h
 008997d6	21	FUN_008997d6	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h
 008997ec	249	FUN_008997ec	ref	src/Editor/Engine/CodecMemo.h
-008998f6	445	Grep_h8998f6	qtplumb	
-00899ab4	608	Grep_metaObject	real	
+008998f6	445	Grep_h8998f6	stub	
+00899ab4	608	Grep_metaObject	qtplumb	
 00899d14	23	Grep_qt_metacast	qtplumb	
 00899d2c	653	FUN_00899d2c	todo	
 00899fba	104	FUN_00899fba	todo	
@@ -24174,7 +24174,7 @@
 0089d500	303	FUN_0089d500	todo	
 0089d637	135	FUN_0089d637	todo	
 0089d6c6	131	FUN_0089d6c6	todo	
-0089d752	246	FUN_0089d752	ref	src/Windows/Kit/KitWindowFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
+0089d752	246	FUN_0089d752	real	src/Windows/Kit/KitWindowFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
 0089d860	1346	s_tabbar_selectionBehaviorOnRemove_89d860	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 0089de56	388	FUN_0089de56	todo	
 0089dfe2	350	FUN_0089dfe2	todo	
@@ -24186,7 +24186,7 @@
 0089e9e0	481	FUN_0089e9e0	todo	
 0089ebe2	278	FUN_0089ebe2	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 0089ecf8	232	FUN_0089ecf8	todo	
-0089ede8	232	FUN_0089ede8	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+0089ede8	232	FUN_0089ede8	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 0089eed8	1185	s_ExplorerPane_89eed8	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 0089f3c2	313	FUN_0089f3c2	todo	
 0089f516	2234	s_tabbar_selectionBehaviorOnRemove_89f516	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
@@ -24244,7 +24244,7 @@
 008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Windows/Kit/KitWindowFactory.cpp
 008a7406	8355	cglobalconfig_destructor_full	todo	
 008a94aa	572	CKitConfig_dtor_deleting	real	
-008a971e	646	FUN_008a971e	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
+008a971e	646	FUN_008a971e	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008a99de	800	FUN_008a99de	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.h
 008a9d3c	1489	s_FilterEdit_8a9d3c	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008aa39e	800	FUN_008aa39e	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.h
@@ -24313,14 +24313,14 @@
 008b7dd4	371	s_ExpandButton_8b7dd4	ref	src/Widgets/Controls/ExpandButtonFaces.h,src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h
 008b7f60	591	FUN_008b7f60	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h
 008b81b0	109	FUN_008b81b0	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h
-008b8226	399	FUN_008b8226	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b8226	399	FUN_008b8226	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008b83ce	13	FUN_008b83ce	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
-008b83dc	17	FUN_008b83dc	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b83dc	17	FUN_008b83dc	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008b83ee	53	FUN_008b83ee	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008b8424	9	FUN_008b8424	todo	
 008b842d	137	FUN_008b842d	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
-008b84b6	251	FUN_008b84b6	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
-008b85ba	20	FUN_008b85ba	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b84b6	251	FUN_008b84b6	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b85ba	20	FUN_008b85ba	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008b85ce	9	FUN_008b85ce	todo	
 008b85d8	9	FUN_008b85d8	todo	
 008b85e2	67	FUN_008b85e2	todo	
@@ -24328,15 +24328,15 @@
 008b866c	20	FUN_008b866c	todo	
 008b8680	9	FUN_008b8680	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008b868a	9	FUN_008b868a	todo	
-008b8694	79	FUN_008b8694	ref	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b8694	79	FUN_008b8694	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008b86e4	153	FUN_008b86e4	real	src/App/StateStore.cpp,src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h
 008b877e	150	s_ConfigButton_8b877e	ref	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h
-008b881c	485	FUN_008b881c	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
-008b8a26	143	FUN_008b8a26	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b881c	485	FUN_008b881c	real	src/Sessions/Core/WorkspaceLoader.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b8a26	143	FUN_008b8a26	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008b8abe	13	FUN_008b8abe	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
-008b8acc	175	FUN_008b8acc	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
-008b8b7c	60	FUN_008b8b7c	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
-008b8bb8	44	FUN_008b8bb8	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b8acc	175	FUN_008b8acc	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b8b7c	60	FUN_008b8b7c	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008b8bb8	44	FUN_008b8bb8	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008b8be4	125	FUN_008b8be4	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h
 008b8c62	5	FUN_008b8c62	ref	src/App/StateStore.cpp
 008b8c68	13	FUN_008b8c68	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
@@ -24345,7 +24345,7 @@
 008b8ce6	866	dock_toggleFloat	ref	src/Windows/Kit/KitDockFace.cpp
 008b9050	66	FUN_008b9050	real	src/App/StateStore.cpp,src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h
 008b9092	375	FUN_008b9092	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h
-008b921a	306	FUN_008b921a	ref	src/App/StateStore.cpp,src/App/StateStore.h
+008b921a	306	FUN_008b921a	real	src/App/StateStore.cpp,src/App/StateStore.h
 008b9370	110	FUN_008b9370	todo	
 008b93e0	102	FUN_008b93e0	todo	
 008b9446	245	FUN_008b9446	todo	
@@ -24462,7 +24462,7 @@
 008c367e	6	FUN_008c367e	todo	
 008c3684	263	FUN_008c3684	real	src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
 008c379e	5	FUN_008c379e	ref	src/Widgets/Panes/SessionPane.h
-008c37a4	84	FUN_008c37a4	ref	src/App/StateStore.cpp
+008c37a4	84	FUN_008c37a4	real	src/App/StateStore.cpp
 008c3800	108	FUN_008c3800	todo	
 008c3874	147	FUN_008c3874	todo	
 008c3918	79	FUN_008c3918	todo	
@@ -24534,7 +24534,7 @@
 008c69fe	610	KitView_vt6	qtplumb	
 008c6c78	73	FUN_008c6c78	todo	
 008c6cc2	622	window_closeChildDialogs	ref	src/Widgets/Panes/ViewBase.h
-008c6f48	1686	s_SessionNotificationMessage_8c6f48	ref	src/Widgets/Panes/ViewBase.h
+008c6f48	1686	s_SessionNotificationMessage_8c6f48	ref	src/Sessions/Core/SessionMessageHtml.h,src/Widgets/Panes/ViewBase.h
 008c761e	2526	s_tabbar_thumbnailRatio_8c761e	todo	
 008c80d6	1	FUN_008c80d6	todo	
 008c80d8	1	FUN_008c80d8	todo	
@@ -24560,12 +24560,12 @@
 008c9cdc	96	FUN_008c9cdc	todo	
 008c9d3c	178	FUN_008c9d3c	todo	
 008c9e05	87	FUN_008c9e05	todo	
-008c9e64	105	FUN_008c9e64	ref	src/App/StartupChain.cpp,src/App/StateStore.cpp,src/App/StateStore.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
+008c9e64	105	FUN_008c9e64	real	src/App/StartupChain.cpp,src/App/StateStore.cpp,src/App/StateStore.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 008c9ede	5	FUN_008c9ede	todo	
-008c9ee4	159	FUN_008c9ee4	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h,src/Windows/Kit/KitWindowFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
-008c9f8c	54	FUN_008c9f8c	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008c9ee4	159	FUN_008c9ee4	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h,src/Windows/Kit/KitWindowFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
+008c9f8c	54	FUN_008c9f8c	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008c9fc2	55	FUN_008c9fc2	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
-008ca002	87	FUN_008ca002	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008ca002	87	FUN_008ca002	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008ca062	52	FUN_008ca062	real	src/Widgets/Splitter.cpp,src/Widgets/Splitter.h
 008ca096	33	FUN_008ca096	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008ca0b8	37	FUN_008ca0b8	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
@@ -24616,7 +24616,7 @@
 008cb052	70	FUN_008cb052	todo	
 008cb0a0	31	FUN_008cb0a0	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008cb0c0	24	FUN_008cb0c0	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
-008cb0d8	75	FUN_008cb0d8	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
+008cb0d8	75	FUN_008cb0d8	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 008cb124	764	status_showMessage	todo	
 008cb448	237	FUN_008cb448	todo	
 008cb53e	219	FUN_008cb53e	todo	
@@ -24626,7 +24626,7 @@
 008cb8b4	155	FUN_008cb8b4	todo	
 008cb950	18	FUN_008cb950	todo	
 008cb962	186	King::resolveKeyMode	todo	
-008cba1c	253	FUN_008cba1c	ref	src/App/StateStore.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
+008cba1c	253	FUN_008cba1c	real	src/App/StateStore.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 008cbb2e	242	FUN_008cbb2e	ref	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h,src/Editor/Config/CTerminalConfig.cpp,src/Editor/Config/CTerminalConfig.h
 008cbc36	79	FUN_008cbc36	ref	src/Windows/Kit/KitWindowFactory.h
 008cbc86	843	s_ManageLayoutButton_8cbc86	todo	
@@ -24653,7 +24653,7 @@
 008cd822	494	FUN_008cd822	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
 008cda10	1421	collect_process_names_pids	todo	
 008cdffa	245	FUN_008cdffa	todo	
-008ce100	244	FUN_008ce100	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
+008ce100	244	FUN_008ce100	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008ce206	405	mux_removeSplitWidget	todo	
 008ce3b6	298	FUN_008ce3b6	todo	
 008ce4fe	274	FUN_008ce4fe	todo	
@@ -24667,7 +24667,7 @@
 008ce8f6	1347	FUN_008ce8f6	real	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008cee89	331	FUN_008cee89	todo	
 008cefe4	212	FUN_008cefe4	ref	src/App/StateStore.cpp,src/App/StateStore.h
-008cf0c8	2233	s_kit_startupSessions_8cf0c8	ref	src/App/StateStore.cpp,src/App/StateStore.h
+008cf0c8	2233	s_kit_startupSessions_8cf0c8	real	src/App/StateStore.cpp,src/App/StateStore.h
 008cfa86	203	FUN_008cfa86	todo	
 008cfb61	668	FUN_008cfb61	todo	
 008cfe3e	332	FUN_008cfe3e	todo	
@@ -24678,10 +24678,10 @@
 008d03ea	627	FUN_008d03ea	todo	
 008d0676	537	FUN_008d0676	todo	
 008d08a0	203	FUN_008d08a0	todo	
-008d097c	223	FUN_008d097c	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
+008d097c	223	FUN_008d097c	real	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 008d0a76	419	FUN_008d0a76	ref	src/Sessions/Core/WorkspaceLoader.cpp
 008d0c32	175	FUN_008d0c32	todo	
-008d0cf2	339	FUN_008d0cf2	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
+008d0cf2	339	FUN_008d0cf2	real	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 008d0e5d	361	FUN_008d0e5d	todo	
 008d0fd6	62	FUN_008d0fd6	ref	src/App/StateStore.cpp,src/Windows/Kit/KitWindowFace.h
 008d1014	85	FUN_008d1014	real	src/App/StateStore.cpp,src/App/StateStore.h,src/Windows/Kit/KitWindowFace.h
@@ -24699,8 +24699,8 @@
 008d2b60	120	FUN_008d2b60	todo	
 008d2be0	327	FUN_008d2be0	todo	
 008d2d5e	216	FUN_008d2d5e	todo	
-008d2e46	284	FUN_008d2e46	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h
-008d2f7e	3122	s_kit_startupSessions_8d2f7e	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/StateStore.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h,src/Windows/Kit/KitWindowFace.h
+008d2e46	284	FUN_008d2e46	real	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h
+008d2f7e	3122	s_kit_startupSessions_8d2f7e	real	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/StateStore.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h,src/Windows/Kit/KitWindowFace.h
 008d3cc2	296	FUN_008d3cc2	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h,src/Windows/Kit/KitWindowFace.h
 008d3e0e	45	EditorWindow_vt13	qtplumb	
 008d3e3c	770	mux_insertPaneSplitter	todo	
@@ -24763,11 +24763,11 @@
 008d9fae	50	FUN_008d9fae	todo	
 008d9fe0	62	FUN_008d9fe0	real	src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
 008da01e	84	FUN_008da01e	real	src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
-008da072	314	FUN_008da072	ref	src/Windows/Mux/MuxWindow.cpp
-008da1bc	51	FUN_008da1bc	ref	src/Windows/Mux/MuxWindow.cpp
+008da072	314	FUN_008da072	real	src/Windows/Mux/MuxWindow.cpp
+008da1bc	51	FUN_008da1bc	real	src/Windows/Mux/MuxWindow.cpp
 008da1f0	53	FUN_008da1f0	ref	src/Windows/Mux/MuxWindow.cpp
 008da226	81	FUN_008da226	ref	src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
-008da278	29	FUN_008da278	ref	src/Windows/Mux/MuxWindow.cpp
+008da278	29	FUN_008da278	real	src/Windows/Mux/MuxWindow.cpp
 008da296	81	FUN_008da296	ref	src/Windows/Mux/MuxWindow.cpp
 008da2e8	9	FUN_008da2e8	todo	
 008da2f2	184	FUN_008da2f2	todo	
@@ -24890,7 +24890,7 @@
 008e0938	289	s_MuxWindow_8e0938	real	src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
 008e0a72	303	FUN_008e0a72	real	src/Widgets/Controls/SplitterGroup.h,src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
 008e0bb2	1323	FUN_008e0bb2	real	src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
-008e1125	411	FUN_008e1125	ref	src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
+008e1125	411	FUN_008e1125	real	src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
 008e12c0	951	FUN_008e12c0	ref	src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
 008e16a0	118	FUN_008e16a0	ref	src/Windows/Mux/MuxWindow.cpp
 008e1720	29	FUN_008e1720	ref	src/Windows/Mux/MuxWindow.cpp
@@ -24904,13 +24904,13 @@
 008e1d68	61	FUN_008e1d68	todo	
 008e1da6	87	LocalFile_vt13	real	
 008e1dfe	727	FUN_008e1dfe	todo	
-008e20e6	219	LocalFile_vt12	qtplumb	
+008e20e6	219	LocalFile_vt12	real	
 008e21ca	12	FUN_008e21ca	todo	
 008e21d6	37	FUN_008e21d6	todo	
 008e21fc	25	FUN_008e21fc	todo	
 008e2216	115	FUN_008e2216	todo	
 008e228a	21	FUN_008e228a	todo	
-008e22a0	49	LocalFile_dtor	real	
+008e22a0	49	LocalFile_dtor	todo	
 008e22d2	23	LocalFile_dtor_deleting	todo	
 008e22ea	469	FUN_008e22ea	todo	
 008e24d0	227	FUN_008e24d0	todo	
@@ -24933,7 +24933,7 @@
 008e2b84	50	FUN_008e2b84	todo	
 008e2be0	119	FUN_008e2be0	todo	
 008e2c60	59	LocalFolder_h8e2c60	qtplumb	
-008e2c9c	58	LocalFolder_dtor	real	
+008e2c9c	58	LocalFolder_dtor	todo	
 008e2cd6	23	LocalFolder_dtor_deleting	todo	
 008e2cee	269	FUN_008e2cee	todo	
 008e2e06	593	LocalFolder_vt15	qtplumb	
@@ -24962,7 +24962,7 @@
 008e392e	5	thunk_FUN_008ecc38	todo	
 008e3934	32	LocalTransfer_dtor	real	
 008e3954	23	LocalTransfer_dtor_deleting	todo	
-008e396c	63	LocalTransfer_vt12	qtplumb	
+008e396c	63	LocalTransfer_vt12	real	
 008e39b4	45	LocalTransfer_vt13	qtplumb	
 008e39ea	24	FUN_008e39ea	todo	
 008e3a02	94	FUN_008e3a02	todo	
@@ -25004,7 +25004,7 @@
 008e5a3a	46	FUN_008e5a3a	todo	
 008e5a68	95	FUN_008e5a68	todo	
 008e5ac8	47	FUN_008e5ac8	todo	
-008e5af8	18	SftpFile_vt12	qtplumb	
+008e5af8	18	SftpFile_vt12	real	
 008e5b0a	13	FUN_008e5b0a	todo	
 008e5b18	22	SftpFile_vt14	real	
 008e5b2e	20	SftpFile_vt15	real	
@@ -25057,9 +25057,9 @@
 008e7164	342	FUN_008e7164	todo	
 008e72c2	20	FUN_008e72c2	ref	src/Sessions/Transfers/SftpTransferFace.h
 008e72d6	18	SftpTransfer_h8e72d6	qtplumb	
-008e72e8	32	SftpTransfer_dtor	real	
+008e72e8	32	SftpTransfer_dtor	todo	
 008e7308	23	SftpTransfer_dtor_deleting	todo	
-008e7320	63	SftpTransfer_vt12	qtplumb	
+008e7320	63	SftpTransfer_vt12	real	
 008e7368	45	SftpTransfer_vt13	real	
 008e739e	33	FUN_008e739e	todo	
 008e73c0	23	FUN_008e73c0	todo	
@@ -25192,7 +25192,7 @@
 008eee64	24	AppletBar_vt0	qtplumb	
 008eee7c	66	StatusBar_dtor	todo	
 008eeebe	5	StatusBar_dtor_deleting	todo	
-008eeec4	29	AppletBar_dtor	real	src/Widgets/Bars/AppletBarFace.h
+008eeec4	29	AppletBar_dtor	ref	src/Widgets/Bars/AppletBarFace.h
 008eeee1	33	FUN_008eeee1	todo	
 008eef02	47	AppletBar_dtor_deleting	todo	
 008eef31	51	FUN_008eef31	todo	
@@ -25217,7 +25217,7 @@
 008ef1ea	740	ButtonBar_h8ef1ea	qtplumb	
 008ef4ce	66	ButtonBar_qt_metacast	qtplumb	
 008ef510	93	ButtonBar_qt_metacall	qtplumb	
-008ef56e	127	ButtonBar_dtor	stub	
+008ef56e	127	ButtonBar_dtor	todo	
 008ef5ed	129	FUN_008ef5ed	todo	
 008ef66e	128	FUN_008ef66e	todo	
 008ef6ee	128	ButtonBar_dtor_deleting	todo	
@@ -25242,7 +25242,7 @@
 008ef9ea	740	ButtonBarPanel_h8ef9ea	qtplumb	
 008efcce	66	ButtonBarPanel_qt_metacast	qtplumb	
 008efd10	93	ButtonBarPanel_qt_metacall	qtplumb	
-008efd6e	29	ButtonBarPanel_dtor	real	
+008efd6e	29	ButtonBarPanel_dtor	todo	
 008efd8b	33	FUN_008efd8b	todo	
 008efdac	47	ButtonBarPanel_dtor_deleting	todo	
 008efddb	51	FUN_008efddb	todo	
@@ -25282,7 +25282,7 @@
 008f02c0	60	FUN_008f02c0	todo	
 008f02fc	66	ColorButton_qt_metacast	qtplumb	
 008f033e	91	ColorButton_qt_metacall	qtplumb	
-008f039a	29	ColorButton_dtor	real	
+008f039a	29	ColorButton_dtor	todo	
 008f03b7	33	FUN_008f03b7	todo	
 008f03d8	47	ColorButton_dtor_deleting	todo	
 008f0407	51	FUN_008f0407	todo	
@@ -25303,9 +25303,9 @@
 008f060c	147	ExplorerEditor_h8f060c	qtplumb	
 008f06a0	66	ExplorerEditor_qt_metacast	qtplumb	
 008f06e2	93	ExplorerEditor_qt_metacall	qtplumb	
-008f0740	19	ExplorerDelegate_dtor	real	
+008f0740	19	ExplorerDelegate_dtor	todo	
 008f0754	37	ExplorerDelegate_dtor_deleting	todo	
-008f077a	29	ExplorerEditor_dtor	real	
+008f077a	29	ExplorerEditor_dtor	todo	
 008f0797	33	FUN_008f0797	todo	
 008f07b8	47	ExplorerEditor_dtor_deleting	todo	
 008f07e7	51	FUN_008f07e7	todo	
@@ -25313,7 +25313,7 @@
 008f081c	24	ExplorerList_metaObject	qtplumb	
 008f0834	66	ExplorerList_qt_metacast	qtplumb	
 008f0876	5	ExplorerList_qt_metacall	qtplumb	
-008f087c	29	ExplorerList_dtor	todo	
+008f087c	29	ExplorerList_dtor	real	
 008f0899	33	FUN_008f0899	todo	
 008f08ba	47	ExplorerList_dtor_deleting	todo	
 008f08e9	51	FUN_008f08e9	todo	
@@ -25340,7 +25340,7 @@
 008f0b72	65	FUN_008f0b72	todo	
 008f0bb4	66	HighlightTextBar_qt_metacast	qtplumb	
 008f0bf6	95	HighlightTextBar_qt_metacall	qtplumb	
-008f0c56	55	HighlightTextBar_dtor	real	
+008f0c56	55	HighlightTextBar_dtor	todo	
 008f0c8d	69	FUN_008f0c8d	todo	
 008f0cd2	82	FUN_008f0cd2	todo	
 008f0d24	68	HighlightTextBar_dtor_deleting	todo	
@@ -25366,7 +25366,7 @@
 008f1122	24	QuickBar_metaObject	qtplumb	
 008f113a	66	QuickBar_qt_metacast	qtplumb	
 008f117c	5	QuickBar_qt_metacall	qtplumb	
-008f1182	46	QuickBar_dtor	todo	
+008f1182	46	QuickBar_dtor	real	
 008f11b0	47	FUN_008f11b0	todo	
 008f11e0	59	QuickBar_dtor_deleting	todo	
 008f121b	63	FUN_008f121b	todo	
@@ -25386,12 +25386,12 @@
 008f154e	92	TableWidget_dtor_deleting	todo	
 008f15aa	96	FUN_008f15aa	todo	
 008f160a	88	FUN_008f160a	todo	
-008f1662	86	TableWidget_dtor	todo	
+008f1662	86	TableWidget_dtor	real	
 008f16b8	1	FUN_008f16b8	todo	
 008f16ba	24	TextMarkTablePanel_vt0	qtplumb	
 008f16d2	66	TablePanel_dtor	real	
 008f1714	5	TablePanel_dtor_deleting	todo	
-008f171a	29	TextMarkTablePanel_dtor	todo	
+008f171a	29	TextMarkTablePanel_dtor	real	
 008f1737	33	FUN_008f1737	todo	
 008f1758	47	TextMarkTablePanel_dtor_deleting	todo	
 008f1787	51	FUN_008f1787	todo	
@@ -25399,7 +25399,7 @@
 008f17d8	167	TransferLabel_h8f17d8	qtplumb	
 008f1880	66	TransferLabel_qt_metacast	qtplumb	
 008f18c2	120	TransferLabel_qt_metacall	qtplumb	
-008f193a	104	TransferLabel_dtor	real	
+008f193a	104	TransferLabel_dtor	todo	
 008f19a2	106	FUN_008f19a2	todo	
 008f1a0c	124	FUN_008f1a0c	todo	
 008f1a88	110	TransferLabel_dtor_deleting	todo	
@@ -25414,7 +25414,7 @@
 008f1d0a	86	TransferBar_dtor	todo	
 008f1d60	1	FUN_008f1d60	todo	
 008f1d62	24	TreeItemDelegate_vt0	qtplumb	
-008f1d7a	66	EditDelegate_dtor	todo	
+008f1d7a	66	EditDelegate_dtor	real	
 008f1dbc	5	EditDelegate_dtor_deleting	todo	
 008f1dc2	458	TreeItemDelegate_dtor	todo	
 008f1f8c	471	TreeItemDelegate_dtor_deleting	todo	
@@ -25432,7 +25432,7 @@
 008f242a	47	ScrollBar_dtor_deleting	todo	
 008f2459	51	FUN_008f2459	todo	
 008f2490	24	FUN_008f2490	todo	
-008f24a8	56	StatusBar_h8f24a8	qtplumb	
+008f24a8	56	StatusBar_h8f24a8	real	
 008f24e0	66	StatusBar_h8f24e0	qtplumb	
 008f2522	93	FUN_008f2522	todo	
 008f2580	29	FUN_008f2580	todo	
@@ -25532,7 +25532,7 @@
 008f66f4	166	TabBar_qt_metacall	qtplumb	
 008f67a0	92	TabBar_h8f67a0	qtplumb	
 008f67fc	256	TabBar_h8f67fc	qtplumb	
-008f68fc	113	TabBar_dtor	stub	
+008f68fc	113	TabBar_dtor	todo	
 008f696d	115	FUN_008f696d	todo	
 008f69e0	133	FUN_008f69e0	todo	
 008f6a66	119	TabBar_dtor_deleting	todo	
@@ -25568,11 +25568,11 @@
 008f709a	5	SideButton_qt_metacall	qtplumb	
 008f70a0	66	SideSeparator_qt_metacast	qtplumb	
 008f70e2	5	SideSeparator_qt_metacall	qtplumb	
-008f70e8	29	SideSeparator_dtor	real	
+008f70e8	29	SideSeparator_dtor	todo	
 008f7105	33	FUN_008f7105	todo	
 008f7126	47	SideSeparator_dtor_deleting	todo	
 008f7155	51	FUN_008f7155	todo	
-008f7188	29	SideButton_dtor	real	src/Widgets/Controls/SideButtonFace.cpp,src/Widgets/Controls/SideButtonFace.h
+008f7188	29	SideButton_dtor	ref	src/Widgets/Controls/SideButtonFace.cpp,src/Widgets/Controls/SideButtonFace.h
 008f71a5	33	FUN_008f71a5	todo	
 008f71c6	47	SideButton_dtor_deleting	todo	
 008f71f5	51	FUN_008f71f5	todo	
@@ -25586,7 +25586,7 @@
 008f7364	24	SwitchButton_metaObject	qtplumb	
 008f737c	66	SwitchButton_qt_metacast	qtplumb	
 008f73be	5	SwitchButton_qt_metacall	qtplumb	
-008f73c4	29	SwitchButton_dtor	real	src/Widgets/Controls/SwitchButtonFace.cpp,src/Widgets/Controls/SwitchButtonFace.h
+008f73c4	29	SwitchButton_dtor	ref	src/Widgets/Controls/SwitchButtonFace.cpp,src/Widgets/Controls/SwitchButtonFace.h
 008f73e1	33	FUN_008f73e1	todo	
 008f7402	47	SwitchButton_dtor_deleting	todo	
 008f7431	51	FUN_008f7431	todo	
@@ -25598,7 +25598,7 @@
 008f7500	5	HtmlListModel_qt_metacall	qtplumb	
 008f7506	66	HtmlList_qt_metacast	qtplumb	
 008f7548	5	HtmlList_qt_metacall	qtplumb	
-008f754e	29	HtmlList_dtor	stub	src/Widgets/Controls/HtmlListFace.h
+008f754e	29	HtmlList_dtor	ref	src/Widgets/Controls/HtmlListFace.h
 008f756b	33	FUN_008f756b	todo	
 008f758c	47	HtmlList_dtor_deleting	todo	
 008f75bb	51	FUN_008f75bb	todo	
@@ -25626,11 +25626,11 @@
 008f7982	47	LockScreen_dtor_deleting	todo	
 008f79b1	51	FUN_008f79b1	todo	
 008f79f0	24	Menu_metaObject	qtplumb	
-008f7a08	121	Menu_h8f7a08	qtplumb	
+008f7a08	121	Menu_h8f7a08	real	
 008f7a82	566	Menu_h8f7a82	real	
 008f7cc8	66	Menu_qt_metacast	qtplumb	
 008f7d0a	107	Menu_qt_metacall	qtplumb	
-008f7d76	29	Menu_dtor	real	
+008f7d76	29	Menu_dtor	todo	
 008f7d93	33	FUN_008f7d93	todo	
 008f7db4	47	Menu_dtor_deleting	todo	
 008f7de3	51	FUN_008f7de3	todo	
@@ -25639,7 +25639,7 @@
 008f7e70	175	MessageBar_h8f7e70	qtplumb	
 008f7f28	66	MessageBar_qt_metacast	qtplumb	
 008f7f6a	93	MessageBar_qt_metacall	qtplumb	
-008f7fc8	95	MessageBar_dtor	real	src/Widgets/Bars/MessageBarFace.h
+008f7fc8	95	MessageBar_dtor	ref	src/Widgets/Bars/MessageBarFace.h
 008f8027	97	FUN_008f8027	todo	
 008f8088	115	FUN_008f8088	todo	
 008f80fc	101	MessageBar_dtor_deleting	todo	
@@ -25670,7 +25670,7 @@
 008f8731	33	FUN_008f8731	todo	
 008f8752	47	BreadMenu_dtor_deleting	todo	
 008f8781	51	FUN_008f8781	todo	
-008f87b4	95	BreadButton_dtor	real	
+008f87b4	95	BreadButton_dtor	todo	
 008f8813	97	FUN_008f8813	todo	
 008f8874	115	FUN_008f8874	todo	
 008f88e8	101	BreadButton_dtor_deleting	todo	
@@ -25687,7 +25687,7 @@
 008f8b6e	24	PasswordMeter_metaObject	qtplumb	
 008f8b86	66	PasswordMeter_qt_metacast	qtplumb	
 008f8bc8	5	PasswordMeter_qt_metacall	qtplumb	
-008f8bce	29	PasswordMeter_dtor	real	
+008f8bce	29	PasswordMeter_dtor	todo	
 008f8beb	33	FUN_008f8beb	todo	
 008f8c0c	47	PasswordMeter_dtor_deleting	todo	
 008f8c3b	51	FUN_008f8c3b	todo	
@@ -25710,7 +25710,7 @@
 008f8ff0	24	Completer_metaObject	qtplumb	
 008f9008	39	FUN_008f9008	todo	
 008f9030	47	FUN_008f9030	todo	
-008f9060	42	FUN_008f9060	ref	src/Widgets/Controls/CompleterFace.cpp
+008f9060	42	FUN_008f9060	real	src/Widgets/Controls/CompleterFace.cpp
 008f908a	138	Completer_h8f908a	qtplumb	
 008f9114	66	Completer_qt_metacast	qtplumb	
 008f9156	93	Completer_qt_metacall	qtplumb	
@@ -25742,7 +25742,7 @@
 008f97e6	24	TransferDelegate_metaObject	qtplumb	
 008f97fe	66	TransferDelegate_qt_metacast	qtplumb	
 008f9840	5	TransferDelegate_qt_metacall	qtplumb	
-008f9846	36	TransferDelegate_dtor	todo	
+008f9846	36	TransferDelegate_dtor	real	
 008f986a	49	TransferDelegate_dtor_deleting	todo	
 008f98a0	24	FUN_008f98a0	todo	
 008f98b8	62	FUN_008f98b8	todo	
@@ -25754,7 +25754,7 @@
 008f9a34	60	FUN_008f9a34	todo	
 008f9a70	66	FileTree_qt_metacast	qtplumb	
 008f9ab2	92	FileTree_qt_metacall	qtplumb	
-008f9b0e	29	FileTree_dtor	stub	
+008f9b0e	29	FileTree_dtor	todo	
 008f9b2b	33	FUN_008f9b2b	todo	
 008f9b4c	47	FileTree_dtor_deleting	todo	
 008f9b7b	51	FUN_008f9b7b	todo	
@@ -25766,7 +25766,7 @@
 008f9c68	183	FileView_h8f9c68	qtplumb	
 008f9d20	66	FileView_qt_metacast	qtplumb	
 008f9d62	93	FileView_qt_metacall	qtplumb	
-008f9dc0	308	FileView_dtor	stub	
+008f9dc0	308	FileView_dtor	todo	
 008f9ef4	298	FUN_008f9ef4	todo	
 008fa020	316	FUN_008fa020	todo	
 008fa15c	328	FileView_dtor_deleting	todo	
@@ -25777,7 +25777,7 @@
 008fa306	92	HtmlLabel_dtor_deleting	todo	
 008fa362	96	FUN_008fa362	todo	
 008fa3c2	88	FUN_008fa3c2	todo	
-008fa41a	86	HtmlLabel_dtor	stub	
+008fa41a	86	HtmlLabel_dtor	todo	
 008fa470	1	FUN_008fa470	todo	
 008fa472	24	FileDialog_metaObject	qtplumb	
 008fa48a	66	FileDialog_qt_metacast	qtplumb	
@@ -25794,7 +25794,7 @@
 008fa75a	116	IconSelector_dtor_deleting	todo	
 008fa7ce	130	FUN_008fa7ce	todo	
 008fa850	104	FUN_008fa850	todo	
-008fa8b8	103	IconSelector_dtor	real	
+008fa8b8	103	IconSelector_dtor	todo	
 008fa920	24	PathEdit_metaObject	qtplumb	
 008fa938	66	PathEdit_qt_metacast	qtplumb	
 008fa97a	16	FUN_008fa97a	ref	src/Widgets/Dialogs/InsertFileDialogFace.cpp,src/Widgets/Dialogs/InsertFileDialogFace.h
@@ -25803,7 +25803,7 @@
 008faa16	102	FUN_008faa16	todo	
 008faa7c	88	PathEdit_dtor_deleting	todo	
 008faad4	89	FUN_008faad4	todo	
-008fab2e	75	PathEdit_dtor	stub	
+008fab2e	75	PathEdit_dtor	todo	
 008fab7a	1	FUN_008fab7a	todo	
 008fab7c	24	SafeEdit_metaObject	qtplumb	
 008fab94	66	SafeEdit_qt_metacast	qtplumb	
@@ -25811,7 +25811,7 @@
 008fabdc	168	FUN_008fabdc	todo	
 008fac84	160	SafeEdit_dtor_deleting	todo	
 008fad24	155	FUN_008fad24	todo	
-008fadc0	147	SafeEdit_dtor	stub	
+008fadc0	147	SafeEdit_dtor	todo	
 008fae60	24	SlipButton_metaObject	ref	src/Actions/SlipButtonFace.cpp
 008fae78	52	FUN_008fae78	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h,src/Widgets/Settings/TriggerPageFace.cpp
 008faeac	55	FUN_008faeac	ref	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h,src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h,src/Widgets/Settings/TriggerPageFace.cpp
@@ -25850,7 +25850,7 @@
 008fb9e8	196	ToolButton_h8fb9e8	real	
 008fbaac	66	ToolButton_qt_metacast	qtplumb	
 008fbaee	119	ToolButton_qt_metacall	qtplumb	
-008fbb66	29	ToolButton_dtor	real	src/Widgets/Controls/ToolButtonFace.h
+008fbb66	29	ToolButton_dtor	ref	src/Widgets/Controls/ToolButtonFace.h
 008fbb83	33	FUN_008fbb83	todo	
 008fbba4	47	ToolButton_dtor_deleting	todo	
 008fbbd3	51	FUN_008fbbd3	todo	
@@ -25899,7 +25899,7 @@
 008fcb80	120	ProxyServer_h8fcb80	qtplumb	
 008fcbf8	66	ProxyServer_qt_metacast	qtplumb	
 008fcc3a	93	ProxyServer_qt_metacall	qtplumb	
-008fcc98	160	ProxyServer_dtor	real	
+008fcc98	160	ProxyServer_dtor	todo	
 008fcd38	161	ProxyServer_dtor_deleting	todo	
 008fcde0	24	ForwardingHandler_metaObject	qtplumb	
 008fcdf8	52	FUN_008fcdf8	todo	
@@ -25912,7 +25912,7 @@
 008fd288	52	FUN_008fd288	todo	
 008fd2bc	66	PeriodTimer_qt_metacast	qtplumb	
 008fd2fe	87	PeriodTimer_qt_metacall	qtplumb	
-008fd356	19	PeriodTimer_dtor	real	
+008fd356	19	PeriodTimer_dtor	todo	
 008fd36a	37	PeriodTimer_dtor_deleting	todo	
 008fd390	24	Tools_metaObject	qtplumb	
 008fd3a8	24	ToolRunner_metaObject	qtplumb	
@@ -25928,7 +25928,7 @@
 008fd636	66	ToolRunner_qt_metacast	qtplumb	
 008fd678	93	ToolRunner_qt_metacall	qtplumb	
 008fd6e0	279	Tools_h8fd6e0	qtplumb	
-008fd7f8	36	Tools_dtor	stub	
+008fd7f8	36	Tools_dtor	todo	
 008fd81c	49	Tools_dtor_deleting	todo	
 008fd84e	1	FUN_008fd84e	todo	
 008fd850	24	JsEngine_metaObject	ref	src/App/JsEngine.h
@@ -25940,7 +25940,7 @@
 008fd938	66	JumpServer_qt_metacast	qtplumb	
 008fd97a	91	JumpServer_qt_metacall	qtplumb	
 008fd9d6	82	JumpServer_dtor_deleting	todo	
-008fda28	76	JumpServer_dtor	real	
+008fda28	76	JumpServer_dtor	todo	
 008fda74	1	FUN_008fda74	todo	
 008fda76	24	ProxyCommandSocket_metaObject	ref	src/Sessions/Bridges/ProxyCommandSocket.h
 008fda8e	66	ProxyCommandSocket_qt_metacast	ref	src/Sessions/Bridges/ProxyCommandSocket.h
@@ -25976,12 +25976,12 @@
 00902c42	66	SuperTranslator_qt_metacast	qtplumb	
 00902c84	5	SuperTranslator_qt_metacall	qtplumb	
 00902c8a	84	SuperTranslator_dtor_deleting	todo	
-00902cde	78	SuperTranslator_dtor	todo	
+00902cde	78	SuperTranslator_dtor	real	
 00902d30	10	FUN_00902d30	todo	
 00902d3a	24	CyclicMemoryPool_metaObject	qtplumb	
 00902d52	66	CyclicMemoryPool_qt_metacast	qtplumb	
 00902d94	84	CyclicMemoryPool_qt_metacall	qtplumb	
-00902de8	67	CyclicMemoryPool_dtor	real	
+00902de8	67	CyclicMemoryPool_dtor	todo	
 00902e2c	80	CyclicMemoryPool_dtor_deleting	todo	
 00902e80	24	TransferTask_metaObject	qtplumb	
 00902e98	39	FUN_00902e98	todo	
@@ -26013,7 +26013,7 @@
 00903556	24	SuperAction_metaObject	qtplumb	
 0090356e	66	SuperAction_qt_metacast	qtplumb	
 009035b0	5	SuperAction_qt_metacall	qtplumb	
-009035b6	87	SuperAction_dtor	todo	
+009035b6	87	SuperAction_dtor	real	
 0090360e	93	SuperAction_dtor_deleting	todo	
 0090366c	1	FUN_0090366c	todo	
 0090366e	24	SuperKeymap_metaObject	qtplumb	
@@ -26049,7 +26049,7 @@
 00903f88	66	UuidCenter_qt_metacast	qtplumb	
 00903fca	5	UuidCenter_qt_metacall	qtplumb	
 00903fd0	118	UuidCenter_dtor_deleting	todo	
-00904046	115	UuidCenter_dtor	real	
+00904046	115	UuidCenter_dtor	todo	
 009040c0	24	XServerCenter_metaObject	qtplumb	
 009040d8	39	FUN_009040d8	todo	
 00904100	54	FUN_00904100	todo	
@@ -26081,7 +26081,7 @@
 0090460a	88	FUN_0090460a	todo	
 00904662	86	ModemFileDialog_dtor	todo	
 009046b8	96	FUN_009046b8	todo	
-00904718	92	ModemFileDialog_dtor_deleting	todo	
+00904718	92	ModemFileDialog_dtor_deleting	real	
 00904774	1	FUN_00904774	todo	
 00904776	24	NameDialog_metaObject	qtplumb	
 0090478e	66	NameDialog_qt_metacast	qtplumb	
@@ -26094,7 +26094,7 @@
 00904942	24	OneKeyDialog_metaObject	qtplumb	
 0090495a	66	OneKeyDialog_qt_metacast	qtplumb	
 0090499c	5	OneKeyDialog_qt_metacall	qtplumb	
-009049a2	49	OneKeyDialog_dtor	real	
+009049a2	49	OneKeyDialog_dtor	todo	
 009049d3	50	FUN_009049d3	todo	
 00904a06	62	OneKeyDialog_dtor_deleting	todo	
 00904a44	63	FUN_00904a44	todo	
@@ -26114,7 +26114,7 @@
 00904bc7	33	FUN_00904bc7	todo	
 00904be8	47	PlaySoundDialog_dtor_deleting	todo	
 00904c17	51	FUN_00904c17	todo	
-00904c4a	29	PlaySoundWidget_dtor	real	
+00904c4a	29	PlaySoundWidget_dtor	todo	
 00904c67	33	FUN_00904c67	todo	
 00904c88	47	PlaySoundWidget_dtor_deleting	todo	
 00904cb7	51	FUN_00904cb7	todo	
@@ -26164,7 +26164,7 @@
 0090557c	92	FocusModeController_dtor_deleting	todo	
 009055d8	96	FUN_009055d8	todo	
 00905638	88	FUN_00905638	todo	
-00905690	86	FocusModeController_dtor	real	
+00905690	86	FocusModeController_dtor	todo	
 009056f0	24	QuickDialog_metaObject	qtplumb	
 00905708	44	QuickDialog_h905708	qtplumb	
 00905734	60	FUN_00905734	todo	
@@ -26202,7 +26202,7 @@
 00905cfc	24	SearchEngineDialog_metaObject	qtplumb	
 00905d14	66	SearchEngineDialog_qt_metacast	qtplumb	
 00905d56	5	SearchEngineDialog_qt_metacall	qtplumb	
-00905d5c	29	SearchEngineDialog_dtor	real	
+00905d5c	29	SearchEngineDialog_dtor	todo	
 00905d79	33	FUN_00905d79	todo	
 00905d9a	47	SearchEngineDialog_dtor_deleting	todo	
 00905dc9	51	FUN_00905dc9	todo	
@@ -26251,13 +26251,13 @@
 009097b0	535	TunnelDialog_h9097b0	qtplumb	
 009099c8	88	TunnelDialog_dtor_deleting	todo	
 00909a20	92	FUN_00909a20	todo	
-00909a7c	82	TunnelDialog_dtor	real	
+00909a7c	82	TunnelDialog_dtor	todo	
 00909ace	84	FUN_00909ace	todo	
 00909b22	1	FUN_00909b22	todo	
 00909b24	24	ExplorerPane_vt0	qtplumb	
 00909b3c	66	KitPane_dtor	todo	
 00909b7e	5	KitPane_dtor_deleting	todo	
-00909b84	29	ExplorerPane_dtor	real	
+00909b84	29	ExplorerPane_dtor	todo	
 00909ba1	33	FUN_00909ba1	todo	
 00909bc2	47	ExplorerPane_dtor_deleting	todo	
 00909bf1	51	FUN_00909bf1	todo	
@@ -26277,12 +26277,12 @@
 0090a068	66	SessionPane_qt_metacast	qtplumb	
 0090a0aa	413	SessionPane_h90a0aa	qtplumb	
 0090a260	93	SessionPane_qt_metacall	qtplumb	
-0090a2be	29	SessionPane_dtor	real	
+0090a2be	29	SessionPane_dtor	todo	
 0090a2db	33	FUN_0090a2db	todo	
 0090a2fc	47	SessionPane_dtor_deleting	todo	
 0090a32b	51	FUN_0090a32b	todo	
 0090a360	24	SenderPane_metaObject	qtplumb	
-0090a378	953	SenderPane_h90a378	qtplumb	
+0090a378	953	SenderPane_h90a378	real	
 0090a76a	66	SenderPane_qt_metacast	qtplumb	
 0090a7ac	97	SenderPane_qt_metacall	qtplumb	
 0090a810	24	FilerPane_metaObject	qtplumb	
@@ -26296,10 +26296,10 @@
 0090add8	90	FilerPane_dtor	todo	
 0090ae40	24	OutlinePane_metaObject	qtplumb	
 0090ae58	66	OutlinePane_qt_metacast	qtplumb	
-0090ae9a	279	OutlinePane_h90ae9a	qtplumb	
+0090ae9a	279	OutlinePane_h90ae9a	real	
 0090afb2	17	FUN_0090afb2	todo	
 0090afc4	91	OutlinePane_qt_metacall	qtplumb	
-0090b020	244	OutlinePane_dtor	real	src/Widgets/Panes/OutlinePaneFace.h
+0090b020	244	OutlinePane_dtor	ref	src/Widgets/Panes/OutlinePaneFace.h
 0090b114	235	FUN_0090b114	todo	
 0090b200	267	FUN_0090b200	todo	
 0090b30c	253	OutlinePane_dtor_deleting	todo	
@@ -26311,7 +26311,7 @@
 0090b4c6	147	SearchPane_h90b4c6	qtplumb	
 0090b55a	101	FUN_0090b55a	todo	
 0090b5c0	91	SearchPane_qt_metacall	qtplumb	
-0090b61c	258	SearchPane_dtor	real	src/Widgets/Panes/SearchPaneFace.h
+0090b61c	258	SearchPane_dtor	ref	src/Widgets/Panes/SearchPaneFace.h
 0090b71e	258	FUN_0090b71e	todo	
 0090b820	270	FUN_0090b820	todo	
 0090b92e	271	SearchPane_dtor_deleting	todo	
@@ -26322,7 +26322,7 @@
 0090bb30	143	ShellPane_dtor_deleting	todo	
 0090bbbf	143	FUN_0090bbbf	todo	
 0090bc4e	131	FUN_0090bc4e	todo	
-0090bcd2	130	ShellPane_dtor	real	
+0090bcd2	130	ShellPane_dtor	todo	
 0090bd54	1	FUN_0090bd54	todo	
 0090bd56	24	ApplicationTheme_metaObject	qtplumb	
 0090bd6e	66	ApplicationTheme_qt_metacast	qtplumb	
@@ -26352,7 +26352,7 @@
 0090e746	69	FUN_0090e746	todo	
 0090e78c	66	CommanderRobot_qt_metacast	qtplumb	
 0090e7ce	101	CommanderRobot_qt_metacall	qtplumb	
-0090e834	19	CommanderRobot_dtor	real	
+0090e834	19	CommanderRobot_dtor	todo	
 0090e848	37	CommanderRobot_dtor_deleting	todo	
 0090e870	24	XYModem_vt0	qtplumb	
 0090e888	52	FUN_0090e888	ref	src/Sessions/Transfers/Modem.cpp
@@ -26375,7 +26375,7 @@
 0090ec84	24	TerminalKeyboard_metaObject	qtplumb	
 0090ec9c	66	TerminalKeyboard_qt_metacast	qtplumb	
 0090ecde	5	TerminalKeyboard_qt_metacall	qtplumb	
-0090ece4	19	TerminalKeyboard_dtor	todo	
+0090ece4	19	TerminalKeyboard_dtor	real	
 0090ecf8	37	TerminalKeyboard_dtor_deleting	todo	
 0090ed1e	1	FUN_0090ed1e	todo	
 0090ed20	24	SessionConnector_metaObject	qtplumb	
@@ -26554,7 +26554,7 @@
 009183e4	24	SshSession_metaObject	qtplumb	
 009183fc	66	SshSession_qt_metacast	qtplumb	
 0091843e	5	SshSession_qt_metacall	qtplumb	
-00918444	19	SshSession_dtor	todo	
+00918444	19	SshSession_dtor	real	
 00918458	37	SshSession_dtor_deleting	todo	
 00918480	24	SshSocket_metaObject	qtplumb	
 00918498	16	FUN_00918498	todo	
@@ -26625,7 +26625,7 @@
 00918fe4	24	TcpCommander_metaObject	qtplumb	
 00918ffc	66	TcpCommander_qt_metacast	qtplumb	
 0091903e	5	TcpCommander_qt_metacall	qtplumb	
-00919044	29	TcpCommander_dtor	todo	
+00919044	29	TcpCommander_dtor	real	
 00919061	33	FUN_00919061	todo	
 00919082	47	TcpCommander_dtor_deleting	todo	
 009190b1	51	FUN_009190b1	todo	
@@ -26633,7 +26633,7 @@
 009190e6	24	TcpSession_metaObject	qtplumb	
 009190fe	66	TcpSession_qt_metacast	qtplumb	
 00919140	5	TcpSession_qt_metacall	qtplumb	
-00919146	19	TcpSession_dtor	todo	
+00919146	19	TcpSession_dtor	real	
 0091915a	37	TcpSession_dtor_deleting	todo	
 00919180	24	Tmux_metaObject	qtplumb	
 00919198	39	FUN_00919198	todo	
@@ -26654,7 +26654,7 @@
 00919b88	1	FUN_00919b88	todo	
 00919b8a	24	DirScaner_metaObject	qtplumb	
 00919ba2	66	DirScaner_qt_metacast	qtplumb	
-00919be4	5	DirScaner_qt_metacall	qtplumb	
+00919be4	5	DirScaner_qt_metacall	real	
 00919bea	126	DirScaner_h919bea	real	src/Utility/DirScanerFace.h
 00919c70	229	DirScaner_dtor	real	src/Utility/DirScanerFace.h
 00919d60	238	DirScaner_dtor_deleting	todo	
@@ -26664,7 +26664,7 @@
 00919ede	108	FileScaner_h919ede	qtplumb	
 00919f4a	66	FileScaner_qt_metacast	qtplumb	
 00919f8c	97	FileScaner_qt_metacall	qtplumb	
-00919fee	19	FileScaner_dtor	real	
+00919fee	19	FileScaner_dtor	todo	
 0091a002	37	FileScaner_dtor_deleting	todo	
 0091a030	24	GrepView_metaObject	qtplumb	
 0091a048	16	FUN_0091a048	todo	
@@ -26708,7 +26708,7 @@
 0091b014	96	FUN_0091b014	todo	
 0091b074	92	KitGroup_dtor_deleting	todo	
 0091b0d0	88	FUN_0091b0d0	todo	
-0091b128	86	KitGroup_dtor	real	
+0091b128	86	KitGroup_dtor	todo	
 0091b180	24	FUN_0091b180	todo	
 0091b198	57	FUN_0091b198	ref	src/Widgets/Views/TextView.h
 0091b1d2	42	FUN_0091b1d2	todo	
@@ -26754,7 +26754,7 @@
 0091e118	313	MuxPaneGroup_h91e118	qtplumb	
 0091e26e	66	MuxPaneGroup_qt_metacast	qtplumb	
 0091e2b0	93	MuxPaneGroup_qt_metacall	qtplumb	
-0091e30e	29	MuxPaneGroup_dtor	real	
+0091e30e	29	MuxPaneGroup_dtor	todo	
 0091e32b	33	FUN_0091e32b	todo	
 0091e34c	47	MuxPaneGroup_dtor_deleting	todo	
 0091e37b	51	FUN_0091e37b	todo	
@@ -26763,7 +26763,7 @@
 0091e3f0	60	FUN_0091e3f0	todo	
 0091e42c	66	MuxWindow_qt_metacast	qtplumb	
 0091e46e	91	MuxWindow_qt_metacall	qtplumb	
-0091e4ca	196	MuxWindow_dtor	stub	
+0091e4ca	196	MuxWindow_dtor	todo	
 0091e58e	210	FUN_0091e58e	todo	
 0091e660	223	FUN_0091e660	todo	
 0091e740	209	MuxWindow_dtor_deleting	todo	
@@ -26771,7 +26771,7 @@
 0091e814	24	InsertFilePage_metaObject	qtplumb	
 0091e82c	66	InsertFilePage_qt_metacast	qtplumb	
 0091e86e	5	InsertFilePage_qt_metacall	qtplumb	
-0091e874	19	InsertFilePage_dtor	todo	
+0091e874	19	InsertFilePage_dtor	real	
 0091e888	37	InsertFilePage_dtor_deleting	todo	
 0091e8ae	1	FUN_0091e8ae	todo	
 0091e8b0	24	LocalTransfer_vt0	qtplumb	
@@ -26886,7 +26886,7 @@
 00924f52	124	FUN_00924f52	todo	
 00924fce	124	FUN_00924fce	todo	
 0092504a	98	FUN_0092504a	todo	
-009250ac	98	FUN_009250ac	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
+009250ac	98	FUN_009250ac	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
 0092510e	112	FUN_0092510e	todo	
 0092517e	14	FUN_0092517e	todo	
 0092518c	94	FUN_0092518c	todo	
@@ -26907,7 +26907,7 @@
 009252d4	15	FUN_009252d4	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/MarkersStore.h
 009252e4	15	FUN_009252e4	todo	
 009252f4	15	FUN_009252f4	ref	src/Editor/Engine/EditorEngine.cpp
-00925304	12	FUN_00925304	ref	src/Editor/Engine/EditorEngine.cpp
+00925304	12	FUN_00925304	real	src/Editor/Engine/EditorEngine.cpp
 00925310	40	FUN_00925310	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
 00925338	26	FUN_00925338	ref	src/Editor/Engine/EditorEngine.cpp
 00925352	119	FUN_00925352	todo	
@@ -27133,7 +27133,7 @@
 00927efc	26	FUN_00927efc	todo	
 00927f16	223	FUN_00927f16	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MatchEngine.cpp
 0092800e	12	FUN_0092800e	todo	
-0092801a	12	FUN_0092801a	ref	src/Editor/Engine/ENodes.h,src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MarkersStore.h
+0092801a	12	FUN_0092801a	real	src/Editor/Engine/ENodes.h,src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MarkersStore.h
 00928026	104	FUN_00928026	todo	
 0092808e	110	FUN_0092808e	todo	
 009280fc	25	FUN_009280fc	todo	
@@ -27312,7 +27312,7 @@
 00930fec	722	FUN_00930fec	todo	
 009312ce	8224	FUN_009312ce	todo	
 00933366	892	FUN_00933366	ref	src/Editor/Engine/EditorEngine.cpp
-00933738	240	FUN_00933738	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
+00933738	240	FUN_00933738	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
 00933830	1544	FUN_00933830	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
 00933e5e	309	FUN_00933e5e	cleanup	
 00933f9c	572	FUN_00933f9c	todo	
@@ -27445,10 +27445,10 @@
 0093f7aa	707	FUN_0093f7aa	ref	src/Editor/Engine/ENodes.h,src/Editor/Engine/EditorEngine.cpp
 0093fa6e	112	FUN_0093fa6e	cleanup	
 0093faf2	330	FUN_0093faf2	todo	
-0093fc60	546	FUN_0093fc60	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h,src/Editor/Engine/ENodes.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MarkersStore.h,src/Editor/Engine/ModTrack.h
+0093fc60	546	FUN_0093fc60	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h,src/Editor/Engine/ENodes.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MarkersStore.h,src/Editor/Engine/ModTrack.h
 0093fe8f	500	FUN_0093fe8f	todo	
 00940090	865	strvec_sort	todo	
-00940400	850	runstyles_insert_space_b	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h,src/Editor/Engine/ModTrack.h
+00940400	850	runstyles_insert_space_b	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h,src/Editor/Engine/ModTrack.h
 00940760	51	FUN_00940760	todo	
 00940794	8	FUN_00940794	todo	
 0094079c	37	FUN_0094079c	todo	
@@ -27856,7 +27856,7 @@
 0095210f	226	FUN_0095210f	cleanup	
 009521f2	179	FUN_009521f2	todo	
 009522a6	390	FUN_009522a6	todo	
-00952430	29	RGBAImage_metaObject	real	
+00952430	29	RGBAImage_metaObject	qtplumb	
 0095244e	23	RGBAImage_qt_metacast	qtplumb	
 00952465	6	thunk_FUN_0095246b	todo	
 0095246b	51	FUN_0095246b	todo	
@@ -27910,7 +27910,7 @@
 00954ad6	1008	runs_readStyle64At	todo	
 00954ee0	53	FUN_00954ee0	todo	
 00954f16	292	FUN_00954f16	todo	
-00955042	29	CompleteList_dtor	real	src/Widgets/Controls/CompleteListFace.h
+00955042	29	CompleteList_dtor	ref	src/Widgets/Controls/CompleteListFace.h
 0095505f	6	FUN_0095505f	todo	
 00955066	23	CompleteList_dtor_deleting	todo	
 0095507d	6	FUN_0095507d	todo	
@@ -27934,9 +27934,9 @@
 009555e8	356	FUN_009555e8	cleanup	
 0095574c	130	FUN_0095574c	todo	
 009557e0	101	FUN_009557e0	todo	
-00955856	1282	CompleteModel_dtor	real	src/Widgets/Controls/CompleteModelFace.h
+00955856	1282	CompleteModel_dtor	ref	src/Widgets/Controls/CompleteModelFace.h
 00955d58	23	CompleteModel_dtor_deleting	todo	
-00955d70	85	CompleteModel_vt15	ref	src/Widgets/Controls/CompleteModelFace.h
+00955d70	85	CompleteModel_vt15	real	src/Widgets/Controls/CompleteModelFace.h
 00955dc6	704	s_king__snippet_955dc6	todo	
 009560a6	339	FUN_009560a6	todo	
 0095620a	301	FUN_0095620a	todo	
@@ -28199,7 +28199,7 @@
 0096a06e	127	runstyles_delete_chars	ref	src/Editor/Engine/ModTrack.h
 0096a0ee	393	FUN_0096a0ee	cleanup	
 0096a280	120	FUN_0096a280	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
-0096a2f8	248	piecetable_init	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h,src/Editor/Engine/ModTrack.h
+0096a2f8	248	piecetable_init	real	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h,src/Editor/Engine/ModTrack.h
 0096a400	664	FUN_0096a400	ref	src/Editor/Config/DeepEngineFace.cpp,src/Editor/Config/DeepEngineFace.h
 0096a6a0	140	runstyles_insert_chars	todo	
 0096a72c	967	runs_readStylesAt	todo	
@@ -28339,7 +28339,7 @@
 0096d5e6	53	FUN_0096d5e6	ref	src/Editor/Engine/EditorEngine.cpp
 0096d620	76	FUN_0096d620	ref	src/Editor/Engine/ENodes.h,src/Editor/Engine/EditorEngine.cpp
 0096d66c	24	FUN_0096d66c	todo	
-0096d684	514	ScanTask_metaObject	real	src/Editor/Engine/ENodes.h
+0096d684	514	ScanTask_metaObject	ref	src/Editor/Engine/ENodes.h
 0096d886	23	ScanTask_qt_metacast	qtplumb	
 0096d89e	357	FUN_0096d89e	ref	src/Editor/Engine/ENodes.h
 0096da0c	185	FUN_0096da0c	todo	
@@ -28777,7 +28777,7 @@
 009975c2	5	FUN_009975c2	todo	
 009975c8	5	FUN_009975c8	todo	
 009975ce	16	FUN_009975ce	todo	
-009975de	59	FUN_009975de	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MarkersStore.h
+009975de	59	FUN_009975de	real	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MarkersStore.h
 0099761a	85	FUN_0099761a	todo	
 00997670	48	FUN_00997670	ref	src/Editor/Engine/MarkersStore.h
 009976a0	15	FUN_009976a0	todo	
@@ -28798,9 +28798,9 @@
 009981f8	343	FUN_009981f8	todo	
 00998360	400	FUN_00998360	todo	
 00998500	375	FUN_00998500	todo	
-00998678	298	FUN_00998678	ref	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MarkersStore.h
+00998678	298	FUN_00998678	real	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MarkersStore.h
 009987a2	123	FUN_009987a2	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/MarkersStore.h
-0099881e	196	FUN_0099881e	ref	src/Editor/Engine/EditorEngine.cpp
+0099881e	196	FUN_0099881e	real	src/Editor/Engine/EditorEngine.cpp
 009988e2	176	FUN_009988e2	ref	src/Editor/Engine/EditorEngine.cpp
 00998992	1978	codec_toUcs4	cleanup	
 0099916e	139	FUN_0099916e	todo	
@@ -31054,7 +31054,7 @@
 00a66062	318	FUN_00a66062	todo	
 00a661a0	201	FUN_00a661a0	ref	src/Editor/Engine/EditorEngine.cpp
 00a6626a	2165	FUN_00a6626a	ref	src/Editor/Engine/EditorEngine.cpp
-00a66ae8	1031	FUN_00a66ae8	ref	src/Editor/Engine/EditorEngine.cpp
+00a66ae8	1031	FUN_00a66ae8	real	src/Editor/Engine/EditorEngine.cpp
 00a66f10	500	s_text_controlChar_a66f10	todo	
 00a6710c	362	FUN_00a6710c	ref	src/Editor/Engine/EditorEngine.cpp
 00a67276	206	s_text_folded_a67276	todo	
@@ -31308,7 +31308,7 @@
 00a7e796	188	FUN_00a7e796	todo	
 00a7e866	12	FUN_00a7e866	ref	src/Actions/ActionRegistryFace.cpp,src/App/StartupChain.cpp,src/Editor/Engine/KeymapEngine.cpp,src/Editor/Engine/KeymapEngine.h
 00a7e872	1100	FUN_00a7e872	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
-00a7ecde	1302	yaml_toQVariant	ref	src/Editor/Config/CTerminalConfig.cpp,src/Editor/Engine/KeymapEngine.cpp
+00a7ecde	1302	yaml_toQVariant	real	src/Editor/Config/CTerminalConfig.cpp,src/Editor/Engine/KeymapEngine.cpp
 00a7f24a	1997	FUN_00a7f24a	cleanup	
 00a7fae0	195	FUN_00a7fae0	todo	
 00a7fbb6	18	FUN_00a7fbb6	todo	
@@ -31445,8 +31445,8 @@
 00a83f74	336	FUN_00a83f74	todo	
 00a840c4	34	FUN_00a840c4	todo	
 00a840e6	21	FUN_00a840e6	todo	
-00a840fc	108	FUN_00a840fc	ref	src/Editor/Engine/EditorEngine.cpp
-00a84168	79	FUN_00a84168	ref	src/Editor/Engine/EditorEngine.cpp
+00a840fc	108	FUN_00a840fc	real	src/Editor/Engine/EditorEngine.cpp
+00a84168	79	FUN_00a84168	real	src/Editor/Engine/EditorEngine.cpp
 00a841b8	24	FUN_00a841b8	todo	
 00a841d0	52	FUN_00a841d0	todo	
 00a84204	62	FUN_00a84204	ref	src/Editor/Engine/MarkersStore.h
@@ -32016,7 +32016,7 @@
 00aeee40	17	FUN_00aeee40	todo	
 00aeee60	14	FUN_00aeee60	todo	
 00aeee70	400	FUN_00aeee70	todo	
-00aef040	401	FUN_00aef040	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/Editor/Config/CGlobalConfigFace.cpp
+00aef040	401	FUN_00aef040	real	src/App/StateStore.cpp,src/App/StateStore.h,src/Editor/Config/CGlobalConfigFace.cpp
 00aef210	72	FUN_00aef210	todo	
 00aef260	59	json_size_or_int_get	todo	
 00aef2b0	81	FUN_00aef2b0	todo	
@@ -34394,7 +34394,7 @@
 00b421b0	9	FUN_00b421b0	todo	
 00b421c0	220	FUN_00b421c0	ref	src/Editor/Engine/MarkersStore.h
 00b422b0	24	FUN_00b422b0	todo	
-00b422d0	2750	FUN_00b422d0	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MatchEngine.cpp,src/Editor/Engine/MatchEngine.h,src/Editor/Engine/OnigSearch.cpp,src/Editor/Engine/OnigSearch.h
+00b422d0	2750	FUN_00b422d0	real	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MatchEngine.cpp,src/Editor/Engine/MatchEngine.h,src/Editor/Engine/OnigSearch.cpp,src/Editor/Engine/OnigSearch.h
 00b42e10	28	FUN_00b42e10	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/MatchEngine.h
 00b42e30	5	FUN_00b42e30	todo	
 00b42e40	4	FUN_00b42e40	todo	
