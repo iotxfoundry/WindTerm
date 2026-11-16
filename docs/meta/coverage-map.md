@@ -28,20 +28,20 @@
 | `Widgets` | 6 | 741 | 3 | 4 | 0 |
 | `Widgets/Bars` | 40 | 1813 | 18 | 68 | 22 |
 | `Widgets/Controls` | 100 | 5228 | 67 | 437 | 79 |
-| `Widgets/Dialogs` | 110 | 5615 | 53 | 571 | 230 |
+| `Widgets/Dialogs` | 114 | 5692 | 53 | 590 | 240 |
 | `Widgets/Palette` | 4 | 182 | 1 | 1 | 0 |
 | `Widgets/Panes` | 25 | 1319 | 18 | 128 | 21 |
 | `Widgets/Settings` | 26 | 3378 | 27 | 350 | 109 |
 | `Widgets/Views` | 52 | 3811 | 24 | 133 | 60 |
 | `Windows/Kit` | 13 | 2766 | 11 | 431 | 43 |
 | `Windows/Mux` | 12 | 2947 | 9 | 635 | 27 |
-| **合计** | **691** | **72254** | **460** | **5614** | **1412** |
+| **合计** | **695** | **72331** | **460** | **5633** | **1422** |
 
 ## 2. 被引用最多的地址（多为共享腿，不要重复实现）
 
 | 地址 | 文件数 | 位置 |
 |---|---:|---|
-| `FUN_006b2420` | 17 | src/Widgets/Dialogs/DefaultEditorDialogFace.h<br>src/Widgets/Dialogs/FocusModeDialogFace.cpp<br>src/Widgets/Dialogs/FocusModeDialogFace.h<br>src/Widgets/Dialogs/HighlightTextDialogFace.cpp |
+| `FUN_006b2420` | 19 | src/Widgets/Dialogs/DefaultEditorDialogFace.h<br>src/Widgets/Dialogs/FilterPaneConnect.cpp<br>src/Widgets/Dialogs/FilterPaneConnect.h<br>src/Widgets/Dialogs/FocusModeDialogFace.cpp |
 | `FUN_00692ef0` | 11 | src/Actions/ToolBarBuilder.cpp<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Windows/Kit/KitWindowAssemblyFace.cpp |
 | `FUN_00692a70` | 10 | src/Actions/ActionRegistryFace.h<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h |
 | `FUN_00809d78` | 9 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Editor/Config/CTerminalConfig.cpp<br>src/Editor/Config/CTerminalConfig.h |

@@ -293,6 +293,7 @@
 00561c9e	src/Widgets/Views/LockScreenFace.h
 00561d28	src/Widgets/Views/LockScreenFace.cpp
 00561d28	src/Widgets/Views/LockScreenFace.h
+0056200c	src/Widgets/Dialogs/FilterPaneConnect.h
 005628c0	src/Widgets/Dialogs/SshAuthTabBuild.cpp
 005628c0	src/Widgets/Dialogs/SshAuthTabBuild.h
 005631dc	src/Widgets/Settings/TriggerPageFace.cpp
@@ -1419,6 +1420,8 @@
 00651a4a	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
 00652c5a	src/Widgets/Dialogs/OneKeySessionTree.cpp
 00652c5a	src/Widgets/Dialogs/OneKeySessionTree.h
+00652c5a	src/Widgets/Dialogs/RowActionDispatcher.cpp
+00652c5a	src/Widgets/Dialogs/RowActionDispatcher.h
 006591e4	src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp
 006591e4	src/Widgets/Dialogs/OneKeyDuplicateCmd.h
 00659460	src/Widgets/Dialogs/OneKeyDialogFace.cpp
@@ -2148,6 +2151,8 @@
 006b22e6	src/Widgets/Dialogs/DefaultEditorDialogFace.h
 006b23b0	src/Widgets/Dialogs/DefaultEditorDialogFace.h
 006b2420	src/Widgets/Dialogs/DefaultEditorDialogFace.h
+006b2420	src/Widgets/Dialogs/FilterPaneConnect.cpp
+006b2420	src/Widgets/Dialogs/FilterPaneConnect.h
 006b2420	src/Widgets/Dialogs/FocusModeDialogFace.cpp
 006b2420	src/Widgets/Dialogs/FocusModeDialogFace.h
 006b2420	src/Widgets/Dialogs/HighlightTextDialogFace.cpp
@@ -2282,6 +2287,8 @@
 006bef36	src/Widgets/Dialogs/OneKeyDialogPages.cpp
 006bef64	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006beff0	src/Widgets/Dialogs/OneKeyDialogPages.h
+006beff0	src/Widgets/Dialogs/RowActionDispatcher.cpp
+006beff0	src/Widgets/Dialogs/RowActionDispatcher.h
 006bf0d8	src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp
 006bf0d8	src/Widgets/Dialogs/OneKeyDuplicateCmd.h
 006bf0d8	src/Widgets/Dialogs/OneKeyOpenNameDialog.cpp
@@ -2380,6 +2387,13 @@
 006c4ac8	src/Widgets/Dialogs/OneKeyLockLeg.cpp
 006c4af0	src/Widgets/Dialogs/OneKeyLockLeg.cpp
 006c4b41	src/Widgets/Dialogs/OneKeyLockLeg.cpp
+006c4b9d	src/Widgets/Dialogs/RowActionDispatcher.cpp
+006c4be4	src/Widgets/Dialogs/RowActionDispatcher.cpp
+006c4c07	src/Widgets/Dialogs/RowActionDispatcher.cpp
+006c4d2f	src/Widgets/Dialogs/RowActionDispatcher.cpp
+006c4d51	src/Widgets/Dialogs/RowActionDispatcher.cpp
+006c4dfa	src/Widgets/Dialogs/RowActionDispatcher.cpp
+006c4e85	src/Widgets/Dialogs/RowActionDispatcher.cpp
 006c4fa0	src/Widgets/Dialogs/OneKeyDialogPages.h
 006c4fc5	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006c4ff1	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
@@ -2409,6 +2423,10 @@
 006c571b	src/Widgets/Dialogs/OneKeyVariantEntry.h
 006c5aad	src/Widgets/Dialogs/OneKeyVariantEntry.cpp
 006c5aad	src/Widgets/Dialogs/OneKeyVariantEntry.h
+006c5d50	src/Widgets/Dialogs/FilterPaneConnect.cpp
+006c5d50	src/Widgets/Dialogs/FilterPaneConnect.h
+006c5e40	src/Widgets/Dialogs/FilterPaneConnect.cpp
+006c5e40	src/Widgets/Dialogs/FilterPaneConnect.h
 006c5e84	src/Widgets/Dialogs/TableItemDialogDtor.cpp
 006c5e94	src/Widgets/Dialogs/TableItemDialogDtor.cpp
 006c5eed	src/Widgets/Dialogs/TableItemDialogDtor.cpp
@@ -2417,9 +2435,18 @@
 006c5f74	src/Widgets/Dialogs/TableItemDialogDtor.cpp
 006c5f8b	src/Widgets/Dialogs/SshAuthTabBuild.cpp
 006c5f8b	src/Widgets/Dialogs/SshAuthTabBuild.h
+006c5fc9	src/Widgets/Dialogs/FilterPaneConnect.cpp
+006c5fc9	src/Widgets/Dialogs/FilterPaneConnect.h
 006c63c4	src/Widgets/Dialogs/OneKeyVariantEntry.cpp
 006c6401	src/Widgets/Dialogs/OneKeyVariantEntry.cpp
+006c6464	src/Widgets/Dialogs/FilterPaneConnect.cpp
+006c647e	src/Widgets/Dialogs/FilterPaneConnect.cpp
+006c64ad	src/Widgets/Dialogs/FilterPaneConnect.cpp
+006c65e2	src/Widgets/Dialogs/FilterPaneConnect.cpp
 006c65e2	src/Widgets/Dialogs/TableItemDialogDtor.h
+006c662a	src/Widgets/Dialogs/FilterPaneConnect.cpp
+006c6672	src/Widgets/Dialogs/FilterPaneConnect.cpp
+006c66ba	src/Widgets/Dialogs/FilterPaneConnect.cpp
 006c68a4	src/Widgets/Dialogs/SshAuthTabBuild.cpp
 006c68bd	src/Widgets/Dialogs/SshAuthTabBuild.cpp
 006c6901	src/Widgets/Dialogs/SshAuthTabBuild.cpp
@@ -2437,6 +2464,8 @@
 006c7280	src/Widgets/Dialogs/ExpectDialogFace.cpp
 006c7280	src/Widgets/Dialogs/ExpectDialogFace.h
 006c7280	src/Widgets/Dialogs/ExpectDialogRows.h
+006c90c0	src/Widgets/Dialogs/RowActionDispatcher.cpp
+006c90c0	src/Widgets/Dialogs/RowActionDispatcher.h
 006c955c	src/Widgets/Dialogs/PasswordDialogFace.cpp
 006c955c	src/Widgets/Dialogs/PasswordDialogFace.h
 006c9e70	src/Widgets/Dialogs/PasswordDialogFace.cpp
@@ -5037,6 +5066,8 @@
 0081018f	src/Sessions/Core/WorkspaceLoader.cpp
 00810230	src/Sessions/Core/WorkspaceLoader.cpp
 008109c6	src/Widgets/Panes/SessionPane.h
+00810b5e	src/Widgets/Dialogs/RowActionDispatcher.cpp
+00810b5e	src/Widgets/Dialogs/RowActionDispatcher.h
 00810ce5	src/App/StateStore.cpp
 00810d08	src/App/StateStore.cpp
 00810d6e	src/Sessions/Core/WorkspaceLoader.cpp
@@ -6874,6 +6905,8 @@
 008f0b38	src/Widgets/Bars/HighlightTextBarFace.h
 008f0ffa	src/Widgets/Settings/TriggerPageFace.cpp
 008f0ffa	src/Widgets/Settings/TriggerPageFace.h
+008f12ba	src/Widgets/Dialogs/FilterPaneConnect.cpp
+008f12ba	src/Widgets/Dialogs/FilterPaneConnect.h
 008f12ba	src/Widgets/Dialogs/TableItemDialogDtor.h
 008f6608	src/Widgets/Bars/TabBarFace.h
 008f6608	src/Widgets/Controls/TabGroup.cpp
@@ -6897,6 +6930,8 @@
 008f9060	src/Widgets/Controls/CompleterFace.cpp
 008f92e2	src/Widgets/Controls/SearchEditFace.cpp
 008f92e2	src/Widgets/Controls/SearchEditFace.h
+008fa97a	src/Widgets/Dialogs/FilterPaneConnect.cpp
+008fa97a	src/Widgets/Dialogs/FilterPaneConnect.h
 008fa97a	src/Widgets/Dialogs/InsertFileDialogFace.cpp
 008fa97a	src/Widgets/Dialogs/InsertFileDialogFace.h
 008fae60	src/Actions/SlipButtonFace.cpp

@@ -19,14 +19,14 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1000 | 2.58% | 445145 | 5.80% |
+| 真实现 | 1002 | 2.59% | 447245 | 5.83% |
 | 半成品 | 30 | 0.08% | 13050 | 0.17% |
-| 引用档 | 2148 | 5.54% | 776244 | 10.12% |
-| 未触及(真工作) | 20557 | 53.05% | 5436323 | 70.86% |
-| 异常清理块(非函数) | 13943 | 35.98% | 778317 | 10.15% |
+| 引用档 | 2153 | 5.56% | 778105 | 10.14% |
+| 未触及(真工作) | 20551 | 53.04% | 5433052 | 70.82% |
+| 异常清理块(非函数) | 13942 | 35.98% | 777627 | 10.14% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
-| **真工作分母** | **23735** | — | — | — |
+| **真工作分母** | **23736** | — | — | — |
 
 > 真工作分母 = 合计 − 异常清理块 − Qt 元数据桩。「未触及(真工作)」一栏才是真正的待办量。
 
@@ -243,6 +243,8 @@
 | `src/Widgets/Controls/SwitchButtonFace.h` | 1 | 0 | 1 |
 | `src/Widgets/Dialogs/DefaultEditorDialogFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/DefaultEditorDialogFace.h` | 1 | 0 | 4 |
+| `src/Widgets/Dialogs/FilterPaneConnect.cpp` | 1 | 0 | 5 |
+| `src/Widgets/Dialogs/FilterPaneConnect.h` | 1 | 0 | 6 |
 | `src/Widgets/Dialogs/HelpDialogFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/HelpDialogFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/MsgBoxFace.cpp` | 1 | 0 | 1 |

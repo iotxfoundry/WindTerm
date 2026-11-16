@@ -13993,7 +13993,7 @@
 00561c9e	129	FUN_00561c9e	stub	src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
 00561d28	226	FUN_00561d28	ref	src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
 00561e30	424	FUN_00561e30	todo	
-0056200c	840	FUN_0056200c	todo	
+0056200c	840	FUN_0056200c	ref	src/Widgets/Dialogs/FilterPaneConnect.h
 0056237e	501	FUN_0056237e	todo	
 00562596	507	FUN_00562596	todo	
 005627b6	134	FUN_005627b6	todo	
@@ -16951,7 +16951,7 @@
 0065274e	1044	s_expect_username_65274e	todo	
 00652bf6	83	FUN_00652bf6	todo	
 00652c4a	15	FUN_00652c4a	real	
-00652c5a	235	FUN_00652c5a	ref	src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h
+00652c5a	235	FUN_00652c5a	ref	src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h,src/Widgets/Dialogs/RowActionDispatcher.cpp,src/Widgets/Dialogs/RowActionDispatcher.h
 00652d46	866	s_session_oneKey_652d46	todo	
 0065312e	494	s_session_oneKeyType_65312e	cleanup	
 00653362	1064	s_expect_username_653362	todo	
@@ -18123,7 +18123,7 @@
 006b22e6	165	FUN_006b22e6	real	src/Widgets/Dialogs/DefaultEditorDialogFace.cpp,src/Widgets/Dialogs/DefaultEditorDialogFace.h
 006b239c	18	FUN_006b239c	todo	
 006b23b0	102	FUN_006b23b0	ref	src/Widgets/Dialogs/DefaultEditorDialogFace.h
-006b2420	102	FUN_006b2420	ref	src/Widgets/Dialogs/DefaultEditorDialogFace.h,src/Widgets/Dialogs/FocusModeDialogFace.cpp,src/Widgets/Dialogs/FocusModeDialogFace.h,src/Widgets/Dialogs/HighlightTextDialogFace.cpp,src/Widgets/Dialogs/HighlightTextDialogFace.h,src/Widgets/Dialogs/LogDialogFace.cpp,src/Widgets/Dialogs/MasterPasswordDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/PasswordDialogFace.cpp,src/Widgets/Dialogs/PasteDialogFace.cpp,src/Widgets/Dialogs/PlaySoundDialogFace.h,src/Widgets/Dialogs/ProfileDialogFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.h,src/Widgets/Dialogs/SessionGroupDialogFace.cpp,src/Widgets/Dialogs/SessionGroupDialogFace.h,src/Widgets/Dialogs/SessionTriggerDialogFace.cpp,src/Widgets/Dialogs/SessionTriggerDialogFace.h
+006b2420	102	FUN_006b2420	ref	src/Widgets/Dialogs/DefaultEditorDialogFace.h,src/Widgets/Dialogs/FilterPaneConnect.cpp,src/Widgets/Dialogs/FilterPaneConnect.h,src/Widgets/Dialogs/FocusModeDialogFace.cpp,src/Widgets/Dialogs/FocusModeDialogFace.h,src/Widgets/Dialogs/HighlightTextDialogFace.cpp,src/Widgets/Dialogs/HighlightTextDialogFace.h,src/Widgets/Dialogs/LogDialogFace.cpp,src/Widgets/Dialogs/MasterPasswordDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/PasswordDialogFace.cpp,src/Widgets/Dialogs/PasteDialogFace.cpp,src/Widgets/Dialogs/PlaySoundDialogFace.h,src/Widgets/Dialogs/ProfileDialogFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.h,src/Widgets/Dialogs/SessionGroupDialogFace.cpp,src/Widgets/Dialogs/SessionGroupDialogFace.h,src/Widgets/Dialogs/SessionTriggerDialogFace.cpp,src/Widgets/Dialogs/SessionTriggerDialogFace.h
 006b2490	124	FUN_006b2490	todo	
 006b250c	159	FUN_006b250c	todo	
 006b25ab	229	FUN_006b25ab	todo	
@@ -18230,7 +18230,7 @@
 006bedc0	342	FUN_006bedc0	real	src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp
 006bef36	45	FUN_006bef36	stub	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogPages.cpp
 006bef64	139	FUN_006bef64	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
-006beff0	232	FUN_006beff0	ref	src/Widgets/Dialogs/OneKeyDialogPages.h
+006beff0	232	FUN_006beff0	ref	src/Widgets/Dialogs/OneKeyDialogPages.h,src/Widgets/Dialogs/RowActionDispatcher.cpp,src/Widgets/Dialogs/RowActionDispatcher.h
 006bf0d8	119	FUN_006bf0d8	ref	src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp,src/Widgets/Dialogs/OneKeyDuplicateCmd.h,src/Widgets/Dialogs/OneKeyOpenNameDialog.cpp,src/Widgets/Dialogs/OneKeyOpenNameDialog.h
 006bf160	1088	s_king__oneKeyAccount_6bf160	todo	
 006bf64e	180	FUN_006bf64e	todo	
@@ -18263,7 +18263,7 @@
 006c45c4	429	FUN_006c45c4	real	
 006c4792	642	FUN_006c4792	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
 006c4a56	227	FUN_006c4a56	real	
-006c4b51	1038	view_handleRowAction	todo	
+006c4b51	1038	view_handleRowAction	real	
 006c4fa0	776	s_OneKeyPageSession_6c4fa0	real	src/Widgets/Dialogs/OneKeyDialogPages.h
 006c5300	639	FUN_006c5300	real	
 006c55c0	206	FUN_006c55c0	todo	
@@ -18297,18 +18297,18 @@
 006c5c00	102	FUN_006c5c00	todo	
 006c5c70	108	FUN_006c5c70	todo	
 006c5ce0	112	FUN_006c5ce0	todo	
-006c5d50	102	FUN_006c5d50	todo	
+006c5d50	102	FUN_006c5d50	ref	src/Widgets/Dialogs/FilterPaneConnect.cpp,src/Widgets/Dialogs/FilterPaneConnect.h
 006c5db6	55	TableItemDialog_dtor	todo	
 006c5ded	69	FUN_006c5ded	todo	
-006c5e40	288	FUN_006c5e40	real	
+006c5e40	288	FUN_006c5e40	real	src/Widgets/Dialogs/FilterPaneConnect.cpp,src/Widgets/Dialogs/FilterPaneConnect.h
 006c5f8b	62	FUN_006c5f8b	ref	src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h
-006c5fc9	117	FUN_006c5fc9	todo	
+006c5fc9	117	FUN_006c5fc9	ref	src/Widgets/Dialogs/FilterPaneConnect.cpp,src/Widgets/Dialogs/FilterPaneConnect.h
 006c605a	582	FUN_006c605a	todo	
 006c62f0	82	FUN_006c62f0	todo	
 006c6342	68	TableItemDialog_dtor_deleting	todo	
 006c6386	43	qstring_equals_utf8	todo	
 006c63b1	135	FUN_006c63b1	real	
-006c644c	1062	filterPane_connectSignals	todo	
+006c644c	1062	filterPane_connectSignals	real	
 006c6880	1728	ssh_authTabBuild	real	
 006c7080	254	FUN_006c7080	real	src/Widgets/Dialogs/TableItemDialogFace.cpp,src/Widgets/Dialogs/TableItemDialogFace.h
 006c71e0	27	qlist_disposeIfShared	todo	
@@ -18324,7 +18324,7 @@
 006c8edc	114	FUN_006c8edc	todo	
 006c8f4e	114	FUN_006c8f4e	todo	
 006c8fc0	184	FUN_006c8fc0	todo	
-006c90c0	690	FUN_006c90c0	cleanup	
+006c90c0	690	FUN_006c90c0	ref	src/Widgets/Dialogs/RowActionDispatcher.cpp,src/Widgets/Dialogs/RowActionDispatcher.h
 006c9490	195	FUN_006c9490	todo	
 006c955c	627	FUN_006c955c	stub	src/Widgets/Dialogs/PasswordDialogFace.cpp,src/Widgets/Dialogs/PasswordDialogFace.h
 006c97d0	1552	s_TitleLabel_6c97d0	todo	
@@ -22249,7 +22249,7 @@
 00810a30	106	FUN_00810a30	todo	
 00810aa2	101	FUN_00810aa2	todo	
 00810b10	78	FUN_00810b10	todo	
-00810b5e	112	s_session_protocol_810b5e	todo	
+00810b5e	112	s_session_protocol_810b5e	ref	src/Widgets/Dialogs/RowActionDispatcher.cpp,src/Widgets/Dialogs/RowActionDispatcher.h
 00810bd6	112	s_session_system_810bd6	todo	
 00810c4e	258	FUN_00810c4e	todo	
 00810d6e	1760	s_session_protocol_810d6e	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Views/TerminalWidget.cpp
@@ -25372,7 +25372,7 @@
 008f121b	63	FUN_008f121b	todo	
 008f1260	24	SearchEdit_vt0	qtplumb	
 008f1278	66	LineEdit_dtor	todo	
-008f12ba	52	FUN_008f12ba	ref	src/Widgets/Dialogs/TableItemDialogDtor.h
+008f12ba	52	FUN_008f12ba	ref	src/Widgets/Dialogs/FilterPaneConnect.cpp,src/Widgets/Dialogs/FilterPaneConnect.h,src/Widgets/Dialogs/TableItemDialogDtor.h
 008f12ee	94	LineEdit_dtor_deleting	todo	
 008f134c	59	FUN_008f134c	todo	
 008f1388	89	FUN_008f1388	todo	
@@ -25797,7 +25797,7 @@
 008fa8b8	103	IconSelector_dtor	todo	
 008fa920	24	PathEdit_metaObject	qtplumb	
 008fa938	66	PathEdit_qt_metacast	qtplumb	
-008fa97a	16	FUN_008fa97a	ref	src/Widgets/Dialogs/InsertFileDialogFace.cpp,src/Widgets/Dialogs/InsertFileDialogFace.h
+008fa97a	16	FUN_008fa97a	ref	src/Widgets/Dialogs/FilterPaneConnect.cpp,src/Widgets/Dialogs/FilterPaneConnect.h,src/Widgets/Dialogs/InsertFileDialogFace.cpp,src/Widgets/Dialogs/InsertFileDialogFace.h
 008fa98a	52	FUN_008fa98a	todo	
 008fa9be	87	PathEdit_qt_metacall	qtplumb	
 008faa16	102	FUN_008faa16	todo	
