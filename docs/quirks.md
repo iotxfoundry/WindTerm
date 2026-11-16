@@ -143,3 +143,14 @@
 
 - **终审办法**(留到能编译时):写一行 `static_cast<PathEdit *>(safeEditPtr)`,
   能编过 = dtor 链对;报 "not a base" = superdata 对。**不要在此之前改继承**。
+
+## #38 "复制副本"命名在无扩展名时留尾随点(2026-11-16)
+
+- 出处 `0x008ebe4e`(1073B,`file_uniqueCopyName`)。非追加模式下:
+  `out = baseName + suffix + "." + completeSuffix()`,那个 `'.'` 是
+  **无条件** `QString::insert(0, '.')` 插进去的。
+- 后果:对 `readme`(无扩展名)复制得到 **`readme - Copy.`** —— 末尾多一个点。
+  对 `a.txt` 则正常得 `a - Copy.txt`。
+- 与 #36 同族:**"无条件加分隔符"** 的写法在空字段上会留下残渣。
+- **不修**。改名逻辑一旦动,`exists` 判定链与用户可见文件名同时变,
+  属可见行为;留到与原版 GUI 对表时再裁。

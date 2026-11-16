@@ -19,9 +19,13 @@ class QLabel;
 //     "-E" → "Rename"     (0xc9da27)
 //     "-r" → "Resume"     (0xc8ab2f)
 //     ""   → "Skip"       (0xc9da2e)
-//   label->setBuddy(combo);行加入由调用方完成(本函数不 addRow)。
+//   label->setBuddy(combo);**本函数自己 addWidget**(批 386 纠):
+//     addWidget(grid, label, row, 0, 0)
+//     addWidget(grid, combo, row, 1, 0)
+//   ⇒ 第三形参是**行号 int**,不是 outLabel;宿主第二槽 host[1] 是
+//     **QGridLayout**,不是字符串(语料 `param_1[1]`)。
 class TransferAskFace {
 public:
-	// 返回 combo(宿主 +0x40);label 由 outLabel 带出(可空)。
-	static QComboBox *addOverwriteCombo(QWidget *host, bool withAppend, QLabel **outLabel = nullptr);
+	// host[0] = 宿主 QWidget,host[1] = 页的 QGridLayout。
+	static void addOverwriteCombo(QWidget **host, bool withAppend, int row);
 };

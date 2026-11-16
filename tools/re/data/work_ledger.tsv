@@ -18193,7 +18193,7 @@
 006b9fd0	124	FUN_006b9fd0	todo	
 006ba04c	1482	dialog_add_yn_combo	todo	
 006ba6d6	17	FUN_006ba6d6	todo	
-006ba6e8	1045	serialForm_addHexRow	todo	
+006ba6e8	1045	serialForm_addHexRow	real	
 006bab56	162	FUN_006bab56	todo	
 006bac00	17	FUN_006bac00	todo	
 006bac12	759	FUN_006bac12	todo	
@@ -25153,7 +25153,7 @@
 008eb7f2	236	FUN_008eb7f2	todo	
 008eb8e6	34	FUN_008eb8e6	todo	
 008eb908	1296	FUN_008eb908	todo	
-008ebe4e	1073	file_uniqueCopyName	todo	
+008ebe4e	1073	file_uniqueCopyName	real	
 008ec2d6	335	FUN_008ec2d6	ref	src/Sessions/Transfers/SftpTransferFace.cpp,src/Sessions/Transfers/SftpTransferFace.h
 008ec426	23	FUN_008ec426	todo	
 008ec43e	170	FUN_008ec43e	todo	
