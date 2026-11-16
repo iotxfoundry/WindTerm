@@ -46,8 +46,9 @@ void textViewBufSubString(TextView &view, qint64 from, qint64 to,
 	}
 	if (result.convert(QMetaType::fromType<std::string>())) {
 		out = *static_cast<const std::string *>(result.constData());
-	else
-		out.clear();                                  // 转换失败置空
+	} else {
+		out.clear();                              // 转换失败置空
+	}
 }
 
 // 0x005c63d8(103B)真身:同面 QByteArray 出参(subData 槽体)。
