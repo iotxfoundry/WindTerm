@@ -519,6 +519,14 @@ public:
 
 	void lineFromPoint(const QVariant &pt);          // 0x005c19d0(0x75d0+0x75aa)
 
+	void setRegister(const QString &key, const QVariant &value); // 0x005c6fae
+	int  removeRegister(const QString &key);                     // 0x005c6ee6
+
+	void setIndentSizeNotify(int v);                 // 0x005c1416(0x7585+indentChanged)
+	void setTabSizeNotify(int v);                    // 0x005c1504(0x75c4)
+	void setUseTabPositionNotify(int v);             // 0x005c15f2(0x75c5)
+	void untabifyNotify();                           // 0x005cc61e(0x4ee4)
+
 	QVariant sendEditorRet(uint cmd);                       // ret 包装(语料 ret 参同形)
 	QVariant sendEditorArg(uint cmd, const QVariant &a);
 	QVariant sendEditorArg2(uint cmd, const QVariant &a, const QVariant &b);
