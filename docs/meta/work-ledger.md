@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1048 | 2.70% | 465216 | 6.06% |
+| 真实现 | 1057 | 2.73% | 473231 | 6.17% |
 | 半成品 | 29 | 0.07% | 14144 | 0.18% |
-| 引用档 | 2131 | 5.50% | 766865 | 10.00% |
-| 未触及(真工作) | 20528 | 52.98% | 5425862 | 70.73% |
+| 引用档 | 2196 | 5.67% | 776040 | 10.12% |
+| 未触及(真工作) | 20454 | 52.79% | 5408672 | 70.50% |
 | 异常清理块(非函数) | 13942 | 35.98% | 776992 | 10.13% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -146,6 +146,7 @@
 | `src/Widgets/Dialogs/SyncInputDialogFace.h` | 3 | 1 | 2 |
 | `src/Widgets/Panes/ViewBase.h` | 4 | 0 | 25 |
 | `src/Widgets/Settings/SettingsFace.cpp` | 4 | 0 | 6 |
+| `src/Widgets/Views/TextViewTermOps.cpp` | 4 | 0 | 1 |
 | `src/Windows/Kit/MainWindowFace.h` | 4 | 0 | 13 |
 | `src/Actions/SlipButtonBusyText.h` | 3 | 0 | 0 |
 | `src/Actions/SlipButtonToggle.h` | 3 | 0 | 0 |
@@ -280,9 +281,13 @@
 | `src/Widgets/Settings/TriggerCommandConfig.h` | 1 | 0 | 1 |
 | `src/Widgets/Splitter.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Splitter.h` | 1 | 0 | 0 |
+| `src/Widgets/Views/FileLoadProgressBar.cpp` | 1 | 0 | 2 |
 | `src/Widgets/Views/ItemDecoratorScript.h` | 1 | 0 | 1 |
 | `src/Widgets/Views/TerminalView.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Views/TextView.h` | 1 | 0 | 17 |
+| `src/Widgets/Views/TextViewConfig.cpp` | 1 | 0 | 41 |
+| `src/Widgets/Views/TextViewCore.cpp` | 1 | 0 | 14 |
+| `src/Widgets/Views/TextViewSave.cpp` | 1 | 0 | 10 |
 | `src/Windows/Mux/MuxPaneJs.cpp` | 1 | 0 | 0 |
 
 ## 4. 未触及池（按体积降序前 50，下一批候选）

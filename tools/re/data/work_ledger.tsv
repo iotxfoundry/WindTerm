@@ -14885,17 +14885,17 @@
 005b38c9	28	FUN_005b38c9	todo	
 005b38e5	28	FUN_005b38e5	todo	
 005b3901	28	FUN_005b3901	todo	
-005b391d	76	FUN_005b391d	todo	
+005b391d	76	FUN_005b391d	ref	src/Widgets/Views/TextViewCore.cpp
 005b396a	94	FUN_005b396a	todo	
 005b39c8	124	FUN_005b39c8	todo	
 005b3a44	98	FUN_005b3a44	todo	
 005b3aa6	98	FUN_005b3aa6	todo	
-005b3b08	108	FUN_005b3b08	todo	
+005b3b08	108	FUN_005b3b08	ref	src/Widgets/Views/FileLoadProgressBar.cpp
 005b3b74	111	FUN_005b3b74	todo	
 005b3bec	47	FUN_005b3bec	todo	
-005b3c1c	44	FUN_005b3c1c	todo	
+005b3c1c	44	FUN_005b3c1c	ref	src/Widgets/Views/TextViewCore.cpp
 005b3c50	197	FUN_005b3c50	todo	
-005b3d16	230	FUN_005b3d16	todo	
+005b3d16	230	FUN_005b3d16	ref	src/Widgets/Views/TextViewCore.cpp
 005b3e04	56	FUN_005b3e04	todo	
 005b3e3c	9	FUN_005b3e3c	todo	
 005b3e46	79	FUN_005b3e46	ref	src/Widgets/Views/TextView.h
@@ -14976,7 +14976,7 @@
 005b5b7a	125	FUN_005b5b7a	todo	
 005b5c00	128	FUN_005b5c00	todo	
 005b5c88	224	FUN_005b5c88	todo	
-005b5d68	22	FUN_005b5d68	ref	src/Widgets/Views/TextEdit.h,src/Widgets/Views/TextView.h,src/Windows/Mux/MuxWindow.cpp
+005b5d68	22	FUN_005b5d68	ref	src/Widgets/Views/TextEdit.h,src/Widgets/Views/TextView.h,src/Widgets/Views/TextViewSave.cpp,src/Windows/Mux/MuxWindow.cpp
 005b5d7e	109	FUN_005b5d7e	todo	
 005b5df4	109	FUN_005b5df4	todo	
 005b5e6a	124	FUN_005b5e6a	todo	
@@ -15008,7 +15008,7 @@
 005b6bf2	415	FUN_005b6bf2	todo	
 005b6da2	129	FUN_005b6da2	todo	
 005b6e34	109	FUN_005b6e34	todo	
-005b6eaa	129	FUN_005b6eaa	todo	
+005b6eaa	129	FUN_005b6eaa	ref	src/Widgets/Views/TextViewSave.cpp
 005b6f3c	132	FUN_005b6f3c	todo	
 005b6fde	109	FUN_005b6fde	todo	
 005b7054	127	FUN_005b7054	todo	
@@ -15028,7 +15028,7 @@
 005b78ac	127	FUN_005b78ac	todo	
 005b793c	109	FUN_005b793c	todo	
 005b79b2	132	FUN_005b79b2	ref	src/Editor/Engine/EditorEngine.cpp
-005b7a54	129	FUN_005b7a54	todo	
+005b7a54	129	FUN_005b7a54	ref	src/Widgets/Views/TextViewConfig.cpp
 005b7ae6	109	FUN_005b7ae6	todo	
 005b7b5c	127	FUN_005b7b5c	todo	
 005b7bec	127	FUN_005b7bec	todo	
@@ -15045,12 +15045,12 @@
 005b821c	113	FUN_005b821c	todo	
 005b82a2	110	FUN_005b82a2	todo	
 005b8326	129	FUN_005b8326	todo	
-005b83b8	129	FUN_005b83b8	todo	
+005b83b8	129	FUN_005b83b8	ref	src/Widgets/Views/TextViewSave.cpp
 005b844a	129	FUN_005b844a	todo	
 005b84dc	124	FUN_005b84dc	todo	
 005b8576	124	FUN_005b8576	todo	
 005b8610	21	FUN_005b8610	todo	
-005b8626	124	FUN_005b8626	todo	
+005b8626	124	FUN_005b8626	ref	src/Widgets/Views/TextViewCore.cpp
 005b86c0	129	FUN_005b86c0	ref	src/Windows/Mux/MuxWindow.cpp
 005b8752	124	FUN_005b8752	todo	
 005b87ec	124	FUN_005b87ec	todo	
@@ -15082,7 +15082,7 @@
 005b9416	108	FUN_005b9416	todo	
 005b9498	129	FUN_005b9498	todo	
 005b9532	108	FUN_005b9532	todo	
-005b95b4	109	FUN_005b95b4	todo	
+005b95b4	109	FUN_005b95b4	ref	src/Widgets/Views/TextViewConfig.cpp
 005b962a	108	FUN_005b962a	todo	
 005b96ac	108	FUN_005b96ac	todo	
 005b972e	109	FUN_005b972e	todo	
@@ -15108,14 +15108,14 @@
 005ba1f6	111	FUN_005ba1f6	todo	
 005ba266	129	FUN_005ba266	todo	
 005ba2f8	127	FUN_005ba2f8	todo	
-005ba388	124	FUN_005ba388	todo	
+005ba388	124	FUN_005ba388	ref	src/Widgets/Views/TextViewSave.cpp
 005ba422	124	FUN_005ba422	todo	
 005ba4bc	129	FUN_005ba4bc	todo	
-005ba54e	124	FUN_005ba54e	todo	
+005ba54e	124	FUN_005ba54e	ref	src/Widgets/Views/TextViewSave.cpp
 005ba5e8	124	FUN_005ba5e8	todo	
 005ba682	129	FUN_005ba682	todo	
 005ba71c	129	FUN_005ba71c	todo	
-005ba7b5	550	s_text_autoCopySelection_5ba7b5	todo	
+005ba7b5	550	s_text_autoCopySelection_5ba7b5	ref	src/Widgets/Views/TextViewCore.cpp
 005baa22	124	FUN_005baa22	todo	
 005baabc	109	FUN_005baabc	todo	
 005bab32	113	FUN_005bab32	todo	
@@ -15131,13 +15131,13 @@
 005bb0f6	150	FUN_005bb0f6	todo	
 005bb194	650	FUN_005bb194	todo	
 005bb496	133	FUN_005bb496	todo	
-005bb530	41	FUN_005bb530	todo	
+005bb530	41	FUN_005bb530	ref	src/Widgets/Views/TextViewCore.cpp
 005bb55a	252	FUN_005bb55a	cleanup	
 005bb666	9	FUN_005bb666	todo	
 005bb670	133	FUN_005bb670	todo	
 005bb70a	141	FUN_005bb70a	cleanup	
 005bb79f	9	FUN_005bb79f	todo	
-005bb7a8	41	FUN_005bb7a8	todo	
+005bb7a8	41	FUN_005bb7a8	ref	src/Widgets/Views/TextViewCore.cpp
 005bb7d2	264	FUN_005bb7d2	todo	
 005bb900	264	FUN_005bb900	todo	
 005bba28	269	FUN_005bba28	todo	
@@ -15148,27 +15148,27 @@
 005bc002	248	FUN_005bc002	todo	
 005bc118	458	FUN_005bc118	todo	
 005bc308	52	FUN_005bc308	todo	
-005bc33c	112	FUN_005bc33c	todo	
+005bc33c	112	FUN_005bc33c	ref	src/Widgets/Views/TextViewConfig.cpp
 005bc3c1	24	FUN_005bc3c1	todo	
-005bc3da	112	FUN_005bc3da	todo	
+005bc3da	112	FUN_005bc3da	ref	src/Widgets/Views/TextViewConfig.cpp
 005bc45f	24	FUN_005bc45f	todo	
 005bc478	108	FUN_005bc478	todo	
 005bc4fa	108	FUN_005bc4fa	todo	
 005bc57c	112	FUN_005bc57c	todo	
-005bc602	112	FUN_005bc602	todo	
+005bc602	112	FUN_005bc602	ref	src/Widgets/Views/TextViewConfig.cpp
 005bc687	57	FUN_005bc687	todo	
-005bc6c0	108	FUN_005bc6c0	todo	
+005bc6c0	108	FUN_005bc6c0	ref	src/Widgets/Views/TextViewConfig.cpp
 005bc741	23	FUN_005bc741	todo	
-005bc758	108	FUN_005bc758	todo	
+005bc758	108	FUN_005bc758	ref	src/Widgets/Views/TextViewConfig.cpp
 005bc7d9	58	FUN_005bc7d9	todo	
-005bc814	108	FUN_005bc814	todo	
+005bc814	108	FUN_005bc814	ref	src/Widgets/Views/TextViewConfig.cpp
 005bc895	23	FUN_005bc895	todo	
-005bc8ac	108	FUN_005bc8ac	todo	
+005bc8ac	108	FUN_005bc8ac	ref	src/Widgets/Views/TextViewConfig.cpp
 005bc92d	27	FUN_005bc92d	todo	
-005bc948	108	FUN_005bc948	todo	
-005bc9ca	108	FUN_005bc9ca	todo	
+005bc948	108	FUN_005bc948	ref	src/Widgets/Views/TextViewConfig.cpp
+005bc9ca	108	FUN_005bc9ca	ref	src/Widgets/Views/TextViewConfig.cpp
 005bca4b	25	FUN_005bca4b	todo	
-005bca64	112	FUN_005bca64	todo	
+005bca64	112	FUN_005bca64	ref	src/Widgets/Views/TextViewConfig.cpp
 005bcae9	24	FUN_005bcae9	todo	
 005bcb02	76	FUN_005bcb02	todo	
 005bcb4e	428	FUN_005bcb4e	todo	
@@ -15176,25 +15176,25 @@
 005bcda6	143	FUN_005bcda6	cleanup	
 005bce3d	9	FUN_005bce3d	todo	
 005bce46	46	FUN_005bce46	todo	
-005bce74	108	FUN_005bce74	ref	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
+005bce74	108	FUN_005bce74	ref	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h,src/Widgets/Views/TextViewCore.cpp
 005bcef6	108	FUN_005bcef6	todo	
-005bcf78	172	FUN_005bcf78	todo	
-005bd03a	112	FUN_005bd03a	todo	
+005bcf78	172	FUN_005bcf78	ref	src/Widgets/Views/TextViewConfig.cpp
+005bd03a	112	FUN_005bd03a	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd0bf	24	FUN_005bd0bf	todo	
 005bd0d8	15	FUN_005bd0d8	todo	
-005bd0e8	108	FUN_005bd0e8	todo	
+005bd0e8	108	FUN_005bd0e8	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd169	25	FUN_005bd169	todo	
-005bd182	108	FUN_005bd182	todo	
+005bd182	108	FUN_005bd182	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd203	25	FUN_005bd203	todo	
-005bd21c	108	FUN_005bd21c	todo	
+005bd21c	108	FUN_005bd21c	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd29d	25	FUN_005bd29d	todo	
-005bd2b6	108	FUN_005bd2b6	todo	
+005bd2b6	108	FUN_005bd2b6	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd337	25	FUN_005bd337	todo	
 005bd350	112	FUN_005bd350	todo	
-005bd3d6	108	FUN_005bd3d6	todo	
-005bd458	112	FUN_005bd458	todo	
+005bd3d6	108	FUN_005bd3d6	ref	src/Widgets/Views/TextViewConfig.cpp
+005bd458	112	FUN_005bd458	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd4dd	24	FUN_005bd4dd	todo	
-005bd4f6	112	FUN_005bd4f6	todo	
+005bd4f6	112	FUN_005bd4f6	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd57b	24	FUN_005bd57b	todo	
 005bd594	112	FUN_005bd594	todo	
 005bd619	24	FUN_005bd619	todo	
@@ -15202,18 +15202,18 @@
 005bd6f1	24	FUN_005bd6f1	todo	
 005bd70a	187	FUN_005bd70a	todo	
 005bd7d5	24	FUN_005bd7d5	todo	
-005bd7ee	108	FUN_005bd7ee	todo	
+005bd7ee	108	FUN_005bd7ee	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd86f	25	FUN_005bd86f	todo	
-005bd888	112	FUN_005bd888	todo	
+005bd888	112	FUN_005bd888	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd90d	24	FUN_005bd90d	todo	
 005bd926	429	s_editor_commandModeEnabled_5bd926	todo	
 005bdb28	53	FUN_005bdb28	todo	
-005bdb5e	108	FUN_005bdb5e	todo	
+005bdb5e	108	FUN_005bdb5e	ref	src/Widgets/Views/TextViewConfig.cpp
 005bdbdf	23	FUN_005bdbdf	todo	
 005bdbf6	56	FUN_005bdbf6	todo	
-005bdc2e	75	FUN_005bdc2e	todo	
+005bdc2e	75	FUN_005bdc2e	ref	src/Widgets/Views/TextViewConfig.cpp
 005bdc82	112	FUN_005bdc82	todo	
-005bdd08	112	FUN_005bdd08	todo	
+005bdd08	112	FUN_005bdd08	ref	src/Widgets/Views/TextViewConfig.cpp
 005bdd8d	24	FUN_005bdd8d	todo	
 005bdda6	370	s_SearchPane_5bdda6	todo	
 005bdf52	589	FUN_005bdf52	todo	
@@ -15221,7 +15221,7 @@
 005be2ee	9	FUN_005be2ee	todo	
 005be2f8	112	FUN_005be2f8	todo	
 005be37e	112	FUN_005be37e	ref	src/Widgets/Settings/DependentWidgets.h
-005be404	109	FUN_005be404	todo	
+005be404	109	FUN_005be404	ref	src/Widgets/Views/TextViewSave.cpp
 005be47a	251	FUN_005be47a	todo	
 005be592	104	FUN_005be592	todo	
 005be60a	108	FUN_005be60a	todo	
@@ -15240,24 +15240,24 @@
 005bec4c	105	FUN_005bec4c	todo	
 005becc6	108	FUN_005becc6	todo	
 005bed48	108	FUN_005bed48	todo	
-005bedca	196	FUN_005bedca	todo	
+005bedca	196	FUN_005bedca	ref	src/Widgets/Views/TextViewConfig.cpp
 005beea3	8	FUN_005beea3	todo	
 005beeac	112	FUN_005beeac	ref	src/Widgets/Views/TextEdit.h
-005bef32	144	FUN_005bef32	todo	
-005befd8	112	FUN_005befd8	todo	
+005bef32	144	FUN_005bef32	ref	src/Widgets/Views/TextViewCore.cpp
+005befd8	112	FUN_005befd8	ref	src/Widgets/Views/TextViewConfig.cpp
 005bf05d	24	FUN_005bf05d	todo	
-005bf076	112	FUN_005bf076	todo	
+005bf076	112	FUN_005bf076	ref	src/Widgets/Views/TextViewConfig.cpp
 005bf0fb	24	FUN_005bf0fb	todo	
-005bf114	108	FUN_005bf114	todo	
+005bf114	108	FUN_005bf114	ref	src/Widgets/Views/TextViewConfig.cpp
 005bf195	25	FUN_005bf195	todo	
 005bf1ae	108	FUN_005bf1ae	todo	
-005bf22a	108	FUN_005bf22a	todo	
+005bf22a	108	FUN_005bf22a	ref	src/Widgets/Views/TextViewConfig.cpp
 005bf2ab	25	FUN_005bf2ab	todo	
-005bf2c4	108	FUN_005bf2c4	todo	
+005bf2c4	108	FUN_005bf2c4	ref	src/Widgets/Views/TextViewConfig.cpp
 005bf345	25	FUN_005bf345	todo	
-005bf35e	112	FUN_005bf35e	todo	
+005bf35e	112	FUN_005bf35e	ref	src/Widgets/Views/TextViewConfig.cpp
 005bf3e3	24	FUN_005bf3e3	todo	
-005bf3fc	108	FUN_005bf3fc	todo	
+005bf3fc	108	FUN_005bf3fc	ref	src/Widgets/Views/TextViewConfig.cpp
 005bf47e	7	FUN_005bf47e	todo	
 005bf485	25	FUN_005bf485	todo	
 005bf49e	221	FUN_005bf49e	todo	
@@ -15280,8 +15280,8 @@
 005c01b4	227	FUN_005c01b4	todo	
 005c02a0	1142	FUN_005c02a0	cleanup	
 005c0766	9	FUN_005c0766	todo	
-005c0770	18	FUN_005c0770	todo	
-005c0782	124	FUN_005c0782	todo	
+005c0770	18	FUN_005c0770	ref	src/Widgets/Views/TextViewSave.cpp
+005c0782	124	FUN_005c0782	ref	src/Widgets/Views/TextViewSave.cpp
 005c0806	474	FUN_005c0806	todo	
 005c0a2a	141	FUN_005c0a2a	cleanup	
 005c0abf	9	FUN_005c0abf	todo	
@@ -15292,7 +15292,7 @@
 005c0c32	129	FUN_005c0c32	todo	
 005c0ccc	75	FUN_005c0ccc	todo	
 005c0d18	109	FUN_005c0d18	todo	
-005c0d8e	129	FUN_005c0d8e	todo	
+005c0d8e	129	FUN_005c0d8e	ref	src/Widgets/Views/TextViewConfig.cpp
 005c0e20	129	FUN_005c0e20	todo	
 005c0eb2	124	FUN_005c0eb2	todo	
 005c0f4c	127	FUN_005c0f4c	ref	src/Widgets/Views/TextView.h
@@ -15301,22 +15301,22 @@
 005c10da	108	FUN_005c10da	todo	
 005c1156	1	FUN_005c1156	todo	
 005c1158	122	FUN_005c1158	todo	
-005c11f0	126	FUN_005c11f0	todo	
+005c11f0	126	FUN_005c11f0	ref	src/Widgets/Views/TextViewSave.cpp
 005c1284	110	FUN_005c1284	todo	
 005c1308	108	FUN_005c1308	todo	
-005c1384	129	FUN_005c1384	todo	
-005c1416	183	FUN_005c1416	todo	
+005c1384	129	FUN_005c1384	ref	src/Widgets/Views/TextViewConfig.cpp
+005c1416	183	FUN_005c1416	ref	src/Widgets/Views/TextViewConfig.cpp
 005c14ea	25	FUN_005c14ea	todo	
-005c1504	183	FUN_005c1504	todo	
+005c1504	183	FUN_005c1504	ref	src/Widgets/Views/TextViewConfig.cpp
 005c15d8	25	FUN_005c15d8	todo	
-005c15f2	183	FUN_005c15f2	todo	
+005c15f2	183	FUN_005c15f2	ref	src/Widgets/Views/TextViewConfig.cpp
 005c16c6	25	FUN_005c16c6	todo	
 005c16e0	127	FUN_005c16e0	todo	
 005c1770	129	FUN_005c1770	todo	
 005c1802	124	FUN_005c1802	todo	
 005c189c	124	FUN_005c189c	todo	
-005c1936	124	FUN_005c1936	todo	
-005c19d0	21	FUN_005c19d0	todo	
+005c1936	124	FUN_005c1936	ref	src/Widgets/Views/TextViewCore.cpp
+005c19d0	21	FUN_005c19d0	real	src/Widgets/Views/TextViewCore.cpp
 005c19e6	124	FUN_005c19e6	todo	
 005c1a80	124	FUN_005c1a80	todo	
 005c1b1a	136	FUN_005c1b1a	todo	
@@ -15329,24 +15329,24 @@
 005c1f54	109	FUN_005c1f54	todo	
 005c1fca	109	FUN_005c1fca	todo	
 005c203f	51	FUN_005c203f	todo	
-005c207a	247	s_text_hiddenMargins_5c207a	todo	
-005c2196	3367	s_text_alternatingHexColumnColors_5c2196	todo	
+005c207a	247	s_text_hiddenMargins_5c207a	ref	src/Widgets/Views/TextViewConfig.cpp
+005c2196	3367	s_text_alternatingHexColumnColors_5c2196	real	src/Widgets/Views/TextViewConfig.cpp
 005c31fd	198	FUN_005c31fd	todo	
 005c32e5	51	FUN_005c32e5	todo	
 005c3320	217	FUN_005c3320	ref	src/Widgets/Views/TextView.h
 005c3409	98	FUN_005c3409	ref	src/Widgets/Views/TextView.h
-005c3476	793	FUN_005c3476	todo	
+005c3476	793	FUN_005c3476	real	src/Widgets/Views/FileLoadProgressBar.cpp
 005c37b0	4558	signalslots_table_build	cleanup	
 005c4986	381	TextEdit_vt11	qtplumb	
 005c4b26	207	TerminalWatcher_vt15	qtplumb	
 005c4c0a	86	FUN_005c4c0a	ref	src/Widgets/Views/TextView.h
 005c4c68	204	FUN_005c4c68	ref	src/Widgets/Views/TextView.h
-005c4d5e	241	FUN_005c4d5e	todo	
+005c4d5e	241	FUN_005c4d5e	ref	src/Widgets/Views/TextViewWrite.cpp
 005c4e86	364	FUN_005c4e86	todo	
-005c5022	323	FUN_005c5022	todo	
-005c51aa	335	FUN_005c51aa	todo	
-005c5346	552	FUN_005c5346	todo	
-005c55b6	552	FUN_005c55b6	todo	
+005c5022	323	FUN_005c5022	real	src/Widgets/Views/TextViewTermOps.cpp
+005c51aa	335	FUN_005c51aa	real	src/Widgets/Views/TextViewTermOps.cpp
+005c5346	552	FUN_005c5346	real	src/Widgets/Views/TextViewTermOps.cpp
+005c55b6	552	FUN_005c55b6	real	src/Widgets/Views/TextViewTermOps.cpp
 005c5826	568	FUN_005c5826	todo	
 005c5a96	709	FUN_005c5a96	cleanup	
 005c5da0	9	FUN_005c5da0	todo	
@@ -15360,14 +15360,14 @@
 005c6842	11	FUN_005c6842	ref	src/Widgets/Views/TextView.h
 005c684e	119	FUN_005c684e	todo	
 005c68c6	1103	textView_connectSignals	todo	
-005c6d16	445	s_TextView_5c6d16	todo	
+005c6d16	445	s_TextView_5c6d16	ref	src/Widgets/Views/TextViewCore.cpp
 005c6ee6	200	FUN_005c6ee6	todo	
 005c6fae	408	FUN_005c6fae	ref	src/Widgets/Views/TextView.h
-005c7154	273	FUN_005c7154	todo	
+005c7154	273	FUN_005c7154	ref	src/Widgets/Views/TextViewCore.cpp
 005c728e	2878	format_message_html	real	
-005c7e84	411	FUN_005c7e84	todo	
-005c8030	35	FUN_005c8030	todo	
-005c8054	1661	s_text_unifyEolOnSave_5c8054	todo	
+005c7e84	411	FUN_005c7e84	real	
+005c8030	35	FUN_005c8030	ref	src/Widgets/Views/TextViewSave.cpp
+005c8054	1661	s_text_unifyEolOnSave_5c8054	real	src/Widgets/Views/TextViewSave.cpp
 005c87ae	5471	s_text_alternatingHexColumnColors_5c87ae	cleanup	
 005c9ebe	214	FUN_005c9ebe	todo	
 005c9fba	1	FUN_005c9fba	todo	
@@ -15616,7 +15616,7 @@
 005e1d32	42	FUN_005e1d32	todo	
 005e1d5c	94	FUN_005e1d5c	todo	
 005e1dba	124	FUN_005e1dba	todo	
-005e1e36	765	s_FileLoadProgressBar_5e1e36	todo	
+005e1e36	765	s_FileLoadProgressBar_5e1e36	ref	src/Widgets/Views/FileLoadProgressBar.cpp
 005e216d	353	FUN_005e216d	todo	
 005e22de	143	FUN_005e22de	todo	
 005e2375	12	FUN_005e2375	todo	
@@ -24818,7 +24818,7 @@
 008de050	1	FUN_008de050	todo	
 008de052	86	FUN_008de052	ref	src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
 008de0b0	16	FUN_008de0b0	ref	src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
-008de0c0	202	s_MuxPane_8de0c0	ref	src/Windows/Mux/MuxPane.h,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
+008de0c0	202	s_MuxPane_8de0c0	ref	src/Widgets/Views/TextViewCore.cpp,src/Windows/Mux/MuxPane.h,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
 008de1a6	1	FUN_008de1a6	todo	
 008de1a8	124	FUN_008de1a8	real	src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
 008de224	57	FUN_008de224	real	src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h,src/Windows/Mux/MuxWindow.cpp,src/Windows/Mux/MuxWindow.h
@@ -25514,8 +25514,8 @@
 008f3860	74	FUN_008f3860	todo	
 008f38aa	74	FUN_008f38aa	todo	
 008f38f4	42	FUN_008f38f4	todo	
-008f391e	54	FUN_008f391e	todo	
-008f3954	82	FUN_008f3954	todo	
+008f391e	54	FUN_008f391e	ref	src/Widgets/Views/TextViewCore.cpp
+008f3954	82	FUN_008f3954	ref	src/Widgets/Views/TextViewConfig.cpp
 008f39a6	54	FUN_008f39a6	todo	
 008f39dc	47	FUN_008f39dc	todo	
 008f3a0c	104	ScintillaEditWatcher_dtor_deleting	todo	
@@ -26961,7 +26961,7 @@
 00925bbc	11	FUN_00925bbc	todo	
 00925bc8	11	FUN_00925bc8	ref	src/Editor/Engine/EditorEngine.cpp
 00925bd4	46	FUN_00925bd4	ref	src/Editor/Engine/EditorContext.h
-00925c02	92	FUN_00925c02	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
+00925c02	92	FUN_00925c02	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Widgets/Views/TextViewTermOps.cpp
 00925c5e	46	FUN_00925c5e	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
 00925c8c	168	FUN_00925c8c	todo	
 00925d4c	139	FUN_00925d4c	todo	
