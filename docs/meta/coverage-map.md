@@ -23,7 +23,7 @@
 | `Sessions/Transports` | 24 | 919 | 10 | 35 | 5 |
 | `Sessions/Tunnels` | 8 | 414 | 4 | 12 | 1 |
 | `Stubs` | 1 | 25 | 0 | 1 | 0 |
-| `Terminal` | 18 | 6596 | 15 | 335 | 80 |
+| `Terminal` | 19 | 6659 | 15 | 337 | 89 |
 | `Utility` | 43 | 2706 | 26 | 5 | 14 |
 | `Widgets` | 6 | 741 | 3 | 4 | 0 |
 | `Widgets/Bars` | 61 | 2684 | 18 | 162 | 56 |
@@ -32,10 +32,10 @@
 | `Widgets/Palette` | 4 | 182 | 1 | 1 | 0 |
 | `Widgets/Panes` | 25 | 1319 | 18 | 128 | 21 |
 | `Widgets/Settings` | 28 | 3565 | 27 | 372 | 119 |
-| `Widgets/Views` | 60 | 4624 | 24 | 240 | 72 |
+| `Widgets/Views` | 74 | 5537 | 25 | 325 | 106 |
 | `Windows/Kit` | 13 | 2766 | 11 | 431 | 43 |
 | `Windows/Mux` | 12 | 2947 | 9 | 635 | 27 |
-| **合计** | **772** | **75995** | **460** | **6116** | **1613** |
+| **合计** | **787** | **76971** | **461** | **6198** | **1656** |
 
 ## 2. 被引用最多的地址（多为共享腿，不要重复实现）
 
@@ -47,13 +47,13 @@
 | `FUN_00692a70` | 10 | src/Actions/ActionRegistryFace.h<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h |
 | `FUN_0058dac2` | 10 | src/Widgets/Bars/BreadCrumbFace.cpp<br>src/Widgets/Bars/BreadCrumbFace.h<br>src/Widgets/Controls/SearchEditFace.cpp<br>src/Widgets/Controls/SearchEditFace.h |
 | `FUN_0056672a` | 10 | src/Actions/SlipButtonAnimation.cpp<br>src/Actions/SlipButtonToggle.h<br>src/App/IconFactory.h<br>src/Widgets/Dialogs/ExpectUsernameFill.cpp |
+| `FUN_0090e084` | 9 | src/App/ApplicationTheme.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h<br>src/Widgets/Bars/BarFaces.cpp |
 | `FUN_00809d78` | 9 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Editor/Config/CTerminalConfig.cpp<br>src/Editor/Config/CTerminalConfig.h |
 | `FUN_008062b6` | 9 | src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h |
 | `FUN_007664a2` | 9 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Windows/Kit/KitBar.cpp |
 | `FUN_006c3c0e` | 9 | src/Widgets/Dialogs/ExpectUsernameFill.cpp<br>src/Widgets/Dialogs/ExpectUsernameFill.h<br>src/Widgets/Dialogs/OneKeyDeleteRow.cpp<br>src/Widgets/Dialogs/OneKeyDeleteRow.h |
 | `FUN_006c0994` | 9 | src/Widgets/Dialogs/ExpectUsernameFill.cpp<br>src/Widgets/Dialogs/ExpectUsernameFill.h<br>src/Widgets/Dialogs/OneKeyConfirm.cpp<br>src/Widgets/Dialogs/OneKeyConfirm.h |
 | `FUN_006926c2` | 9 | src/Actions/ToolBarBuilder.cpp<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Widgets/Bars/KingMenuBar.h |
-| `FUN_0090e084` | 8 | src/App/ApplicationTheme.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h<br>src/Widgets/Bars/BarFaces.cpp |
 | `FUN_008d2f7e` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp |
 | `FUN_00805a3e` | 8 | src/App/StateStore.cpp<br>src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Widgets/Dialogs/OneKeySessionTree.cpp |
 

@@ -19,14 +19,14 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1101 | 2.84% | 500561 | 6.52% |
-| 半成品 | 30 | 0.08% | 14189 | 0.18% |
-| 引用档 | 2254 | 5.82% | 788695 | 10.28% |
-| 未触及(真工作) | 20352 | 52.52% | 5369332 | 69.99% |
-| 异常清理块(非函数) | 13941 | 35.98% | 776302 | 10.12% |
+| 真实现 | 1129 | 2.91% | 529292 | 6.90% |
+| 半成品 | 31 | 0.08% | 14207 | 0.19% |
+| 引用档 | 2275 | 5.87% | 790023 | 10.30% |
+| 未触及(真工作) | 20305 | 52.40% | 5346577 | 69.69% |
+| 异常清理块(非函数) | 13938 | 35.97% | 768980 | 10.02% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
-| **真工作分母** | **23737** | — | — | — |
+| **真工作分母** | **23740** | — | — | — |
 
 > 真工作分母 = 合计 − 异常清理块 − Qt 元数据桩。「未触及(真工作)」一栏才是真正的待办量。
 
@@ -102,6 +102,7 @@
 | `src/Sessions/Bridges/TcpBridge.h` | 9 | 0 | 10 |
 | `src/Sessions/Transfers/ModemProcess.cpp` | 8 | 1 | 0 |
 | `src/Widgets/Controls/SplitterGroup.h` | 9 | 0 | 13 |
+| `src/Widgets/Views/TextViewConfig.cpp` | 9 | 0 | 33 |
 | `src/Windows/Kit/KitBar.h` | 9 | 0 | 8 |
 | `src/App/JsEngine.cpp` | 8 | 0 | 2 |
 | `src/Editor/Engine/KeymapEngine.cpp` | 8 | 0 | 7 |
@@ -153,6 +154,11 @@
 | `src/Widgets/Dialogs/SyncInputDialogFace.h` | 3 | 1 | 2 |
 | `src/Widgets/Panes/ViewBase.h` | 4 | 0 | 25 |
 | `src/Widgets/Settings/SettingsFace.cpp` | 4 | 0 | 6 |
+| `src/Widgets/Views/TextViewConnectSignals.cpp` | 4 | 0 | 7 |
+| `src/Widgets/Views/TextViewCore.cpp` | 4 | 0 | 11 |
+| `src/Widgets/Views/TextViewIndentEmit.cpp` | 4 | 0 | 4 |
+| `src/Widgets/Views/TextViewMarginFace.cpp` | 4 | 0 | 0 |
+| `src/Widgets/Views/TextViewMargins.cpp` | 4 | 0 | 0 |
 | `src/Widgets/Views/TextViewTermOps.cpp` | 4 | 0 | 1 |
 | `src/Windows/Kit/MainWindowFace.h` | 4 | 0 | 13 |
 | `src/Actions/SlipButtonBusyText.h` | 3 | 0 | 0 |
@@ -195,6 +201,9 @@
 | `src/Widgets/Dialogs/TriggerActionDialogFace.cpp` | 2 | 1 | 1 |
 | `src/Widgets/Dialogs/TriggerActionDialogFace.h` | 2 | 1 | 1 |
 | `src/Widgets/Settings/SettingsFace.h` | 3 | 0 | 0 |
+| `src/Widgets/Views/TextViewAutoCompleteTimer.cpp` | 2 | 1 | 1 |
+| `src/Widgets/Views/TextViewOptionChanged.cpp` | 3 | 0 | 10 |
+| `src/Widgets/Views/TextViewSave.cpp` | 2 | 1 | 8 |
 | `src/Actions/SlipButtonAnimation.h` | 2 | 0 | 0 |
 | `src/Actions/SlipButtonBusy.h` | 2 | 0 | 0 |
 | `src/Actions/SlipButtonToggle.cpp` | 2 | 0 | 0 |
@@ -248,7 +257,11 @@
 | `src/Widgets/Dialogs/WindowOpacityDialogFace.h` | 2 | 0 | 0 |
 | `src/Widgets/Dialogs/WindowsTableSync.h` | 2 | 0 | 0 |
 | `src/Widgets/Panes/SessionPane.h` | 2 | 0 | 19 |
+| `src/Widgets/Views/DragMimeMetatypes.cpp` | 2 | 0 | 0 |
 | `src/Widgets/Views/SshAuthPage.h` | 2 | 0 | 0 |
+| `src/Widgets/Views/TextView.h` | 2 | 0 | 16 |
+| `src/Widgets/Views/TextViewBufSub.cpp` | 2 | 0 | 0 |
+| `src/Widgets/Views/TextViewRegister.cpp` | 2 | 0 | 0 |
 | `src/Windows/Kit/MainWindowFace.cpp` | 2 | 0 | 7 |
 | `src/Windows/Mux/MuxPane.cpp` | 2 | 0 | 0 |
 | `src/Windows/Mux/MuxPaneJs.h` | 2 | 0 | 0 |
@@ -265,6 +278,7 @@
 | `src/Sessions/Transports/SshSocketFace.cpp` | 1 | 0 | 1 |
 | `src/Sessions/Transports/SshSocketFace.h` | 1 | 0 | 2 |
 | `src/Stubs/gen_stubs.cpp` | 1 | 0 | 0 |
+| `src/Terminal/MarkerTooltipGate.cpp` | 1 | 0 | 1 |
 | `src/Terminal/TermViewFace.h` | 1 | 0 | 0 |
 | `src/Utility/FileWatcherFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Bars/AppletBarFace.cpp` | 1 | 0 | 0 |
@@ -320,11 +334,11 @@
 | `src/Widgets/Splitter.h` | 1 | 0 | 0 |
 | `src/Widgets/Views/FileLoadProgressBar.cpp` | 1 | 0 | 2 |
 | `src/Widgets/Views/ItemDecoratorScript.h` | 1 | 0 | 1 |
+| `src/Widgets/Views/TerminalPixmapGet.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Views/TerminalView.cpp` | 1 | 0 | 1 |
-| `src/Widgets/Views/TextView.h` | 1 | 0 | 17 |
-| `src/Widgets/Views/TextViewConfig.cpp` | 1 | 0 | 41 |
-| `src/Widgets/Views/TextViewCore.cpp` | 1 | 0 | 14 |
-| `src/Widgets/Views/TextViewSave.cpp` | 1 | 0 | 10 |
+| `src/Widgets/Views/TextViewAboutToCopy.cpp` | 1 | 0 | 1 |
+| `src/Widgets/Views/TextViewHighlightSel.cpp` | 1 | 0 | 2 |
+| `src/Widgets/Views/TextViewUiRefresh.cpp` | 1 | 0 | 25 |
 | `src/Windows/Mux/MuxPaneJs.cpp` | 1 | 0 | 0 |
 
 ## 4. 未触及池（按体积降序前 50，下一批候选）
@@ -357,7 +371,6 @@
 | `00bdb7d0` | `FUN_00bdb7d0` | 8732 |
 | `00ac4960` | `FUN_00ac4960` | 8724 |
 | `005d28b6` | `FUN_005d28b6` | 8699 |
-| `005cc94e` | `FUN_005cc94e` | 8699 |
 | `00aca5f0` | `FUN_00aca5f0` | 8564 |
 | `00963d50` | `FUN_00963d50` | 8532 |
 | `00ace3a0` | `FUN_00ace3a0` | 8417 |
@@ -371,7 +384,6 @@
 | `00a1a0c0` | `ExpectTask_dtor` | 7815 |
 | `008b0530` | `FUN_008b0530` | 7767 |
 | `005d0a4e` | `FUN_005d0a4e` | 7738 |
-| `005cebe6` | `FUN_005cebe6` | 7738 |
 | `00b687b0` | `FUN_00b687b0` | 7731 |
 | `00b509a0` | `FUN_00b509a0` | 7703 |
 | `00568022` | `pattern_table_fill_rows` | 7640 |
@@ -381,6 +393,8 @@
 | `00549240` | `s_session_protocol_549240` | 7347 |
 | `008b5f04` | `FUN_008b5f04` | 7331 |
 | `008aad30` | `FUN_008aad30` | 7325 |
+| `0053b7ce` | `qmap_freetree_2strings` | 7250 |
+| `0066eab8` | `FUN_0066eab8` | 7245 |
 
 ## 5. RTTI 类清单（380 个：已建 252 / 未建 128）
 
@@ -611,7 +625,7 @@
 | `TextEdit` | `src/Widgets/Views/TextEdit.h` | 0 | 0 |
 | `TextMarkDialog` | `src/Widgets/Dialogs/TextMarkDialogFace.h` | 2 | 0 |
 | `TextMarkTablePanel` | `src/Widgets/Bars/TablePanels.h` | 0 | 0 |
-| `TextView` | `src/Widgets/Views/TextView.h` | 1 | 0 |
+| `TextView` | `src/Widgets/Views/TextView.h` | 2 | 0 |
 | `ToolButton` | `src/Widgets/Controls/ToolButtonFace.h` | 0 | 0 |
 | `ToolRunner` | `src/Widgets/Controls/ToolRunnerFace.h` | 0 | 0 |
 | `Tools` | `src/Widgets/Controls/ToolsFace.h` | 0 | 0 |
