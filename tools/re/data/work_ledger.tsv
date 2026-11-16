@@ -20342,7 +20342,7 @@
 0078a7fc	116	FUN_0078a7fc	todo	
 0078a870	549	FUN_0078a870	todo	
 0078aaa6	44	FUN_0078aaa6	todo	
-0078aad2	920	history_touchEntry	todo	
+0078aad2	920	history_touchEntry	real	
 0078ae6a	829	FUN_0078ae6a	todo	
 0078b1b8	1493	word_occurrence_map	todo	
 0078b7fe	926	s_terminal_commandHistory_days_78b7fe	todo	
@@ -20356,9 +20356,9 @@
 0078eefe	50	FUN_0078eefe	todo	
 0078ef30	29	FUN_0078ef30	todo	
 0078ef50	41	FUN_0078ef50	todo	
-0078ef80	341	FUN_0078ef80	todo	
+0078ef80	341	FUN_0078ef80	ref	src/Sessions/Core/HistoryTouch.h
 0078f0d6	119	FUN_0078f0d6	todo	
-0078f14e	110	FUN_0078f14e	todo	
+0078f14e	110	FUN_0078f14e	ref	src/Sessions/Core/HistoryTouch.h
 0078f1bc	119	FUN_0078f1bc	todo	
 0078f240	300	qlist_realloc_24	todo	
 0078f39c	330	FUN_0078f39c	todo	

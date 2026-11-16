@@ -3559,6 +3559,8 @@
 00770360	src/Windows/Kit/MainWindowFace.h
 007703e0	src/Windows/Kit/MainWindowFace.h
 00770640	src/Sessions/Core/WorkspaceLoader.h
+0078ef80	src/Sessions/Core/HistoryTouch.h
+0078f14e	src/Sessions/Core/HistoryTouch.h
 0079a370	src/Sessions/Transfers/Modem.cpp
 0079a370	src/Sessions/Transfers/Modem.h
 0079a3b4	src/Sessions/Transfers/Modem.cpp
