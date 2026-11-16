@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 991 | 2.56% | 438932 | 5.72% |
+| 真实现 | 992 | 2.56% | 440479 | 5.74% |
 | 半成品 | 30 | 0.08% | 13050 | 0.17% |
-| 引用档 | 2127 | 5.49% | 770213 | 10.04% |
-| 未触及(真工作) | 20587 | 53.13% | 5448567 | 71.02% |
+| 引用档 | 2131 | 5.50% | 771560 | 10.06% |
+| 未触及(真工作) | 20582 | 53.12% | 5445673 | 70.99% |
 | 异常清理块(非函数) | 13943 | 35.98% | 778317 | 10.15% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -197,6 +197,7 @@
 | `src/Widgets/Dialogs/MasterPasswordDialogFace.cpp` | 1 | 1 | 3 |
 | `src/Widgets/Dialogs/MasterPasswordDialogFace.h` | 1 | 1 | 0 |
 | `src/Widgets/Dialogs/OneKeyDialogPages.h` | 2 | 0 | 4 |
+| `src/Widgets/Dialogs/OneKeySessionTree.h` | 2 | 0 | 8 |
 | `src/Widgets/Dialogs/PasswordDialogFace.cpp` | 1 | 1 | 2 |
 | `src/Widgets/Dialogs/PasswordDialogFace.h` | 1 | 1 | 0 |
 | `src/Widgets/Dialogs/PasteDialogFace.cpp` | 1 | 1 | 4 |
@@ -246,6 +247,7 @@
 | `src/Widgets/Dialogs/MsgBoxFace.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Dialogs/MsgBoxFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/OneKeyDialogBuild.h` | 1 | 0 | 2 |
+| `src/Widgets/Dialogs/OneKeySessionTree.cpp` | 1 | 0 | 9 |
 | `src/Widgets/Dialogs/TableItemDialogFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/TableItemDialogFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Panes/OutputPane.h` | 1 | 0 | 9 |
