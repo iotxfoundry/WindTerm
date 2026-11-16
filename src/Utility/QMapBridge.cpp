@@ -1,7 +1,9 @@
-// 出处:0x00a8991e(convert_qmapToStdMap 真身)。
+// 文件级出处:0x00a8991e(convert_qmapToStdMap)。
 
 #include "Utility/QMapBridge.h"
 
+// 0x00a8991e(998B)真身 —— 出处注释必须**紧贴定义**(不能写在 include 之上),
+// 否则 origin_of() 的注释块会被空行/include 截断。
 std::map<std::string, std::string>
 qmapToStdMap(const QMap<QString, QVariant> &src)
 {

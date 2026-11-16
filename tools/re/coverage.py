@@ -266,7 +266,21 @@ def defs_status():
             nb = re.sub(r'//[^\n]*', '', body)
             nb = re.sub(r'/\*.*?\*/', '', nb, flags=re.S)
             nb = re.sub(r'\s+', '', nb)
+            # 返回类型可能单独占一行(本仓常见写法):
+            #     std::map<...>
+            #     qmapToStdMap(const ...)      ← FUNC_HEAD 命中的是这一行
+            # 而出处注释在最上面那行之前,所以 `origin_of(L, i)` 会扑空。
+            # 因此向上最多探 3 行(只探非注释、无 `;`/`{`/`}` 的签名续行)。
             a = origin_of(L, i, loose=True)
+            k = i
+            while not a and k > 0 and i - k < 3:
+                prev = L[k - 1].strip()
+                if not prev or prev.startswith('//') or prev.startswith('#'):
+                    break
+                if prev[-1] in ';{}':
+                    break
+                k -= 1
+                a = origin_of(L, k, loose=True)
             if not a:
                 # 兜底:出处写在函数体**第一行**(`{` 之后),如
                 # `CTerminalConfig::instance() { // FUN_00809d78: … }`。
