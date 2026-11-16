@@ -544,6 +544,7 @@
 005984be	src/Widgets/Controls/ExpandButtonFaces.cpp
 005984be	src/Widgets/Controls/ExpandButtonFaces.h
 0059ecda	src/Widgets/Views/TextView.h
+005a0620	src/Editor/Engine/MacroPositions.h
 005a1c6c	src/Windows/Kit/KitWindowAssemblyFace.cpp
 005a1cfc	src/Windows/Kit/KitWindowAssemblyFace.cpp
 005a1ebc	src/Windows/Kit/KitWindowAssemblyFace.cpp
@@ -7169,6 +7170,7 @@
 009637ea	src/Editor/Engine/ENodes.h
 009638d2	src/Editor/Engine/ENodes.h
 00963b22	src/Editor/Engine/EditorEngine.cpp
+00967576	src/Editor/Engine/MacroPositions.h
 0096820e	src/Editor/Engine/EditorContext.h
 00968a72	src/Editor/Engine/ModTrack.h
 009694fe	src/Editor/Config/DeepEngineFace.cpp

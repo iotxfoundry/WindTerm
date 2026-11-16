@@ -14603,7 +14603,7 @@
 0059d0c0	302	FUN_0059d0c0	todo	
 0059ebe0	130	FUN_0059ebe0	todo	
 0059ecda	6468	qmap_detach_copy_nodes	ref	src/Widgets/Views/TextView.h
-005a0620	173	FUN_005a0620	todo	
+005a0620	173	FUN_005a0620	ref	src/Editor/Engine/MacroPositions.h
 005a074f	285	FUN_005a074f	todo	
 005a0880	121	FUN_005a0880	todo	
 005a08fa	173	PopupWidget_dtor	todo	
@@ -24180,7 +24180,7 @@
 0089dfe2	350	FUN_0089dfe2	todo	
 0089e148	350	FUN_0089e148	todo	
 0089e2ae	710	FUN_0089e2ae	todo	
-0089e584	774	King::paneIconFactory	todo	
+0089e584	774	King::paneIconFactory	real	
 0089e8c8	22	FUN_0089e8c8	ref	src/Windows/Mux/MuxPaneGroup.cpp
 0089e8de	234	FUN_0089e8de	todo	
 0089e9e0	481	FUN_0089e9e0	todo	
@@ -28162,8 +28162,8 @@
 0096621a	1548	trigger_parseJson	todo	
 009668bc	1908	trigger_fire	todo	
 009670c0	1110	FUN_009670c0	todo	
-00967576	18	FUN_00967576	todo	
-00967588	872	macro_parseCondPos	todo	
+00967576	18	FUN_00967576	ref	src/Editor/Engine/MacroPositions.h
+00967588	872	macro_parseCondPos	real	
 00967930	69	FUN_00967930	todo	
 00967976	1141	autorun_applyTimer	todo	
 00967e3d	357	FUN_00967e3d	cleanup	

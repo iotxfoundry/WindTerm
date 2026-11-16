@@ -168,3 +168,13 @@ QIcon loadSvg(const QString &name, const QString &recolor)
 }
 
 } // namespace ThemeIcons
+
+// 0x0089e584(774B)真身:`king::<首字母小写>`,非 "Pane" 结尾返回空图标。
+QIcon paneIcon(const QString &paneName)
+{
+	if (!paneName.endsWith(QLatin1String("Pane"), Qt::CaseSensitive))
+		return QIcon();
+	const QString initial =
+	    paneName.isEmpty() ? QString() : QString(paneName.at(0).toLower());
+	return loadSvg(QStringLiteral("king::%1").arg(initial), QString());
+}

@@ -28,4 +28,14 @@ QIcon loadSvg(const QString &name, const QString &recolor);
 // 主题目录(渲染期 SVG 解析基;主题系统装配期设置)
 void setThemeDir(const QString &dir);
 
+// 0x0089e584(774B,语料名 `King::paneIconFactory`):
+// **面板图标 = `king::<首字母小写>`**。
+//   ① 名字**不以 "Pane" 结尾** → 返回空 QIcon(不报错);
+//   ② 否则取名字的**第一个字符**、`QChar::toLower` 成单字符串 s,
+//      再 `QString("king::%1").arg(s)` 去 `loadSvg`;
+//   ③ 着色参数是空串(不 recolor)。
+//   ⇒ "TerminalPane" → `king::t`、"FilesPane" → `king::f` ——
+//     **单个字母**的图标命名,不是全名。按全名去找图标会全部落空。
+QIcon paneIcon(const QString &paneName);
+
 } // namespace ThemeIcons
