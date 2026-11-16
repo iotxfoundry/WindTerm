@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1014 | 2.62% | 453337 | 5.91% |
+| 真实现 | 1018 | 2.63% | 455060 | 5.93% |
 | 半成品 | 30 | 0.08% | 13050 | 0.17% |
-| 引用档 | 2159 | 5.57% | 778499 | 10.15% |
-| 未触及(真工作) | 20533 | 52.99% | 5426566 | 70.74% |
+| 引用档 | 2161 | 5.58% | 778946 | 10.15% |
+| 未触及(真工作) | 20527 | 52.98% | 5424396 | 70.71% |
 | 异常清理块(非函数) | 13942 | 35.98% | 777627 | 10.14% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -44,8 +44,8 @@
 | `src/Widgets/Controls/TabGroup.h` | 44 | 1 | 32 |
 | `src/Windows/Mux/MuxPaneGroup.cpp` | 45 | 0 | 38 |
 | `src/Windows/Kit/KitWindowAssemblyFace.cpp` | 42 | 0 | 48 |
-| `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 | 39 |
-| `src/Widgets/Settings/TriggerPageFace.cpp` | 38 | 0 | 41 |
+| `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 | 38 |
+| `src/Widgets/Settings/TriggerPageFace.cpp` | 39 | 0 | 40 |
 | `src/Widgets/Dialogs/TriggerDialogFace.h` | 35 | 0 | 24 |
 | `src/Widgets/Dialogs/TriggerDialogFace.cpp` | 34 | 0 | 33 |
 | `src/Windows/Mux/MuxWindow.cpp` | 34 | 0 | 48 |
@@ -130,6 +130,8 @@
 | `src/Actions/ActionRegistryFace.cpp` | 4 | 0 | 13 |
 | `src/Editor/Engine/MarkersStore.h` | 4 | 0 | 134 |
 | `src/Editor/Engine/ModTrack.h` | 4 | 0 | 38 |
+| `src/Widgets/Bars/BarFaces.cpp` | 4 | 0 | 6 |
+| `src/Widgets/Bars/BarFaces.h` | 4 | 0 | 6 |
 | `src/Widgets/Bars/BreadCrumbFace.cpp` | 4 | 0 | 4 |
 | `src/Widgets/Bars/BreadCrumbFace.h` | 4 | 0 | 4 |
 | `src/Widgets/Bars/StatusBarFace.cpp` | 4 | 0 | 1 |
@@ -154,8 +156,6 @@
 | `src/Sessions/Commanders/SuperCommander.h` | 3 | 0 | 0 |
 | `src/Sessions/Core/SuperSession.h` | 3 | 0 | 2 |
 | `src/Sessions/Transports/TelnetSession.cpp` | 3 | 0 | 3 |
-| `src/Widgets/Bars/BarFaces.cpp` | 3 | 0 | 7 |
-| `src/Widgets/Bars/BarFaces.h` | 3 | 0 | 7 |
 | `src/Widgets/Bars/MenuItemWidget.h` | 3 | 0 | 2 |
 | `src/Widgets/Dialogs/FocusModeDialogFace.cpp` | 2 | 1 | 2 |
 | `src/Widgets/Dialogs/FocusModeDialogFace.h` | 2 | 1 | 2 |
@@ -261,6 +261,7 @@
 | `src/Widgets/Dialogs/OneKeyOpenNameDialog.h` | 1 | 0 | 6 |
 | `src/Widgets/Dialogs/OneKeySessionTree.cpp` | 1 | 0 | 9 |
 | `src/Widgets/Dialogs/PlaySoundLoad.cpp` | 1 | 0 | 2 |
+| `src/Widgets/Dialogs/PlaySoundWidget.cpp` | 1 | 0 | 3 |
 | `src/Widgets/Dialogs/TableItemDialogFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/TableItemDialogFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/TitleLabelBuild.cpp` | 1 | 0 | 1 |
@@ -355,7 +356,7 @@
 | `CGlobalConfig` | `src/Editor/Config/CGlobalConfigFace.h` | 15 | 0 |
 | `CKitConfig` | `src/Editor/Config/CKitConfigFace.h` | 0 | 0 |
 | `CTerminalConfig` | `src/Editor/Config/CTerminalConfig.h` | 3 | 0 |
-| `CaptureGroupsButton` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `CaptureGroupsButton` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `CategoryPage` | `src/Widgets/Settings/CategoryPageFace.h` | 0 | 0 |
 | `CategoryTree` | `src/Widgets/Views/CategoryTreeFace.h` | 0 | 0 |
 | `CheckDelegate` | `src/Widgets/Controls/ThinControls.h` | 0 | 0 |
@@ -370,10 +371,10 @@
 | `CompleteList` | `src/Widgets/Controls/CompleteListFace.h` | 0 | 0 |
 | `CompleteModel` | `src/Widgets/Controls/CompleteModelFace.h` | 1 | 0 |
 | `Completer` | `src/Widgets/Controls/CompleterFace.h` | 5 | 2 |
-| `ConnectionTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `ConnectionTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `CountWidgetAction` | `src/Actions/ToolbarWidgetActions.h` | 0 | 0 |
-| `CustomLinkTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
-| `CustomMenuTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `CustomLinkTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
+| `CustomMenuTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `CyclicMemoryPool` | `src/Utility/CyclicMemoryPoolFace.h` | 0 | 0 |
 | `DefaultEditorDialog` | `src/Widgets/Dialogs/DefaultEditorDialogFace.h` | 1 | 0 |
 | `DirScaner` | `src/Utility/DirScanerFace.h` | 2 | 0 |
@@ -408,7 +409,7 @@
 | `HighlightTextBar` | `src/Widgets/Bars/HighlightTextBarFace.h` | 0 | 0 |
 | `HighlightTextBarAction` | `src/Widgets/Bars/HighlightTextBarActionFace.h` | 0 | 0 |
 | `HighlightTextDialog` | `src/Widgets/Dialogs/HighlightTextDialogFace.h` | 2 | 1 |
-| `HighlightTextTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `HighlightTextTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `HoverButton` | `src/Widgets/Controls/HoverButtonFace.h` | 2 | 0 |
 | `HtmlLabel` | `src/Widgets/Controls/HtmlLabelFace.h` | 0 | 0 |
 | `HtmlList` | `src/Widgets/Controls/HtmlListFace.h` | 1 | 0 |
@@ -439,7 +440,7 @@
 | `LogDialog` | `src/Widgets/Dialogs/LogDialogFace.h` | 1 | 1 |
 | `LoginWizard` | `src/Widgets/Dialogs/LoginWizardFace.h` | 0 | 0 |
 | `MainWindow` | `src/Windows/Kit/MainWindowFace.h` | 4 | 0 |
-| `MarkStyleWidget` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `MarkStyleWidget` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `MaskDialog` | `src/Widgets/Dialogs/SimpleDialogs.h` | 0 | 0 |
 | `MasterPasswordDialog` | `src/Widgets/Dialogs/MasterPasswordDialogFace.h` | 1 | 1 |
 | `Menu` | `src/Widgets/Controls/MenuFace.h` | 0 | 0 |
@@ -462,7 +463,7 @@
 | `PlainTextEdit` | `src/Widgets/Controls/EditorParts.h` | 0 | 0 |
 | `PlainTextEditPanel` | `src/Widgets/Controls/PlainTextEditPanelFace.h` | 0 | 0 |
 | `PlaySoundDialog` | `src/Widgets/Dialogs/PlaySoundDialogFace.h` | 2 | 1 |
-| `PlaySoundTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `PlaySoundTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `PlaySoundWidget` | `src/Widgets/Controls/PlaySoundWidgetFace.h` | 0 | 0 |
 | `PopupWidget` | `src/Widgets/PopupWidget.h` | 0 | 0 |
 | `Process` | `src/Utility/ProcessFace.h` | 0 | 0 |
@@ -475,7 +476,7 @@
 | `RGBAImage` | `src/Utility/RGBAImageFace.h` | 0 | 0 |
 | `RemoteFileDialog` | `src/Widgets/Dialogs/RemoteFileDialogFace.h` | 3 | 0 |
 | `RemoteFileSystemModel` | `src/Widgets/Views/RemoteFileSystemModelFace.h` | 0 | 0 |
-| `RunCommandTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `RunCommandTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `RunToolDialog` | `src/Widgets/Dialogs/RunToolDialogFace.h` | 2 | 0 |
 | `SafeEdit` | `src/Widgets/Controls/SafeEditFace.h` | 0 | 0 |
 | `ScanTask` | `src/Utility/ScanTaskFace.h` | 0 | 0 |
@@ -483,7 +484,7 @@
 | `SearchEdit` | `src/Widgets/Controls/SearchEditFace.h` | 10 | 1 |
 | `SearchEngineDialog` | `src/Widgets/Dialogs/SearchEngineDialogFace.h` | 0 | 0 |
 | `SearchPane` | `src/Widgets/Panes/SearchPaneFace.h` | 0 | 0 |
-| `SendTextTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `SendTextTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `SenderPane` | `src/Widgets/Panes/SenderPaneFace.h` | 0 | 0 |
 | `SerialBridge` | `src/Sessions/Bridges/SerialBridge.h` | 0 | 0 |
 | `SerialCommander` | `src/Sessions/Commanders/ConcreteCommanders.h` | 0 | 0 |
@@ -507,7 +508,7 @@
 | `ShellPane` | `src/Widgets/Panes/ShellPaneFace.h` | 0 | 0 |
 | `ShellProcess` | `src/Pty/ShellProcess.h` | 0 | 0 |
 | `ShellSession` | `src/Sessions/Transports/ShellSession.h` | 0 | 0 |
-| `ShowTooltipTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `ShowTooltipTriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `SideButton` | `src/Widgets/Controls/SideButtonFace.h` | 1 | 0 |
 | `SideSeparator` | `src/Widgets/Controls/SideSeparatorFace.h` | 0 | 0 |
 | `SlipButton` | `src/Actions/SlipButtonFace.h` | 7 | 0 |
@@ -563,7 +564,7 @@
 | `ToolButton` | `src/Widgets/Controls/ToolButtonFace.h` | 0 | 0 |
 | `ToolRunner` | `src/Widgets/Controls/ToolRunnerFace.h` | 0 | 0 |
 | `Tools` | `src/Widgets/Controls/ToolsFace.h` | 0 | 0 |
-| `TransferBar` | `src/Widgets/Bars/BarFaces.h` | 3 | 0 |
+| `TransferBar` | `src/Widgets/Bars/BarFaces.h` | 4 | 0 |
 | `TransferDelegate` | `src/Widgets/Controls/DelegateControls.h` | 0 | 0 |
 | `TransferLabel` | `src/Widgets/Bars/TransferLabelFace.h` | 0 | 0 |
 | `TransferPane` | `src/Widgets/Panes/TransferPane.h` | 0 | 0 |
@@ -572,12 +573,12 @@
 | `TreeModel` | `src/Widgets/Views/TreeModelFace.h` | 0 | 0 |
 | `TreeView` | `src/Widgets/Views/TreeViewFace.h` | 0 | 0 |
 | `TriggerActionDialog` | `src/Widgets/Dialogs/TriggerActionDialogFace.h` | 2 | 1 |
-| `TriggerActionEditPanel` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
-| `TriggerActionWidget` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `TriggerActionEditPanel` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
+| `TriggerActionWidget` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `TriggerCenter` | `src/Widgets/Settings/TriggerCenterFace.h` | 0 | 0 |
 | `TriggerData` | `src/Widgets/Settings/TriggerDataFace.h` | 0 | 0 |
 | `TriggerDialog` | `src/Widgets/Dialogs/TriggerDialogFace.h` | 35 | 0 |
-| `TriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 39 | 0 |
+| `TriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 40 | 0 |
 | `TunnelCenter` | `src/Sessions/Tunnels/TunnelCenterFace.h` | 0 | 0 |
 | `TunnelDialog` | `src/Widgets/Dialogs/TunnelDialogFace.h` | 0 | 0 |
 | `TunnelSession` | `src/Sessions/Tunnels/TunnelSessionFace.h` | 0 | 0 |

@@ -15531,7 +15531,7 @@
 005d7f8e	782	s_wind_config_5d7f8e	ref	src/Editor/Config/CTerminalConfig.cpp
 005d82ce	590	s_wind_variables_5d82ce	todo	
 005d8546	451	s_profile_config_5d8546	todo	
-005d8732	707	s_profiles_config_5d8732	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Editor/Config/ProfileLoader.h
+005d8732	707	s_profiles_config_5d8732	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Editor/Config/ProfileLoader.h,src/Widgets/Dialogs/ProfileDirInit.cpp,src/Widgets/Dialogs/ProfileDirInit.h
 005d8a36	429	FUN_005d8a36	real	src/App/StartupChain.cpp
 005d8bfe	6	FUN_005d8bfe	ref	src/App/StateStore.h
 005d8c04	43	FUN_005d8c04	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
@@ -18346,21 +18346,21 @@
 006cb010	9	FUN_006cb010	todo	
 006cb01a	510	FUN_006cb01a	todo	
 006cb230	102	FUN_006cb230	ref	src/Widgets/Dialogs/PasteDialogFace.cpp
-006cb2a0	43	FUN_006cb2a0	todo	
+006cb2a0	43	FUN_006cb2a0	ref	src/Widgets/Dialogs/PlaySoundWidget.h
 006cb2cc	121	FUN_006cb2cc	todo	
 006cb345	62	FUN_006cb345	todo	
 006cb383	335	FUN_006cb383	todo	
-006cb4e5	392	s_king__start_6cb4e5	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
-006cb6a8	633	FUN_006cb6a8	todo	
+006cb4e5	392	s_king__start_6cb4e5	real	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
+006cb6a8	633	FUN_006cb6a8	ref	src/Widgets/Dialogs/PlaySoundWidget.cpp,src/Widgets/Dialogs/PlaySoundWidget.h
 006cb956	343	FUN_006cb956	todo	
 006cbaae	157	FUN_006cbaae	ref	src/Widgets/Dialogs/PlaySoundLoad.cpp,src/Widgets/Dialogs/PlaySoundLoad.h
 006cbb5c	21	FUN_006cbb5c	todo	
-006cbb71	77	FUN_006cbb71	todo	
+006cbb71	77	FUN_006cbb71	ref	src/Widgets/Dialogs/PlaySoundWidget.cpp,src/Widgets/Dialogs/PlaySoundWidget.h
 006cbbbe	627	FUN_006cbbbe	stub	src/Widgets/Dialogs/PlaySoundDialogFace.cpp,src/Widgets/Dialogs/PlaySoundDialogFace.h
 006cbe32	13	FUN_006cbe32	todo	
-006cbe40	157	FUN_006cbe40	todo	
-006cbeee	735	s_king__start_6cbeee	todo	
-006cc226	71	FUN_006cc226	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
+006cbe40	157	FUN_006cbe40	ref	src/Widgets/Dialogs/PlaySoundWidget.cpp,src/Widgets/Dialogs/PlaySoundWidget.h
+006cbeee	735	s_king__start_6cbeee	real	
+006cc226	71	FUN_006cc226	real	src/Widgets/Dialogs/PlaySoundWidget.cpp,src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 006cc276	859	FUN_006cc276	real	src/Widgets/Dialogs/PlaySoundDialogFace.cpp,src/Widgets/Dialogs/PlaySoundDialogFace.h
 006cc63e	175	FUN_006cc63e	real	src/Widgets/Dialogs/PlaySoundDialogFace.cpp,src/Widgets/Dialogs/PlaySoundDialogFace.h
 006cc6fe	369	FUN_006cc6fe	real	src/Widgets/Dialogs/PlaySoundLoad.cpp,src/Widgets/Dialogs/PlaySoundLoad.h
@@ -18381,7 +18381,7 @@
 006cf012	131	FUN_006cf012	stub	src/Widgets/Dialogs/ProfileDialogFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.h
 006cf09e	137	FUN_006cf09e	real	src/Widgets/Dialogs/ProfileDialogFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.h
 006cf13c	240	FUN_006cf13c	real	src/Widgets/Dialogs/ProfileDialogFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.h
-006cf24e	525	FUN_006cf24e	todo	
+006cf24e	525	FUN_006cf24e	real	
 006cf496	207	FUN_006cf496	todo	
 006cf580	102	FUN_006cf580	ref	src/Widgets/Dialogs/ProfileDialogFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.h
 006cf5f0	42	FUN_006cf5f0	todo	
