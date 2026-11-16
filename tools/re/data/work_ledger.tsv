@@ -15350,7 +15350,7 @@
 005c5826	568	FUN_005c5826	todo	
 005c5a96	709	FUN_005c5a96	cleanup	
 005c5da0	9	FUN_005c5da0	todo	
-005c5daa	951	marker_showTooltip	cleanup	
+005c5daa	951	marker_showTooltip	real	
 005c61ce	9	FUN_005c61ce	todo	
 005c61d8	471	FUN_005c61d8	todo	
 005c63d8	103	FUN_005c63d8	todo	
@@ -15544,7 +15544,7 @@
 005d9306	91	FUN_005d9306	todo	
 005d936a	14	FUN_005d936a	todo	
 005d9378	5	FUN_005d9378	ref	src/App/StartupChain.cpp,src/Windows/Kit/MainWindowFace.h
-005d937e	865	config_getValueGuarded	todo	
+005d937e	865	config_getValueGuarded	real	
 005d972a	351	FUN_005d972a	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
 005d989e	65	FUN_005d989e	todo	
 005d98e8	97	FUN_005d98e8	todo	
