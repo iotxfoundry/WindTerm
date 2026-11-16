@@ -7469,6 +7469,7 @@
 009d1a4a	src/Editor/Config/SchemeResources.h
 009d43ee	src/Editor/Config/SchemeResources.h
 009d534e	src/Editor/Config/SchemeResources.h
+009d593e	src/Editor/Config/TextMateGrammar.h
 009d61d6	src/Editor/Config/SchemeResources.h
 009d7e6e	src/Editor/Config/SchemeResources.h
 009de1ce	src/Editor/Config/SchemeResources.h
@@ -8112,6 +8113,7 @@
 00af4760	src/Editor/Config/CGlobalConfigFace.cpp
 00af5c40	src/App/StateStore.cpp
 00af5c40	src/App/StateStore.h
+00af6670	src/Editor/Config/TextMateGrammar.h
 00af8810	src/Editor/Config/ProfileLoader.cpp
 00af8a00	src/Editor/Config/ProfileLoader.cpp
 00afa810	src/Editor/Config/ProfileLoader.cpp

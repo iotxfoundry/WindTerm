@@ -29404,8 +29404,8 @@
 009d43ee	2636	FUN_009d43ee	ref	src/Editor/Config/SchemeResources.h
 009d4f56	941	cfg_parseImport	cleanup	
 009d534e	1411	FUN_009d534e	ref	src/Editor/Config/SchemeResources.h
-009d593e	540	FUN_009d593e	todo	
-009d5bac	1417	tmgrammar_parse_scope	todo	
+009d593e	540	FUN_009d593e	ref	src/Editor/Config/TextMateGrammar.h
+009d5bac	1417	tmgrammar_parse_scope	real	
 009d61d6	476	FUN_009d61d6	ref	src/Editor/Config/SchemeResources.h
 009d63b2	2311	s_basic_string__substr_9d63b2	todo	
 009d6cea	356	FUN_009d6cea	todo	
@@ -29895,7 +29895,7 @@
 00a055d8	54	FUN_00a055d8	todo	
 00a0560e	149	FUN_00a0560e	todo	
 00a056a4	148	FUN_00a056a4	todo	
-00a05738	878	editor_applyCase	todo	
+00a05738	878	editor_applyCase	real	
 00a05ad6	147	FUN_00a05ad6	todo	
 00a05b6a	240	FUN_00a05b6a	todo	
 00a05c66	176	FUN_00a05c66	todo	
@@ -30716,7 +30716,7 @@
 00a34bac	572	FUN_00a34bac	todo	
 00a34dee	1772	FUN_00a34dee	cleanup	
 00a354ec	358	FUN_00a354ec	cleanup	
-00a35652	851	editor_trimLineBlanks	todo	
+00a35652	851	editor_trimLineBlanks	real	
 00a359c6	2480	FUN_00a359c6	todo	
 00a3643e	486	FUN_00a3643e	todo	
 00a3663e	2025	FUN_00a3663e	ref	src/Editor/Engine/EditorEngine.cpp
@@ -30731,7 +30731,7 @@
 00a38936	783	FUN_00a38936	ref	src/Editor/Engine/EditorEngine.cpp
 00a38c56	2793	FUN_00a38c56	todo	
 00a39778	2314	editor_commentSel	todo	
-00a3a0a6	806	editor_indentLines	todo	
+00a3a0a6	806	editor_indentLines	real	
 00a3a3ee	2692	FUN_00a3a3ee	ref	src/Editor/Engine/EditorEngine.cpp
 00a3af18	1057	editor_duplicateLines	todo	
 00a3b36a	1269	FUN_00a3b36a	todo	
@@ -32106,7 +32106,7 @@
 00af61b0	8	FUN_00af61b0	todo	
 00af61c0	1068	FUN_00af61c0	todo	
 00af6640	41	json_assign_cstring	todo	
-00af6670	15	FUN_00af6670	todo	
+00af6670	15	FUN_00af6670	ref	src/Editor/Config/TextMateGrammar.h
 00af6680	103	FUN_00af6680	todo	
 00af66f0	1335	json_value_remove_take	todo	
 00af6c90	93	FUN_00af6c90	todo	
