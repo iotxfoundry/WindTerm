@@ -19703,15 +19703,15 @@
 00752684	202	s_text_charSpaceFactor_752684	todo	
 00752766	74	style_getPixelMetric	ref	src/Actions/ToolBarBuilder.cpp
 007527b0	285	FUN_007527b0	ref	src/Widgets/Settings/TriggerPageFace.cpp
-007528e6	70	FUN_007528e6	todo	
+007528e6	70	FUN_007528e6	ref	src/Terminal/TerminalColors.h
 0075292c	144	s_application_themeGui_75292c	ref	src/App/ApplicationTheme.cpp
 007529cc	144	s_application_themeText_7529cc	ref	src/App/ApplicationTheme.cpp
 00752a6c	18	FUN_00752a6c	ref	src/App/ApplicationTheme.cpp
 00752a7e	282	FUN_00752a7e	todo	
 00752ba8	24	FUN_00752ba8	todo	
 00752bc0	182	s_text_zoomFactor_752bc0	todo	
-00752c8e	1244	s_scheme_theme_752c8e	cleanup	
-0075319a	95	FUN_0075319a	todo	
+00752c8e	1244	s_scheme_theme_752c8e	ref	src/Terminal/TerminalColors.cpp,src/Terminal/TerminalColors.h
+0075319a	95	FUN_0075319a	real	
 007531fa	764	theme_ansiColor	todo	
 00753516	58	FUN_00753516	todo	
 00753550	437	FUN_00753550	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h
@@ -20012,7 +20012,7 @@
 007682c0	18	FUN_007682c0	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 007682d2	126	FUN_007682d2	ref	src/App/StateStore.cpp,src/App/StateStore.h
 00768350	189	FUN_00768350	todo	
-0076840e	72	FUN_0076840e	todo	
+0076840e	72	FUN_0076840e	ref	src/Terminal/TerminalColors.h
 00768456	24	FUN_00768456	todo	
 0076846e	26	FUN_0076846e	todo	
 00768488	99	FUN_00768488	todo	
@@ -27741,7 +27741,7 @@
 0094a56e	7	FUN_0094a56e	todo	
 0094a576	59	FUN_0094a576	ref	src/Editor/Engine/EditorEngine.cpp
 0094a5b2	59	editor_styleAt	ref	src/Editor/Engine/EditorEngine.cpp
-0094a5ee	8	FUN_0094a5ee	ref	src/Editor/Engine/EditorEngine.cpp
+0094a5ee	8	FUN_0094a5ee	real	src/Editor/Engine/EditorEngine.cpp
 0094a5f6	8	FUN_0094a5f6	todo	
 0094a5fe	8	FUN_0094a5fe	todo	
 0094a606	8	FUN_0094a606	todo	
@@ -27822,14 +27822,14 @@
 0094fc60	43	FUN_0094fc60	todo	
 0094fc8c	55	FUN_0094fc8c	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
 0094fcc4	104	s_margin_timestamp_94fcc4	todo	
-0094fd2c	90	FUN_0094fd2c	todo	
+0094fd2c	90	FUN_0094fd2c	real	
 0094fd86	90	FUN_0094fd86	ref	src/Editor/Engine/EditorEngine.cpp
 0094fde0	13	FUN_0094fde0	todo	
 0094fdee	941	view_updateFontMetrics	todo	
 0095019c	19	FUN_0095019c	todo	
 009501b0	98	FUN_009501b0	todo	
 00950212	8	FUN_00950212	todo	
-0095021a	12	FUN_0095021a	ref	src/Editor/Engine/EditorEngine.cpp
+0095021a	12	FUN_0095021a	real	src/Editor/Engine/EditorEngine.cpp
 00950226	110	FUN_00950226	todo	
 00950294	12	FUN_00950294	todo	
 009502a0	14	FUN_009502a0	todo	
@@ -27843,8 +27843,8 @@
 00950310	411	FUN_00950310	todo	
 009504ac	105	FUN_009504ac	todo	
 00950516	897	s_fold_highlight_950516	todo	
-009508c8	611	s_text_inserted_9508c8	todo	
-00950b52	1099	terminal_paletteInit	cleanup	
+009508c8	611	s_text_inserted_9508c8	real	
+00950b52	1099	terminal_paletteInit	real	
 00950f9e	775	FUN_00950f9e	todo	
 009512ae	717	s_pair_levelUnmatched_9512ae	todo	
 0095159e	661	FUN_0095159e	todo	
@@ -29132,7 +29132,7 @@
 009b9428	108	s_text_default_9b9428	todo	
 009b9494	4	FUN_009b9494	todo	
 009b9498	93	FUN_009b9498	todo	
-009b94f6	5	FUN_009b94f6	todo	
+009b94f6	5	FUN_009b94f6	ref	src/Terminal/TerminalColors.h
 009b94fc	5	FUN_009b94fc	todo	
 009b9502	43	FUN_009b9502	todo	
 009b952e	53	FUN_009b952e	todo	
@@ -29150,7 +29150,7 @@
 009ba26e	131	s_text_default_9ba26e	cleanup	
 009ba2fa	194	FUN_009ba2fa	todo	
 009ba3bc	1424	strlist_bsearch	todo	
-009ba94c	25	FUN_009ba94c	ref	src/Editor/Engine/EditorEngine.cpp
+009ba94c	25	FUN_009ba94c	real	src/Editor/Engine/EditorEngine.cpp
 009ba966	256	FUN_009ba966	ref	src/Editor/Engine/EditorEngine.cpp
 009baa86	727	s_text_default_9baa86	todo	
 009bad6e	40	FUN_009bad6e	todo	

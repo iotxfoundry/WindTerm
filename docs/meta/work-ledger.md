@@ -19,14 +19,14 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 901 | 2.33% | 363600 | 4.74% |
+| 真实现 | 908 | 2.34% | 365540 | 4.76% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2054 | 5.30% | 741952 | 9.67% |
-| 未触及(真工作) | 20744 | 53.54% | 5544714 | 72.28% |
-| 异常清理块(非函数) | 13950 | 36.00% | 785808 | 10.24% |
+| 引用档 | 2055 | 5.30% | 743298 | 9.69% |
+| 未触及(真工作) | 20738 | 53.52% | 5543771 | 72.27% |
+| 异常清理块(非函数) | 13948 | 36.00% | 783465 | 10.21% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
-| **真工作分母** | **23728** | — | — | — |
+| **真工作分母** | **23730** | — | — | — |
 
 > 真工作分母 = 合计 − 异常清理块 − Qt 元数据桩。「未触及(真工作)」一栏才是真正的待办量。
 
@@ -55,10 +55,10 @@
 | `src/Sessions/Commanders/SuperCommander.cpp` | 27 | 0 | 27 |
 | `src/Windows/Mux/MuxWindow.h` | 26 | 0 | 23 |
 | `src/App/StateStore.cpp` | 23 | 0 | 26 |
+| `src/Editor/Engine/EditorEngine.cpp` | 22 | 0 | 501 |
 | `src/App/StartupChain.cpp` | 21 | 0 | 40 |
 | `src/Sessions/Core/WorkspaceLoader.cpp` | 20 | 0 | 38 |
 | `src/Windows/Kit/KitWindowAssemblyFace.h` | 20 | 0 | 14 |
-| `src/Editor/Engine/EditorEngine.cpp` | 19 | 0 | 504 |
 | `src/Widgets/Settings/SettingsPageFace.cpp` | 19 | 0 | 23 |
 | `src/Widgets/Settings/SettingsPageFace.h` | 19 | 0 | 23 |
 | `src/App/StateStore.h` | 18 | 0 | 24 |

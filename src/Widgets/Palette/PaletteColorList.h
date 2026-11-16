@@ -24,10 +24,13 @@
 //      "size == capacity 时加倍" 的常规腿);
 //   ⑥ 出参 `*out` 拿到那个 shared_ptr。
 //
-// ⚠ **元素布局未复原**:语料里每元素写入 `4 + 8 + 2 = 14` 字节,而指针步进
-//   是 **+16 字节**。Qt5 的 `QColor` 只有 8 字节,与 14/16 都不符。
-//   故此处按语义落 `QColor`,并在注释里记下"步进 16 / 写 14"这个矛盾,
-//   留到能编译时用 `sizeof` 对表定案。**不按 16 造一个假结构体。**
+// ✅ **元素布局已定案(原存疑已结)**:语料每元素写 `4 + 8 + 2 = 14` 字节、
+//   步进 **+16** —— 这正是 Qt5 的 `QColor`:
+//   `{ Spec cspec(4B); union{ struct{ushort alpha,red,green,blue,pad} ... }(10B) }`
+//   = **14 字节数据**,按 4 字节对齐补到 **16**。所以那 14 字节是
+//   `cspec(4) + ct(10,拆成 8+2 两段)`,后 2 字节是**填充、不拷**。
+//   ⇒ 元素就是 `QColor`,不是自定义结构体。判据见
+//   `src/Terminal/TerminalColors.h` 头注(0x00950b52 同款拷贝)。
 //
 // ⚠ 另一处:`setNamedColor` 在 Qt5 已 deprecated 为 `QColor::fromString`/
 //   `setNamedColor` 仍在但语义为 "CSS 颜色名或 #RRGGBB/#AARRGGBB"。

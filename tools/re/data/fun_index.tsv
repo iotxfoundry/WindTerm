@@ -3070,9 +3070,12 @@
 00752675	src/App/ApplicationTheme.cpp
 00752766	src/Actions/ToolBarBuilder.cpp
 007527b0	src/Widgets/Settings/TriggerPageFace.cpp
+007528e6	src/Terminal/TerminalColors.h
 0075292c	src/App/ApplicationTheme.cpp
 007529cc	src/App/ApplicationTheme.cpp
 00752a6c	src/App/ApplicationTheme.cpp
+00752c8e	src/Terminal/TerminalColors.cpp
+00752c8e	src/Terminal/TerminalColors.h
 00753550	src/App/ApplicationTheme.cpp
 00753550	src/App/ApplicationTheme.h
 00753706	src/App/ApplicationTheme.cpp
@@ -3446,6 +3449,7 @@
 007682c0	src/Editor/Engine/SuperKeymap.h
 007682d2	src/App/StateStore.cpp
 007682d2	src/App/StateStore.h
+0076840e	src/Terminal/TerminalColors.h
 00768854	src/App/StartupChain.cpp
 00768854	src/Editor/Engine/KeymapEngine.cpp
 00768854	src/Editor/Engine/KeymapEngine.h
@@ -7398,6 +7402,7 @@
 009a7140	src/Editor/Engine/EditorEngine.cpp
 009af2b2	src/Editor/Engine/EditorEngine.cpp
 009af2d6	src/Editor/Engine/EditorEngine.cpp
+009b94f6	src/Terminal/TerminalColors.h
 009b9c0e	src/App/ApplicationTheme.cpp
 009ba94c	src/Editor/Engine/EditorEngine.cpp
 009ba966	src/Editor/Engine/EditorEngine.cpp
