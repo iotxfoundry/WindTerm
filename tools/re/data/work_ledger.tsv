@@ -15394,8 +15394,8 @@
 005ca58e	108	FUN_005ca58e	todo	
 005ca5fa	209	_M_clone	todo	
 005ca6cb	121	FUN_005ca6cb	todo	
-005ca744	285	FUN_005ca744	todo	
-005ca874	285	FUN_005ca874	todo	
+005ca744	285	FUN_005ca744	real	src/Widgets/Views/DragMimeMetatypes.cpp
+005ca874	285	FUN_005ca874	real	src/Widgets/Views/DragMimeMetatypes.cpp
 005ca9a4	140	FUN_005ca9a4	todo	
 005caa30	119	FUN_005caa30	todo	
 005caaa8	60	FUN_005caaa8	todo	

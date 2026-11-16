@@ -1255,6 +1255,12 @@
 005c7f9e	src/Widgets/Bars/MessageBarLookup.cpp
 005c8030	src/Widgets/Views/TextViewSave.cpp
 005c8054	src/Widgets/Views/TextViewSave.cpp
+005ca744	src/Widgets/Views/DragMimeMetatypes.cpp
+005ca770	src/Widgets/Views/DragMimeMetatypes.cpp
+005ca7cd	src/Widgets/Views/DragMimeMetatypes.cpp
+005ca874	src/Widgets/Views/DragMimeMetatypes.cpp
+005ca8a0	src/Widgets/Views/DragMimeMetatypes.cpp
+005ca8fd	src/Widgets/Views/DragMimeMetatypes.cpp
 005cb75a	src/Widgets/Views/TextEdit.h
 005cbaa6	src/Editor/Engine/EditorEngine.cpp
 005cc0ac	src/Widgets/Views/TextEdit.h

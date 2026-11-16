@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 996 | 2.57% | 443473 | 5.78% |
+| 真实现 | 998 | 2.58% | 444043 | 5.79% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
 | 引用档 | 2195 | 5.66% | 775951 | 10.11% |
-| 未触及(真工作) | 20517 | 52.95% | 5440184 | 70.91% |
+| 未触及(真工作) | 20515 | 52.94% | 5439614 | 70.91% |
 | 异常清理块(非函数) | 13941 | 35.98% | 776466 | 10.12% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -210,6 +210,7 @@
 | `src/Widgets/Dialogs/WindowOpacityDialogFace.cpp` | 2 | 0 | 0 |
 | `src/Widgets/Dialogs/WindowOpacityDialogFace.h` | 2 | 0 | 0 |
 | `src/Widgets/Panes/SessionPane.h` | 2 | 0 | 19 |
+| `src/Widgets/Views/DragMimeMetatypes.cpp` | 2 | 0 | 0 |
 | `src/Widgets/Views/SshAuthPage.h` | 2 | 0 | 0 |
 | `src/Windows/Kit/MainWindowFace.cpp` | 2 | 0 | 7 |
 | `src/Windows/Mux/MuxPane.cpp` | 2 | 0 | 0 |
