@@ -17,12 +17,11 @@
 //   ⑤ 局部 `std::string` 拷完就释放(引用计数 −1,归零则销毁)。
 //
 // ⇒ 四条可复用结论:
-//   1. **token 的 sizeof = 0x28(40 字节)**:3 个 qword(位置/长度/类型)+
-//      1 个 `std::string`(32 字节)… —— **注意**:3×8 + 32 + 8 = 64 ≠ 40。
-//      实际是 `{ qword, qword, qword, std::string(在 32 位下 16B…), qword }`;
-//      语料里 `puVar3[3]` 起放 std::string、`puVar3[4] = extra` ⇒
-//      **string 只占 8 字节**(一个指针),即该字段是 `std::string*` 或
-//      32 位构建。此处按 `std::string` 落并在注里记下 40 ≠ 64 的矛盾(cited)。
+//   1. **token 的 sizeof = 0x28(40 字节)** = 3×8 + **8** + 8。
+//      此处曾按"std::string 32 字节"记得 64 ≠ 40 的矛盾,**已结案**:
+//      本二进制用 **libstdc++ 旧 COW ABI,`std::string` 只有 8 字节**
+//      (引用计数在指针 −8、容量在 −0x10;证据见 `src/App/IconCacheTree.h`)。
+//      ⇒ token 布局 = `{qword, qword, qword, std::string(8B), qword}` 恰好 40。
 //   2. **容量判据是"end == capEnd − 0x28"**(而不是 `>=`),即**只剩一个槽位**时
 //      才扩容 —— 与常见 `>=` 写法不同,原样保留。
 //   3. 扩容腿**不改写返回值**,函数固定返回 0。

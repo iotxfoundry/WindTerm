@@ -57,6 +57,14 @@
 
 namespace IconCacheTree {
 
+// 0x009c0c2e(948B,与 0x00a8c55e **逐字节同构** = 同一模板两份实例):
+// 把一个满节点对半分裂,中间槽留给父。三种搬运量取决于 kind。
+void splitHalf(void *oldNode, void *freshNode, unsigned kind);
+
+// 0x00a8c55e(948B)`iconTree_splitHalf2` —— 与上面**逐字节同构**的模板实例
+// (同尺寸、同局部布局、同调用序)。此处以**转发**承接,不重复一份实现。
+void splitHalf2(void *oldNode, void *freshNode, unsigned kind);
+
 // 0x007597be(998B):按名字查;未命中则插入(B 树,满了先分裂)。
 QIcon *lookupOrInsertName(void *cacheRoot, const QString &name);
 
@@ -67,3 +75,37 @@ void removeEntry(void *pathObject);
 QIcon lookupBestSize(void *themeRoot, int wantedSize);
 
 } // namespace IconCacheTree
+
+// ═══ 第二轮:分裂腿(0x009c0c2e 948B)与 **std::string = 8 字节** 的定案 ═══
+//
+// ## 0x009c0c2e(948B)`iconTree_splitHalf` —— B 树节点分裂
+//   `(old, fresh, kind)`;`kind` 决定搬走多少个槽:
+//     `kind == 0`                → 搬 `count − 1` 个(分裂后新建的右兄弟只留 1 个?)
+//     `kind == old->capacity`    → 搬 **0** 个
+//     其余                       → 搬 `count >> 1`(**对半**)
+//   随后:
+//     ① 把 old 尾部 count 个槽**搬到** fresh 头部 —— 用 **`std::string::swap`**,
+//        不是逐字节拷贝(键是引用计数字符串,swap 才不涨引用计数);
+//     ② `old->count -= 1`(**中间那个槽留下、待上移到父**);
+//     ③ 在 **父节点** 的 `count+1` 槽放一个**空串**占位,并把老值的引用计数减一;
+//     ④ 若 `childIndex < parentCount`,再把子指针整体右移一格,给新兄弟腾位。
+//   ⇒ **这就是 B 树的标准 split**:对半搬 + 提升中间键 + 插子指针。
+//
+// ## ⚠ **`std::string` 在本二进制里是 8 字节**(旧 COW ABI)
+//   三处独立证据:
+//     · 本函数里 `*(void**)slot = &DAT_011c5338`(空串单例)后 `std::string::swap`;
+//       引用计数在 **`ptr − 8`**、容量在 `ptr − 0x10`,销毁走 `operator_delete(ptr − 0x18)`
+//       —— 正是 **libstdc++ 旧 COW `_Rep`** 布局;
+//     · B 树槽 **0x10 = 8(键) + 8(值)**,与"键是 std::string"完全吻合;
+//     · `lexer_pushToken` 的 token 语料算出 **0x28 = 24 + 8 + 8**,当时记的
+//       "40 ≠ 64"矛盾**由此结案**(此前按 `std::string` 是 32 字节估的)。
+//   ⇒ **凡见到"步进 0x10、其中一个是字符串"的结构,先按 8 字节字符串算**;
+//     凡是按 32 字节 string 推出的布局,一律要重算。
+//
+// ## 同族其余(已定位,本轮不落 —— 都是这棵 B 树的操作,零散写必互相矛盾)
+//   0x0093a402(959B)`removeChild`:**节点合并**——把待删子节点的槽搬进父/兄弟,
+//     再把父的子指针整体左移一格;搬槽同样用 swap + 手工 `refcount--`。
+//   0x006ed5ec(903B)`lookupEntry3`、0x00924290(996B)`lookupEntry6`:**另一套结构**
+//     (不碰 0x1B0 子表),待单独定。
+//   0x005dea40(906B)`iconlist_splitHalf`:icon **列表**(非树)的对半切,同一思想不同容器。
+//   0x007572ac(769B)`King::iconFactory`:按名字造图标,是这棵树的**上层入口**。

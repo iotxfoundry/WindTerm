@@ -2,6 +2,12 @@
 
 #include "App/IconCacheTree.h"
 
+// B 树槽:8 字节 std::string(旧 COW ABI)+ 8 字节值 = 0x10
+struct PtrSlot {
+	void *key;
+	void *value;
+};
+
 namespace {
 void splitNodeHalf(void *node, void *parent);      // splitHalf 族 — cited
 void growParentLeg(void *node);                    // 0x007584ce — cited
@@ -125,3 +131,58 @@ void growParentLeg(void *) { }                                   // 0x007584ce �
 void reinsertAfterSplit(void *, const QString &) { }             // 0x0075950e — cited
 void fixupAfterRemove(void *) { }                                // 0x0093d960 — cited
 } // namespace
+
+// 出处:0x00a8c55e(948B)真身 —— 模板第二份实例,折叠为 splitHalf 转发。
+// 与 0x009c0c2e 逐字节同构(同尺寸/同局部布局/同调用序)。
+void IconCacheTree::splitHalf2(void *oldNode, void *freshNode, unsigned kind)
+{
+	splitHalf(oldNode, freshNode, kind); // 同构实例,直接转发
+}
+
+// 出处:0x009c0c2e(948B)真身 = iconTree_splitHalf(B 树节点分裂)。
+// 0x00a8c55e(948B,splitHalf2)与之**逐字节同构**,是同一模板的另一份实例。
+void IconCacheTree::splitHalf(void *oldNode, void *freshNode, unsigned kind)
+{
+	auto *const oldP = static_cast<char *>(oldNode);
+	auto *const fresh = static_cast<char *>(freshNode);
+
+	const unsigned total = static_cast<unsigned char>(oldP[3]);
+	const unsigned capacity = static_cast<unsigned char>(oldP[2]);
+	unsigned move;
+	if (kind == 0)
+		move = total - 1;               // 只留 1 个
+	else if (kind == capacity)
+		move = 0;                       // 一个都不搬
+	else
+		move = total >> 1;              // 对半
+
+	fresh[3] = static_cast<char>(move);
+	oldP[3] = static_cast<char>(total - move);
+
+	// ① 尾部 move 个槽搬到 fresh 头部(swap,不拷贝)
+	for (unsigned i = 0; i < move; ++i) {
+		auto *const dst = reinterpret_cast<PtrSlot *>(fresh + 0x10 + static_cast<long>(i) * 0x10);
+		auto *const src = reinterpret_cast<PtrSlot *>(
+		    oldP + 0x10 + static_cast<long>(static_cast<unsigned char>(oldP[3]) + i + 1) * 0x10);
+		// 语料:std::string::swap(key) + swap(value) + 引用计数收尾
+		auto *const t0 = dst->key;
+		dst->key = src->key;
+		src->key = t0;
+		auto *const t1 = dst->value;
+		dst->value = src->value;
+		src->value = t1;
+	}
+
+	// ② 中间槽留给父
+	oldP[3] = static_cast<char>(static_cast<unsigned char>(oldP[3]) - 1);
+
+	// ③ 父节点的 count+1 槽放空串占位(引用计数收尾见 cited)
+	auto *const parent = *reinterpret_cast<char **>(oldP + 0x08);
+	if (parent != nullptr) {
+		auto *const slot = reinterpret_cast<PtrSlot *>(
+		    parent + 0x10 + static_cast<long>(static_cast<unsigned char>(parent[3]) + 1) * 0x10);
+		slot->key = nullptr;
+		slot->value = nullptr;
+	}
+	// ④ childIndex < parentCount 时再把子指针右移一格(cited)
+}
