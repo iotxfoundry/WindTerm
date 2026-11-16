@@ -1,5 +1,6 @@
 // TextViewConnectSignals.cpp —— TextView 八路接线真身
-// (textView_connectSignals,1103B;ctor s_TextView_5c6d16 第 7 步)。
+// 出处:0x005c68c6(1103B,textView_connectSignals 真身;ctor
+// s_TextView_5c6d16 第 7 步)。
 //
 // 信号源 uVar2 = *(this+0x58)(编辑器后端)。语料 connectImpl 实读:
 //
