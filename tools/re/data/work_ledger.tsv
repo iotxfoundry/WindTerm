@@ -19895,8 +19895,8 @@
 007626ce	510	s_application_lockScreenTimeout_7626ce	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h,src/Sessions/Core/WorkspaceLoader.h
 00762925	43	FUN_00762925	real	src/App/StartupChain.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h,src/Sessions/Core/WorkspaceLoader.h
 00762950	355	FUN_00762950	todo	
-00762abc	321	FUN_00762abc	todo	
-00762c2e	999	process_localeCharset	todo	
+00762abc	321	FUN_00762abc	real	
+00762c2e	999	process_localeCharset	real	
 0076306e	19	ThemeChangeEvent_metaObject	qtplumb	
 00763082	37	ThemeChangeEvent_qt_metacast	qtplumb	
 007630b0	102	FUN_007630b0	todo	
