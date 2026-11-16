@@ -27784,7 +27784,7 @@
 0094b8a6	366	FUN_0094b8a6	todo	
 0094ba2e	640	FUN_0094ba2e	todo	
 0094bcbe	2115	editor_charWidth	cleanup	
-0094c542	992	palette_parseColorList	todo	
+0094c542	992	palette_parseColorList	real	
 0094c958	992	palette_parseColorList2	todo	
 0094cd6e	992	palette_parseColorList3	todo	
 0094d186	992	palette_parseColorList4	todo	
@@ -27815,7 +27815,7 @@
 0094f374	146	FUN_0094f374	todo	
 0094f410	661	vector_fillInsert	todo	
 0094f6a6	108	FUN_0094f6a6	todo	
-0094f712	362	FUN_0094f712	todo	
+0094f712	362	FUN_0094f712	ref	src/Widgets/Palette/PaletteColorList.h
 0094f87c	114	FUN_0094f87c	todo	
 0094f8f0	330	FUN_0094f8f0	todo	
 0094fb90	122	FUN_0094fb90	todo	

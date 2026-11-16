@@ -7093,6 +7093,7 @@
 0094e9cc	src/Widgets/Dialogs/TextMarkDialogFace.cpp
 0094e9cc	src/Widgets/Settings/TriggerPageFace.cpp
 0094e9cc	src/Widgets/Settings/TriggerPageFace.h
+0094f712	src/Widgets/Palette/PaletteColorList.h
 0094fc8c	src/Editor/Engine/EditorContext.h
 0094fc8c	src/Editor/Engine/EditorEngine.cpp
 0094fd86	src/Editor/Engine/EditorEngine.cpp
