@@ -15712,7 +15712,7 @@
 005e8da0	135	FUN_005e8da0	todo	
 005e8e30	118	FUN_005e8e30	todo	
 005e8ea6	32	FUN_005e8ea6	todo	
-005e8ed0	29	FUN_005e8ed0	ref	src/Editor/Config/CGlobalConfigFace.h
+005e8ed0	29	FUN_005e8ed0	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfigDtor.cpp
 005e8eee	37	SharedConfig_qt_metacall	qtplumb	
 005e8f14	50	SharedConfig_dtor	ref	src/Editor/Config/CGlobalConfigFace.h
 005e8f46	66	EditorViewConfig_metaObject	qtplumb	
@@ -24240,9 +24240,9 @@
 008a58f0	390	FUN_008a58f0	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/ConfigProfilePaths.cpp
 008a5a8e	489	FUN_008a5a8e	real	src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp
 008a5c98	387	FUN_008a5c98	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
-008a5e36	5037	qlist_mapnodes_dispose	todo	
-008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/RecentListAccessors.h,src/Editor/Config/TerminalConfigSignalFace.cpp,src/Windows/Kit/KitWindowFactory.cpp
-008a7406	8355	cglobalconfig_destructor_full	todo	
+008a5e36	5037	qlist_mapnodes_dispose	ref	src/Editor/Config/CTerminalConfigDtor.cpp
+008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Editor/Config/CTerminalConfigDtor.cpp,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/RecentListAccessors.h,src/Editor/Config/TerminalConfigSignalFace.cpp,src/Windows/Kit/KitWindowFactory.cpp
+008a7406	8355	cglobalconfig_destructor_full	real	
 008a94aa	572	CKitConfig_dtor_deleting	real	
 008a971e	646	FUN_008a971e	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008a99de	800	FUN_008a99de	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp,src/Windows/Kit/KitWindowFactory.h
@@ -24258,7 +24258,7 @@
 008aaa30	10	FUN_008aaa30	todo	
 008aaa3a	144	SharedConfigHandler_vt5	qtplumb	
 008aaaca	23	SharedConfigHandler_vt6	qtplumb	
-008aaae2	126	FUN_008aaae2	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
+008aaae2	126	FUN_008aaae2	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfigDtor.cpp
 008aab60	32	SharedConfigHandler_vt9	qtplumb	
 008aab80	45	SharedConfigHandler_vt10	qtplumb	
 008aabae	187	FUN_008aabae	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
