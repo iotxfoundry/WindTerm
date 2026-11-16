@@ -19,9 +19,9 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 999 | 2.58% | 444257 | 5.79% |
+| 真实现 | 1003 | 2.59% | 444796 | 5.80% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2195 | 5.66% | 775951 | 10.11% |
+| 引用档 | 2191 | 5.65% | 775412 | 10.11% |
 | 未触及(真工作) | 20514 | 52.94% | 5439400 | 70.90% |
 | 异常清理块(非函数) | 13941 | 35.98% | 776466 | 10.12% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
@@ -110,6 +110,7 @@
 | `src/Sessions/Transfers/ZModem.h` | 8 | 0 | 0 |
 | `src/Sessions/Transports/TelnetSession.h` | 8 | 0 | 9 |
 | `src/Widgets/Controls/CompleterFace.cpp` | 6 | 2 | 1 |
+| `src/Widgets/Views/TextViewConfig.cpp` | 8 | 0 | 34 |
 | `src/Actions/ActionFactory.h` | 7 | 0 | 2 |
 | `src/Actions/SlipButtonFace.cpp` | 7 | 0 | 7 |
 | `src/Actions/SlipButtonFace.h` | 7 | 0 | 2 |
@@ -143,8 +144,8 @@
 | `src/Widgets/Dialogs/SyncInputDialogFace.h` | 3 | 1 | 2 |
 | `src/Widgets/Panes/ViewBase.h` | 4 | 0 | 25 |
 | `src/Widgets/Settings/SettingsFace.cpp` | 4 | 0 | 6 |
-| `src/Widgets/Views/TextViewConfig.cpp` | 4 | 0 | 38 |
 | `src/Widgets/Views/TextViewIndentEmit.cpp` | 4 | 0 | 4 |
+| `src/Widgets/Views/TextViewMargins.cpp` | 4 | 0 | 0 |
 | `src/Widgets/Views/TextViewTermOps.cpp` | 4 | 0 | 1 |
 | `src/Windows/Kit/MainWindowFace.h` | 4 | 0 | 13 |
 | `src/App/ThemeIcons.cpp` | 3 | 0 | 3 |

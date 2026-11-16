@@ -1123,6 +1123,8 @@
 005b9110	src/Widgets/Views/OutlineVisibleText.h
 005b9110	src/Widgets/Views/TerminalWidget.cpp
 005b95b4	src/Widgets/Views/TextViewConfig.cpp
+005b95b4	src/Widgets/Views/TextViewMargins.cpp
+005b95f3	src/Widgets/Views/TextViewMargins.cpp
 005b972e	src/Widgets/Views/TextViewUiRefresh.cpp
 005b97a3	src/Widgets/Views/TextViewUiRefresh.cpp
 005b97cc	src/Editor/Engine/EditorEngine.cpp
@@ -1160,12 +1162,16 @@
 005bd21c	src/Widgets/Views/TextViewConfig.cpp
 005bd2b6	src/Widgets/Views/TextViewConfig.cpp
 005bd3d6	src/Widgets/Views/TextViewConfig.cpp
+005bd3d6	src/Widgets/Views/TextViewMargins.cpp
+005bd40f	src/Widgets/Views/TextViewMargins.cpp
 005bd458	src/Widgets/Views/TextViewConfig.cpp
 005bd4f6	src/Widgets/Views/TextViewConfig.cpp
 005bd7ee	src/Widgets/Views/TextViewConfig.cpp
 005bd888	src/Widgets/Views/TextViewConfig.cpp
 005bdb5e	src/Widgets/Views/TextViewConfig.cpp
 005bdc2e	src/Widgets/Views/TextViewConfig.cpp
+005bdc2e	src/Widgets/Views/TextViewMargins.cpp
+005bdc52	src/Widgets/Views/TextViewMargins.cpp
 005bdd08	src/Widgets/Views/TextViewConfig.cpp
 005be37e	src/Widgets/Settings/DependentWidgets.h
 005be404	src/Widgets/Views/TextViewSave.cpp
@@ -1202,6 +1208,7 @@
 005c1936	src/Widgets/Views/TextViewCore.cpp
 005c19d0	src/Widgets/Views/TextViewCore.cpp
 005c207a	src/Widgets/Views/TextViewConfig.cpp
+005c207a	src/Widgets/Views/TextViewMargins.cpp
 005c2196	src/Widgets/Views/TextViewConfig.cpp
 005c3320	src/Widgets/Views/TextView.h
 005c3409	src/Widgets/Views/TextView.h

@@ -15082,7 +15082,7 @@
 005b9416	108	FUN_005b9416	todo	
 005b9498	129	FUN_005b9498	todo	
 005b9532	108	FUN_005b9532	todo	
-005b95b4	109	FUN_005b95b4	ref	src/Widgets/Views/TextViewConfig.cpp
+005b95b4	109	FUN_005b95b4	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewMargins.cpp
 005b962a	108	FUN_005b962a	todo	
 005b96ac	108	FUN_005b96ac	todo	
 005b972e	109	FUN_005b972e	ref	src/Widgets/Views/TextViewUiRefresh.cpp
@@ -15191,7 +15191,7 @@
 005bd2b6	108	FUN_005bd2b6	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd337	25	FUN_005bd337	todo	
 005bd350	112	FUN_005bd350	todo	
-005bd3d6	108	FUN_005bd3d6	ref	src/Widgets/Views/TextViewConfig.cpp
+005bd3d6	108	FUN_005bd3d6	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewMargins.cpp
 005bd458	112	FUN_005bd458	ref	src/Widgets/Views/TextViewConfig.cpp
 005bd4dd	24	FUN_005bd4dd	todo	
 005bd4f6	112	FUN_005bd4f6	ref	src/Widgets/Views/TextViewConfig.cpp
@@ -15211,7 +15211,7 @@
 005bdb5e	108	FUN_005bdb5e	ref	src/Widgets/Views/TextViewConfig.cpp
 005bdbdf	23	FUN_005bdbdf	todo	
 005bdbf6	56	FUN_005bdbf6	todo	
-005bdc2e	75	FUN_005bdc2e	ref	src/Widgets/Views/TextViewConfig.cpp
+005bdc2e	75	FUN_005bdc2e	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewMargins.cpp
 005bdc82	112	FUN_005bdc82	todo	
 005bdd08	112	FUN_005bdd08	ref	src/Widgets/Views/TextViewConfig.cpp
 005bdd8d	24	FUN_005bdd8d	todo	
@@ -15329,7 +15329,7 @@
 005c1f54	109	FUN_005c1f54	todo	
 005c1fca	109	FUN_005c1fca	todo	
 005c203f	51	FUN_005c203f	todo	
-005c207a	247	s_text_hiddenMargins_5c207a	ref	src/Widgets/Views/TextViewConfig.cpp
+005c207a	247	s_text_hiddenMargins_5c207a	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewMargins.cpp
 005c2196	3367	s_text_alternatingHexColumnColors_5c2196	real	src/Widgets/Views/TextViewConfig.cpp
 005c31fd	198	FUN_005c31fd	todo	
 005c32e5	51	FUN_005c32e5	todo	
