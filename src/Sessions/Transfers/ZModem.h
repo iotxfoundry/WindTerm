@@ -89,3 +89,16 @@ private:
 };
 
 #endif // SESSIONS_TRANSFERS_ZMODEM_H
+
+// ───────── 元接口补录(2026-11-16,出处:QMetaObject 0x011a6f60)─────────
+// rev=8,class="ZModem",methods=1 **signals=1**,
+// superdata=0x011a6e80 **Modem** ⇒ 链条 **Modem → ZModem**。
+// 唯一信号:`modemRead(...)`。
+//
+// dtor 0x007a029e(**523B**)/deleting 0x007a04aa(23B,
+//   **operator_delete(_, 0x4c0)**)⇒ sizeof **0x4c0**。
+// 三条虚面:vt13 0x0079fc66(216B)/ vt14 0x0079fd3e(64B)/ vt15 0x007a0134(44B)。
+//
+// ⚠ 0x4c0 = **1216 字节** —— 远超同族的 ModemProcess(0x48)。
+//   说明 ZModem 在对象内**内嵌了大块缓冲/状态**(不是指针),与
+//   "薄派生类零字段"的先验相反。这一族的尺寸差异必须逐个看,不能类推。

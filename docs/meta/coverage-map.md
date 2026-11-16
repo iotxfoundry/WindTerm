@@ -19,22 +19,22 @@
 | `Sessions/Bridges` | 14 | 1153 | 8 | 164 | 8 |
 | `Sessions/Commanders` | 16 | 3281 | 11 | 81 | 44 |
 | `Sessions/Core` | 24 | 3383 | 20 | 572 | 22 |
-| `Sessions/Transfers` | 26 | 2495 | 17 | 87 | 9 |
+| `Sessions/Transfers` | 26 | 2518 | 17 | 87 | 9 |
 | `Sessions/Transports` | 16 | 572 | 8 | 32 | 0 |
 | `Sessions/Tunnels` | 6 | 347 | 3 | 12 | 1 |
 | `Stubs` | 1 | 25 | 0 | 1 | 0 |
 | `Terminal` | 6 | 5783 | 12 | 327 | 50 |
 | `Utility` | 31 | 2116 | 23 | 5 | 2 |
 | `Widgets` | 6 | 722 | 3 | 4 | 0 |
-| `Widgets/Bars` | 28 | 1207 | 16 | 60 | 7 |
+| `Widgets/Bars` | 28 | 1217 | 16 | 60 | 7 |
 | `Widgets/Controls` | 96 | 5030 | 65 | 437 | 79 |
 | `Widgets/Dialogs` | 79 | 4213 | 52 | 405 | 97 |
-| `Widgets/Panes` | 25 | 1299 | 18 | 128 | 21 |
+| `Widgets/Panes` | 25 | 1319 | 18 | 128 | 21 |
 | `Widgets/Settings` | 14 | 2538 | 25 | 340 | 55 |
 | `Widgets/Views` | 32 | 2858 | 20 | 119 | 21 |
 | `Windows/Kit` | 13 | 2741 | 11 | 431 | 43 |
 | `Windows/Mux` | 12 | 2947 | 9 | 635 | 27 |
-| **合计** | **524** | **62345** | **423** | **5383** | **901** |
+| **合计** | **524** | **62398** | **423** | **5383** | **901** |
 
 ## 2. 被引用最多的地址（多为共享腿，不要重复实现）
 

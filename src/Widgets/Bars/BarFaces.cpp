@@ -69,3 +69,13 @@ bool hasQuickUuid(const QString &uuid)
 	Q_UNUSED(uuid);
 	return false;
 }
+
+// ───────── TransferBar 收口(2026-11-16,出处:QMetaObject 0x011967a0)─────────
+// rev=8,class="TransferBar",methods=1 **signals=1**,superdata=0。
+// 唯一信号:`showTransferPaneRequest()`(请求显示传输面板)
+//   ⇒ 传输条与 TransferPane 的接线点:条上点一下 → 请求展开面板。
+//
+// dtor 0x008f1d0a(86B)真身:唯一字段 **+0x50 QString** → QWidget 析构;
+// deleting 0x008f1bf6(92B)真身:operator_delete(_, **0x58**)。
+// 信号发射器 0x008f1b18(16B,activate idx 0);
+// metacall 0x008f1b9e(87B) ⇒ 1 条自有记录。

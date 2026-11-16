@@ -70,3 +70,13 @@ private:
 };
 
 #endif // SESSIONS_TRANSFERS_MODEMPROCESS_H
+
+// ───────── 元接口补录(2026-11-16,出处:QMetaObject 0x011a70a0)─────────
+// rev=8,class="ModemProcess",methods=1 **signals=1**,superdata=0。
+// 唯一信号:`readyRead()` —— 与 QProcess / QTcpSocket / SuperPty 同形,
+//   ⇒ 传输进程被当作"流"消费:底层写 stdin,stdout 就绪即发信号。
+//   **本会话第 4 处同名 readyRead**(SuperPty / ShellProcess / 本类),
+//   三处都是"把一个外部进程/句柄包成可读流"的统一做法。
+//
+// dtor 0x007a200e(249B)/deleting 0x007a2108(23B,**operator_delete(_, 0x48)**)。
+// metacall 0x0090ec28(90B) ⇒ 有 1 条自有记录(与 signals=1 一致)。
