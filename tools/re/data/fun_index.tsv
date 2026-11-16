@@ -1092,12 +1092,15 @@
 005b31f0	src/Widgets/Controls/SwitchButtonFace.cpp
 005b33e0	src/Widgets/Controls/SwitchButtonFace.cpp
 005b33e0	src/Widgets/Controls/SwitchButtonFace.h
+005b3565	src/Widgets/Views/TextViewOptionChanged.cpp
+005b3901	src/Widgets/Views/TextViewOptionChanged.cpp
 005b391d	src/Widgets/Views/TextViewCore.cpp
 005b3b08	src/Widgets/Views/FileLoadProgressBar.cpp
 005b3c1c	src/Widgets/Views/TextViewCore.cpp
 005b3d16	src/Widgets/Views/TextViewCore.cpp
 005b3e46	src/Widgets/Views/TextView.h
 005b3e96	src/Editor/Config/SessionOptGet.h
+005b3e96	src/Widgets/Views/TextViewOptionChanged.cpp
 005b58a8	src/Widgets/Views/TextViewUiRefresh.cpp
 005b598e	src/Widgets/Views/TextViewUiRefresh.cpp
 005b5d68	src/Widgets/Views/TextEdit.h
@@ -1132,6 +1135,7 @@
 005b97cc	src/Widgets/Views/TerminalWidget.cpp
 005b97cc	src/Widgets/Views/TextView.h
 005b985e	src/Widgets/Views/TextView.h
+005b990c	src/Widgets/Views/TextViewOptionChanged.cpp
 005b990c	src/Widgets/Views/TextViewUiRefresh.cpp
 005b99de	src/Widgets/Views/TextView.h
 005ba388	src/Widgets/Views/TextViewSave.cpp
@@ -1142,8 +1146,12 @@
 005bb530	src/Widgets/Views/TextViewCore.cpp
 005bb7a8	src/Widgets/Views/TextViewCore.cpp
 005bc33c	src/Widgets/Views/TextViewConfig.cpp
+005bc33c	src/Widgets/Views/TextViewOptionChanged.cpp
+005bc3c1	src/Widgets/Views/TextViewOptionChanged.cpp
 005bc3da	src/Widgets/Views/TextViewConfig.cpp
+005bc45f	src/Widgets/Views/TextViewOptionChanged.cpp
 005bc602	src/Widgets/Views/TextViewConfig.cpp
+005bc687	src/Widgets/Views/TextViewOptionChanged.cpp
 005bc6c0	src/Widgets/Views/TextViewConfig.cpp
 005bc758	src/Widgets/Views/TextViewConfig.cpp
 005bc814	src/Widgets/Views/TextViewConfig.cpp
@@ -1178,8 +1186,10 @@
 005be404	src/Widgets/Views/TextViewSave.cpp
 005bedca	src/Widgets/Views/TextViewConfig.cpp
 005bedca	src/Widgets/Views/TextViewMarginFace.cpp
+005bedca	src/Widgets/Views/TextViewOptionChanged.cpp
 005bee66	src/Widgets/Views/TextViewMarginFace.cpp
 005beea3	src/Widgets/Views/TextViewMarginFace.cpp
+005beea3	src/Widgets/Views/TextViewOptionChanged.cpp
 005beeac	src/Widgets/Views/TextEdit.h
 005bef32	src/Widgets/Views/TextViewCore.cpp
 005befd8	src/Widgets/Views/TextViewConfig.cpp
@@ -1189,6 +1199,7 @@
 005bf2c4	src/Widgets/Views/TextViewConfig.cpp
 005bf35e	src/Widgets/Views/TextViewConfig.cpp
 005bf3fc	src/Widgets/Views/TextViewConfig.cpp
+005bf485	src/Widgets/Views/TextViewOptionChanged.cpp
 005bf6ee	src/Sessions/Core/SessionMessageHtml.h
 005bfd22	src/Widgets/Views/TextViewUiRefresh.cpp
 005bfe0e	src/Widgets/Views/TextViewUiRefresh.cpp
@@ -1272,6 +1283,7 @@
 005c7f9e	src/Widgets/Bars/MessageBarLookup.cpp
 005c8030	src/Widgets/Views/TextViewSave.cpp
 005c8054	src/Widgets/Views/TextViewSave.cpp
+005c87ae	src/Widgets/Views/TextViewOptionChanged.cpp
 005c9ebe	src/Widgets/Views/TerminalPixmapGet.cpp
 005c9efc	src/Widgets/Views/TerminalPixmapGet.cpp
 005c9f1e	src/Widgets/Views/TerminalPixmapGet.cpp
@@ -1283,6 +1295,7 @@
 005ca874	src/Widgets/Views/DragMimeMetatypes.cpp
 005ca8a0	src/Widgets/Views/DragMimeMetatypes.cpp
 005ca8fd	src/Widgets/Views/DragMimeMetatypes.cpp
+005ca9a4	src/Widgets/Views/TextViewOptionChanged.cpp
 005cb75a	src/Widgets/Views/TextEdit.h
 005cbaa6	src/Editor/Engine/EditorEngine.cpp
 005cc0ac	src/Widgets/Views/TextEdit.h

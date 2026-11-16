@@ -14851,7 +14851,7 @@
 005b3511	28	FUN_005b3511	todo	
 005b352d	28	FUN_005b352d	todo	
 005b3549	28	FUN_005b3549	todo	
-005b3565	28	FUN_005b3565	todo	
+005b3565	28	FUN_005b3565	ref	src/Widgets/Views/TextViewOptionChanged.cpp
 005b3581	28	FUN_005b3581	todo	
 005b359d	28	FUN_005b359d	todo	
 005b35b9	28	FUN_005b35b9	todo	
@@ -14884,7 +14884,7 @@
 005b38ad	28	FUN_005b38ad	todo	
 005b38c9	28	FUN_005b38c9	todo	
 005b38e5	28	FUN_005b38e5	todo	
-005b3901	28	FUN_005b3901	todo	
+005b3901	28	FUN_005b3901	ref	src/Widgets/Views/TextViewOptionChanged.cpp
 005b391d	76	FUN_005b391d	ref	src/Widgets/Views/TextViewCore.cpp
 005b396a	94	FUN_005b396a	todo	
 005b39c8	124	FUN_005b39c8	todo	
@@ -14899,7 +14899,7 @@
 005b3e04	56	FUN_005b3e04	todo	
 005b3e3c	9	FUN_005b3e3c	todo	
 005b3e46	79	FUN_005b3e46	ref	src/Widgets/Views/TextView.h
-005b3e96	211	FUN_005b3e96	ref	src/Editor/Config/SessionOptGet.h
+005b3e96	211	FUN_005b3e96	ref	src/Editor/Config/SessionOptGet.h,src/Widgets/Views/TextViewOptionChanged.cpp
 005b3f72	143	FUN_005b3f72	cleanup	
 005b4009	9	FUN_005b4009	todo	
 005b4012	157	FUN_005b4012	cleanup	
@@ -15089,7 +15089,7 @@
 005b97a3	41	FUN_005b97a3	ref	src/Widgets/Views/TextViewUiRefresh.cpp
 005b97cc	129	FUN_005b97cc	ref	src/Editor/Engine/EditorEngine.cpp,src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TextView.h
 005b985e	165	FUN_005b985e	ref	src/Widgets/Views/TextView.h
-005b990c	186	s_text_highlightCaretWord_5b990c	ref	src/Widgets/Views/TextViewUiRefresh.cpp
+005b990c	186	s_text_highlightCaretWord_5b990c	ref	src/Widgets/Views/TextViewOptionChanged.cpp,src/Widgets/Views/TextViewUiRefresh.cpp
 005b99de	129	FUN_005b99de	ref	src/Widgets/Views/TextView.h
 005b9a70	129	FUN_005b9a70	todo	
 005b9b0e	109	FUN_005b9b0e	todo	
@@ -15148,15 +15148,15 @@
 005bc002	248	FUN_005bc002	todo	
 005bc118	458	FUN_005bc118	todo	
 005bc308	52	FUN_005bc308	todo	
-005bc33c	112	FUN_005bc33c	ref	src/Widgets/Views/TextViewConfig.cpp
-005bc3c1	24	FUN_005bc3c1	todo	
+005bc33c	112	FUN_005bc33c	ref	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewOptionChanged.cpp
+005bc3c1	24	FUN_005bc3c1	ref	src/Widgets/Views/TextViewOptionChanged.cpp
 005bc3da	112	FUN_005bc3da	ref	src/Widgets/Views/TextViewConfig.cpp
-005bc45f	24	FUN_005bc45f	todo	
+005bc45f	24	FUN_005bc45f	ref	src/Widgets/Views/TextViewOptionChanged.cpp
 005bc478	108	FUN_005bc478	todo	
 005bc4fa	108	FUN_005bc4fa	todo	
 005bc57c	112	FUN_005bc57c	todo	
 005bc602	112	FUN_005bc602	ref	src/Widgets/Views/TextViewConfig.cpp
-005bc687	57	FUN_005bc687	todo	
+005bc687	57	FUN_005bc687	ref	src/Widgets/Views/TextViewOptionChanged.cpp
 005bc6c0	108	FUN_005bc6c0	ref	src/Widgets/Views/TextViewConfig.cpp
 005bc741	23	FUN_005bc741	todo	
 005bc758	108	FUN_005bc758	ref	src/Widgets/Views/TextViewConfig.cpp
@@ -15240,8 +15240,8 @@
 005bec4c	105	FUN_005bec4c	todo	
 005becc6	108	FUN_005becc6	todo	
 005bed48	108	FUN_005bed48	todo	
-005bedca	196	FUN_005bedca	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewMarginFace.cpp
-005beea3	8	FUN_005beea3	real	src/Widgets/Views/TextViewMarginFace.cpp
+005bedca	196	FUN_005bedca	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewMarginFace.cpp,src/Widgets/Views/TextViewOptionChanged.cpp
+005beea3	8	FUN_005beea3	real	src/Widgets/Views/TextViewMarginFace.cpp,src/Widgets/Views/TextViewOptionChanged.cpp
 005beeac	112	FUN_005beeac	ref	src/Widgets/Views/TextEdit.h
 005bef32	144	FUN_005bef32	ref	src/Widgets/Views/TextViewCore.cpp
 005befd8	112	FUN_005befd8	ref	src/Widgets/Views/TextViewConfig.cpp
@@ -15259,7 +15259,7 @@
 005bf3e3	24	FUN_005bf3e3	todo	
 005bf3fc	108	FUN_005bf3fc	ref	src/Widgets/Views/TextViewConfig.cpp
 005bf47e	7	FUN_005bf47e	todo	
-005bf485	25	FUN_005bf485	todo	
+005bf485	25	FUN_005bf485	ref	src/Widgets/Views/TextViewOptionChanged.cpp
 005bf49e	221	FUN_005bf49e	todo	
 005bf58c	355	FUN_005bf58c	todo	
 005bf6ee	115	FUN_005bf6ee	ref	src/Sessions/Core/SessionMessageHtml.h
@@ -15368,7 +15368,7 @@
 005c7e84	411	FUN_005c7e84	real	
 005c8030	35	FUN_005c8030	ref	src/Widgets/Views/TextViewSave.cpp
 005c8054	1661	s_text_unifyEolOnSave_5c8054	real	src/Widgets/Views/TextViewSave.cpp
-005c87ae	5471	s_text_alternatingHexColumnColors_5c87ae	cleanup	
+005c87ae	5471	s_text_alternatingHexColumnColors_5c87ae	real	src/Widgets/Views/TextViewOptionChanged.cpp
 005c9ebe	214	FUN_005c9ebe	real	src/Widgets/Views/TerminalPixmapGet.cpp
 005c9fba	1	FUN_005c9fba	todo	
 005c9fbc	1	FUN_005c9fbc	todo	
@@ -15396,7 +15396,7 @@
 005ca6cb	121	FUN_005ca6cb	todo	
 005ca744	285	FUN_005ca744	real	src/Widgets/Views/DragMimeMetatypes.cpp
 005ca874	285	FUN_005ca874	real	src/Widgets/Views/DragMimeMetatypes.cpp
-005ca9a4	140	FUN_005ca9a4	todo	
+005ca9a4	140	FUN_005ca9a4	ref	src/Widgets/Views/TextViewOptionChanged.cpp
 005caa30	119	FUN_005caa30	todo	
 005caaa8	60	FUN_005caaa8	todo	
 005cab06	67	FUN_005cab06	todo	
