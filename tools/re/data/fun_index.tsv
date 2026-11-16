@@ -319,6 +319,7 @@
 0056642a	src/Widgets/Settings/SettingsPageFace.h
 0056647e	src/Widgets/Settings/SettingsPageFace.cpp
 0056647e	src/Widgets/Settings/SettingsPageFace.h
+0056672a	src/App/IconFactory.h
 0056672a	src/Widgets/Settings/SettingsPageFace.cpp
 0056672a	src/Widgets/Settings/SettingsPageFace.h
 0056672a	src/Widgets/Settings/TriggerPageFace.cpp
@@ -3447,6 +3448,7 @@
 00767a70	src/Editor/Engine/SuperKeymap.cpp
 00767a70	src/Widgets/Views/ItemDecoratorScript.h
 00767a70	src/Windows/Mux/MuxPane.h
+00767b36	src/App/IconFactory.h
 00767b36	src/Editor/Config/CGlobalConfigFace.cpp
 00767b36	src/Editor/Config/CGlobalConfigFace.h
 00767b36	src/Windows/Kit/KitBar.cpp

@@ -14061,7 +14061,7 @@
 0056642a	84	FUN_0056642a	ref	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
 0056647e	543	FUN_0056647e	ref	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
 005666c6	92	FUN_005666c6	todo	
-0056672a	179	FUN_0056672a	ref	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h,src/Widgets/Settings/TriggerPageFace.cpp
+0056672a	179	FUN_0056672a	ref	src/App/IconFactory.h,src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h,src/Widgets/Settings/TriggerPageFace.cpp
 005667de	58	FUN_005667de	todo	
 00566818	81	FUN_00566818	todo	
 0056686a	722	FUN_0056686a	todo	
@@ -18050,7 +18050,7 @@
 006a7648	2898	s_ssh_tunnels_6a7648	todo	
 006a81ca	62	FUN_006a81ca	todo	
 006a8208	1251	FUN_006a8208	todo	
-006a872d	420	King::applyMenuShortcut	todo	
+006a872d	420	King::applyMenuShortcut	real	
 006a88ed	77	FUN_006a88ed	todo	
 006a893a	464	FUN_006a893a	todo	
 006a8b32	1	TunnelSession_qt_metacast	qtplumb	
@@ -19752,7 +19752,7 @@
 00756cd6	1272	theme_icon_load_svg	real	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h,src/App/ThemeIcons.cpp,src/App/ThemeIcons.h,src/Windows/Kit/KitBar.cpp
 00757216	94	FUN_00757216	todo	
 0075727c	47	FUN_0075727c	ref	src/Sessions/Core/SessionManager.cpp,src/Sessions/Core/SessionManager.h,src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h
-007572ac	769	King::iconFactory	todo	
+007572ac	769	King::iconFactory	real	
 007575ce	327	FUN_007575ce	todo	
 00757736	736	s_king__colorTransparent_757736	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 00757a53	1	FUN_00757a53	todo	
@@ -19991,7 +19991,7 @@
 00767a70	38	FUN_00767a70	real	src/Actions/ActionRegistryFace.h,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Widgets/Views/ItemDecoratorScript.h,src/Windows/Mux/MuxPane.h
 00767a96	18	FUN_00767a96	todo	
 00767aa8	142	FUN_00767aa8	todo	
-00767b36	9	FUN_00767b36	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitBar.cpp,src/Windows/Kit/KitBar.h
+00767b36	9	FUN_00767b36	ref	src/App/IconFactory.h,src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitBar.cpp,src/Windows/Kit/KitBar.h
 00767b40	9	FUN_00767b40	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
 00767b4a	85	FUN_00767b4a	ref	src/App/StartupChain.cpp,src/App/StartupChain.h
 00767ba0	27	FUN_00767ba0	ref	src/App/StartupChain.cpp,src/App/StartupChain.h
