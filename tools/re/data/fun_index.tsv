@@ -1096,6 +1096,7 @@
 005b7f4c	src/Editor/Engine/EditorEngine.cpp
 005b86c0	src/Windows/Mux/MuxWindow.cpp
 005b8fcc	src/Widgets/Views/TerminalWidget.cpp
+005b9110	src/Widgets/Views/OutlineVisibleText.h
 005b9110	src/Widgets/Views/TerminalWidget.cpp
 005b97cc	src/Editor/Engine/EditorEngine.cpp
 005b97cc	src/Widgets/Views/TerminalWidget.cpp
@@ -3156,6 +3157,7 @@
 0075c160	src/Widgets/Dialogs/TextMarkDialogFace.cpp
 0075c189	src/Widgets/Dialogs/TextMarkDialogFace.cpp
 0075c1a3	src/Widgets/Dialogs/TextMarkDialogFace.cpp
+0075c278	src/Widgets/Views/OutlineVisibleText.h
 0075c40d	src/App/StartupChain.cpp
 0075c458	src/App/SuperApplicationFace.cpp
 0075c458	src/App/SuperApplicationFace.h

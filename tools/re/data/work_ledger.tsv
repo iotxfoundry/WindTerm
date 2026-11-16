@@ -15071,7 +15071,7 @@
 005b9065	9	FUN_005b9065	todo	
 005b906e	124	FUN_005b906e	todo	
 005b9107	9	FUN_005b9107	todo	
-005b9110	128	FUN_005b9110	ref	src/Widgets/Views/TerminalWidget.cpp
+005b9110	128	FUN_005b9110	ref	src/Widgets/Views/OutlineVisibleText.h,src/Widgets/Views/TerminalWidget.cpp
 005b91a8	136	FUN_005b91a8	todo	
 005b924d	9	FUN_005b924d	todo	
 005b9256	23	FUN_005b9256	todo	
@@ -19522,7 +19522,7 @@
 00746b46	175	FUN_00746b46	ref	src/Widgets/Panes/OutlinePaneFace.cpp,src/Widgets/Panes/OutlinePaneFace.h
 00746bfe	221	FUN_00746bfe	ref	src/Widgets/Panes/OutlinePaneFace.cpp,src/Widgets/Panes/OutlinePaneFace.h
 00746ce4	456	s_SenderPane_746ce4	ref	src/Widgets/Panes/OutlinePaneFace.cpp,src/Widgets/Panes/OutlinePaneFace.h
-00746ec6	910	outline_collectVisibleText	todo	
+00746ec6	910	outline_collectVisibleText	real	
 0074727e	590	FUN_0074727e	todo	
 007474f6	31	FUN_007474f6	todo	
 00747516	225	FUN_00747516	todo	
@@ -19821,7 +19821,7 @@
 0075c128	9	FUN_0075c128	ref	src/Terminal/Screen.cpp
 0075c132	145	FUN_0075c132	ref	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/TextMarkDialogFace.cpp,src/Widgets/Dialogs/TextMarkDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.cpp
 0075c1c4	179	FUN_0075c1c4	todo	
-0075c278	35	FUN_0075c278	todo	
+0075c278	35	FUN_0075c278	ref	src/Widgets/Views/OutlineVisibleText.h
 0075c29c	332	s_application_autoSaveHistoryInterval_75c29c	todo	
 0075c40d	74	FUN_0075c40d	ref	src/App/StartupChain.cpp
 0075c458	24	global_setting_get	ref	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
