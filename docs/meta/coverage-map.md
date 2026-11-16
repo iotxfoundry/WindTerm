@@ -26,36 +26,36 @@
 | `Terminal` | 18 | 6596 | 15 | 335 | 80 |
 | `Utility` | 43 | 2706 | 26 | 5 | 14 |
 | `Widgets` | 6 | 741 | 3 | 4 | 0 |
-| `Widgets/Bars` | 57 | 2579 | 18 | 149 | 49 |
+| `Widgets/Bars` | 61 | 2684 | 18 | 162 | 56 |
 | `Widgets/Controls` | 108 | 5780 | 67 | 513 | 84 |
-| `Widgets/Dialogs` | 87 | 4747 | 53 | 408 | 109 |
+| `Widgets/Dialogs` | 142 | 6520 | 53 | 771 | 359 |
 | `Widgets/Palette` | 4 | 182 | 1 | 1 | 0 |
 | `Widgets/Panes` | 25 | 1319 | 18 | 128 | 21 |
 | `Widgets/Settings` | 28 | 3565 | 27 | 372 | 119 |
-| `Widgets/Views` | 58 | 4588 | 24 | 235 | 72 |
+| `Widgets/Views` | 60 | 4624 | 24 | 240 | 72 |
 | `Windows/Kit` | 13 | 2766 | 11 | 431 | 43 |
 | `Windows/Mux` | 12 | 2947 | 9 | 635 | 27 |
-| **合计** | **711** | **74081** | **460** | **5752** | **1356** |
+| **合计** | **772** | **75995** | **460** | **6116** | **1613** |
 
 ## 2. 被引用最多的地址（多为共享腿，不要重复实现）
 
 | 地址 | 文件数 | 位置 |
 |---|---:|---|
-| `FUN_006b2420` | 17 | src/Widgets/Dialogs/DefaultEditorDialogFace.h<br>src/Widgets/Dialogs/FocusModeDialogFace.cpp<br>src/Widgets/Dialogs/FocusModeDialogFace.h<br>src/Widgets/Dialogs/HighlightTextDialogFace.cpp |
+| `FUN_006b2420` | 19 | src/Widgets/Dialogs/DefaultEditorDialogFace.h<br>src/Widgets/Dialogs/FilterPaneConnect.cpp<br>src/Widgets/Dialogs/FilterPaneConnect.h<br>src/Widgets/Dialogs/FocusModeDialogFace.cpp |
+| `FUN_0075c132` | 11 | src/Widgets/Dialogs/NameDialogFace.cpp<br>src/Widgets/Dialogs/NameDialogFace.h<br>src/Widgets/Dialogs/OneKeyDialogBuild.cpp<br>src/Widgets/Dialogs/OneKeyDialogBuild.h |
 | `FUN_00692ef0` | 11 | src/Actions/ToolBarBuilder.cpp<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Windows/Kit/KitWindowAssemblyFace.cpp |
 | `FUN_00692a70` | 10 | src/Actions/ActionRegistryFace.h<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h |
+| `FUN_0058dac2` | 10 | src/Widgets/Bars/BreadCrumbFace.cpp<br>src/Widgets/Bars/BreadCrumbFace.h<br>src/Widgets/Controls/SearchEditFace.cpp<br>src/Widgets/Controls/SearchEditFace.h |
+| `FUN_0056672a` | 10 | src/Actions/SlipButtonAnimation.cpp<br>src/Actions/SlipButtonToggle.h<br>src/App/IconFactory.h<br>src/Widgets/Dialogs/ExpectUsernameFill.cpp |
 | `FUN_00809d78` | 9 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Editor/Config/CTerminalConfig.cpp<br>src/Editor/Config/CTerminalConfig.h |
+| `FUN_008062b6` | 9 | src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h |
 | `FUN_007664a2` | 9 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Windows/Kit/KitBar.cpp |
+| `FUN_006c3c0e` | 9 | src/Widgets/Dialogs/ExpectUsernameFill.cpp<br>src/Widgets/Dialogs/ExpectUsernameFill.h<br>src/Widgets/Dialogs/OneKeyDeleteRow.cpp<br>src/Widgets/Dialogs/OneKeyDeleteRow.h |
+| `FUN_006c0994` | 9 | src/Widgets/Dialogs/ExpectUsernameFill.cpp<br>src/Widgets/Dialogs/ExpectUsernameFill.h<br>src/Widgets/Dialogs/OneKeyConfirm.cpp<br>src/Widgets/Dialogs/OneKeyConfirm.h |
 | `FUN_006926c2` | 9 | src/Actions/ToolBarBuilder.cpp<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Widgets/Bars/KingMenuBar.h |
 | `FUN_0090e084` | 8 | src/App/ApplicationTheme.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h<br>src/Widgets/Bars/BarFaces.cpp |
 | `FUN_008d2f7e` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp |
-| `FUN_0076b9ec` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.h<br>src/Editor/Engine/KeymapEngine.cpp |
-| `FUN_0064b102` | 8 | src/App/JsEngine.cpp<br>src/App/JsEngine.h<br>src/App/StartupChain.cpp<br>src/Windows/Mux/MuxPane.cpp |
-| `FUN_0058dac2` | 8 | src/Widgets/Bars/BreadCrumbFace.cpp<br>src/Widgets/Bars/BreadCrumbFace.h<br>src/Widgets/Controls/SearchEditFace.cpp<br>src/Widgets/Controls/SearchEditFace.h |
-| `FUN_00b422d0` | 7 | src/Editor/Engine/CodecMemo.cpp<br>src/Editor/Engine/CodecMemo.h<br>src/Editor/Engine/EditorEngine.cpp<br>src/Editor/Engine/MatchEngine.cpp |
-| `FUN_008c9ee4` | 7 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Windows/Kit/KitWindowAssemblyFace.cpp<br>src/Windows/Kit/KitWindowAssemblyFace.h |
-| `FUN_008bca9e` | 7 | src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h<br>src/Widgets/Bars/QuickUuidRun.cpp<br>src/Windows/Kit/KitWindowAssemblyFace.cpp |
-| `FUN_008062b6` | 7 | src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h |
+| `FUN_00805a3e` | 8 | src/App/StateStore.cpp<br>src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Widgets/Dialogs/OneKeySessionTree.cpp |
 
 ## 3. 疑似重复实现（同一地址在 2+ 个 .cpp 带实现标记）
 
