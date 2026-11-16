@@ -7451,6 +7451,7 @@
 009cff30	src/Editor/Engine/EditorEngine.cpp
 009cff96	src/Editor/Engine/EditorEngine.cpp
 009d0860	src/Editor/Config/SchemeResources.h
+009d0874	src/Editor/Config/SyntaxScheme.h
 009d092c	src/Editor/Config/CGlobalConfigFace.h
 009d1a4a	src/Editor/Config/SchemeResources.h
 009d43ee	src/Editor/Config/SchemeResources.h
@@ -7460,6 +7461,7 @@
 009de1ce	src/Editor/Config/SchemeResources.h
 009de20a	src/Editor/Engine/EditorContext.h
 009de20a	src/Editor/Engine/MarkersStore.h
+009dfa1c	src/Editor/Config/SyntaxScheme.h
 009e1af0	src/Editor/Engine/MarkersStore.h
 009e7bce	src/Editor/Engine/EditorContext.h
 009e83ea	src/Editor/Engine/EditorContext.h
@@ -8085,7 +8087,9 @@
 00aef05b	src/App/StateStore.cpp
 00aef7f0	src/Editor/Config/CGlobalConfigFace.cpp
 00aef800	src/Editor/Config/CGlobalConfigFace.cpp
+00aef800	src/Editor/Config/SyntaxScheme.h
 00aef8c0	src/Editor/Config/ProfileLoader.cpp
+00af06e0	src/Editor/Config/SyntaxScheme.h
 00af34a0	src/Editor/Config/CTerminalConfig.cpp
 00af34a0	src/Editor/Config/ProfileLoader.cpp
 00af3a20	src/Editor/Config/CGlobalConfigFace.cpp

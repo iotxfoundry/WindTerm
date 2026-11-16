@@ -29382,7 +29382,7 @@
 009d070c	298	FUN_009d070c	todo	
 009d0836	42	FUN_009d0836	todo	
 009d0860	19	FUN_009d0860	ref	src/Editor/Config/SchemeResources.h
-009d0874	174	FUN_009d0874	todo	
+009d0874	174	FUN_009d0874	ref	src/Editor/Config/SyntaxScheme.h
 009d092a	1	FUN_009d092a	todo	
 009d092c	871	config_dtorFreeRegex	ref	src/Editor/Config/CGlobalConfigFace.h
 009d0c94	401	FUN_009d0c94	todo	
@@ -29399,7 +29399,7 @@
 009d1ff6	2223	scheme_keywords	todo	
 009d2926	484	FUN_009d2926	todo	
 009d2b46	2007	syntax_parseMasks	todo	
-009d3436	1732	syntax_parseScheme	todo	
+009d3436	1732	syntax_parseScheme	real	
 009d3bde	1935	syntax_mergeInclude	todo	
 009d43ee	2636	FUN_009d43ee	ref	src/Editor/Config/SchemeResources.h
 009d4f56	941	cfg_parseImport	cleanup	
@@ -29427,7 +29427,7 @@
 009df690	299	FUN_009df690	todo	
 009df7c0	299	FUN_009df7c0	todo	
 009df8f0	299	FUN_009df8f0	todo	
-009dfa1c	50	FUN_009dfa1c	todo	
+009dfa1c	50	FUN_009dfa1c	ref	src/Editor/Config/SyntaxScheme.h
 009dfa50	299	FUN_009dfa50	todo	
 009dfb80	593	FUN_009dfb80	todo	
 009dfe30	573	FUN_009dfe30	todo	
@@ -32034,7 +32034,7 @@
 00aef720	153	FUN_00aef720	todo	
 00aef7e0	8	FUN_00aef7e0	todo	
 00aef7f0	8	FUN_00aef7f0	ref	src/Editor/Config/CGlobalConfigFace.cpp
-00aef800	8	FUN_00aef800	ref	src/Editor/Config/CGlobalConfigFace.cpp
+00aef800	8	FUN_00aef800	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/SyntaxScheme.h
 00aef810	23	FUN_00aef810	todo	
 00aef830	75	FUN_00aef830	todo	
 00aef880	5	json_setField18	todo	
@@ -32061,7 +32061,7 @@
 00af04a0	63	FUN_00af04a0	todo	
 00af04e0	60	json_value_assign_stdstring	todo	
 00af0520	413	FUN_00af0520	todo	
-00af06e0	454	FUN_00af06e0	todo	
+00af06e0	454	FUN_00af06e0	ref	src/Editor/Config/SyntaxScheme.h
 00af08e0	494	FUN_00af08e0	todo	
 00af0b10	502	FUN_00af0b10	todo	
 00af0d40	628	json_value_as_string	todo	
