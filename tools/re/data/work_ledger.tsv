@@ -13426,7 +13426,7 @@
 005339d6	9	FUN_005339d6	todo	
 005339e0	9	FUN_005339e0	todo	
 005339ea	9	FUN_005339ea	todo	
-005339f4	12	FUN_005339f4	todo	
+005339f4	12	FUN_005339f4	ref	src/Widgets/Dialogs/PlaySoundLoad.cpp,src/Widgets/Dialogs/PlaySoundLoad.h
 00533a00	12	FUN_00533a00	todo	
 00533a0c	9	FUN_00533a0c	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 00533a16	177	FUN_00533a16	todo	
@@ -18353,7 +18353,7 @@
 006cb4e5	392	s_king__start_6cb4e5	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
 006cb6a8	633	FUN_006cb6a8	todo	
 006cb956	343	FUN_006cb956	todo	
-006cbaae	157	FUN_006cbaae	todo	
+006cbaae	157	FUN_006cbaae	ref	src/Widgets/Dialogs/PlaySoundLoad.cpp,src/Widgets/Dialogs/PlaySoundLoad.h
 006cbb5c	21	FUN_006cbb5c	todo	
 006cbb71	77	FUN_006cbb71	todo	
 006cbbbe	627	FUN_006cbbbe	stub	src/Widgets/Dialogs/PlaySoundDialogFace.cpp,src/Widgets/Dialogs/PlaySoundDialogFace.h
@@ -18363,10 +18363,10 @@
 006cc226	71	FUN_006cc226	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 006cc276	859	FUN_006cc276	real	src/Widgets/Dialogs/PlaySoundDialogFace.cpp,src/Widgets/Dialogs/PlaySoundDialogFace.h
 006cc63e	175	FUN_006cc63e	real	src/Widgets/Dialogs/PlaySoundDialogFace.cpp,src/Widgets/Dialogs/PlaySoundDialogFace.h
-006cc6fe	369	FUN_006cc6fe	todo	
-006cc89c	1264	s_text_matchWholeWord_6cc89c	ref	src/Widgets/Settings/TriggerPageFace.h
-006cce1a	687	FUN_006cce1a	todo	
-006cd0fc	3612	s_text_matchWholeWord_6cd0fc	ref	src/Widgets/Settings/TriggerPageFace.h
+006cc6fe	369	FUN_006cc6fe	real	src/Widgets/Dialogs/PlaySoundLoad.cpp,src/Widgets/Dialogs/PlaySoundLoad.h
+006cc89c	1264	s_text_matchWholeWord_6cc89c	real	src/Widgets/Dialogs/PlaySoundLoad.h,src/Widgets/Settings/TriggerPageFace.h
+006cce1a	687	FUN_006cce1a	real	
+006cd0fc	3612	s_text_matchWholeWord_6cd0fc	ref	src/Widgets/Dialogs/PlaySoundSave.h,src/Widgets/Settings/TriggerPageFace.h
 006cdfe0	108	FUN_006cdfe0	todo	
 006ce050	102	FUN_006ce050	todo	
 006ce0c0	102	FUN_006ce0c0	ref	src/Widgets/Dialogs/PlaySoundDialogFace.h
