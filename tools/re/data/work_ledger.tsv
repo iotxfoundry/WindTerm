@@ -14603,7 +14603,7 @@
 0059d0c0	302	FUN_0059d0c0	todo	
 0059ebe0	130	FUN_0059ebe0	todo	
 0059ecda	6468	qmap_detach_copy_nodes	ref	src/Widgets/Views/TextView.h
-005a0620	173	FUN_005a0620	ref	src/Editor/Engine/MacroPositions.h
+005a0620	173	FUN_005a0620	ref	src/Editor/Engine/MacroPositions.h,src/Sessions/Core/AutoRunTimer.h
 005a074f	285	FUN_005a074f	todo	
 005a0880	121	FUN_005a0880	todo	
 005a08fa	173	PopupWidget_dtor	todo	
@@ -28165,7 +28165,7 @@
 00967576	18	FUN_00967576	ref	src/Editor/Engine/MacroPositions.h
 00967588	872	macro_parseCondPos	real	
 00967930	69	FUN_00967930	todo	
-00967976	1141	autorun_applyTimer	todo	
+00967976	1141	autorun_applyTimer	real	
 00967e3d	357	FUN_00967e3d	cleanup	
 00967fb0	102	FUN_00967fb0	todo	
 00968020	127	FUN_00968020	todo	

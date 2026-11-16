@@ -546,6 +546,7 @@
 005984be	src/Widgets/Controls/ExpandButtonFaces.h
 0059ecda	src/Widgets/Views/TextView.h
 005a0620	src/Editor/Engine/MacroPositions.h
+005a0620	src/Sessions/Core/AutoRunTimer.h
 005a1c6c	src/Windows/Kit/KitWindowAssemblyFace.cpp
 005a1cfc	src/Windows/Kit/KitWindowAssemblyFace.cpp
 005a1ebc	src/Windows/Kit/KitWindowAssemblyFace.cpp
