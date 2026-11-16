@@ -17180,7 +17180,7 @@
 006748b6	119	FUN_006748b6	ref	src/Editor/Engine/SuperKeymap.cpp
 0067492e	474	FUN_0067492e	real	src/Windows/Kit/KitBar.cpp
 00674b1e	431	FUN_00674b1e	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
-00674cce	14	FUN_00674cce	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
+00674cce	14	FUN_00674cce	ref	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h,src/Terminal/TerminalKeyEncode.h
 00674cdc	753	keys_parseAngleNotation	real	src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 0067500e	9978	FUN_0067500e	real	src/Editor/Engine/KeymapEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
 006777e6	1347	s_basic_string__substr_6777e6	real	src/Editor/Engine/KeymapEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Editor/Engine/SuperKeymap.h
@@ -19712,7 +19712,7 @@
 00752bc0	182	s_text_zoomFactor_752bc0	todo	
 00752c8e	1244	s_scheme_theme_752c8e	ref	src/Terminal/TerminalColors.cpp,src/Terminal/TerminalColors.h
 0075319a	95	FUN_0075319a	real	
-007531fa	764	theme_ansiColor	todo	
+007531fa	764	theme_ansiColor	real	
 00753516	58	FUN_00753516	todo	
 00753550	437	FUN_00753550	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h
 00753706	470	FUN_00753706	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h,src/Windows/Mux/MuxPaneView.h
@@ -20507,8 +20507,8 @@
 007a2c02	82	FUN_007a2c02	ref	src/Terminal/Screen.cpp,src/Terminal/Screen.h
 007a2c54	55	FUN_007a2c54	todo	
 007a2c94	84	FUN_007a2c94	ref	src/Sessions/Commanders/SuperCommander.cpp,src/Terminal/Screen.cpp,src/Terminal/Screen.h
-007a2ce8	622	FUN_007a2ce8	cleanup	
-007a2f5e	1642	FUN_007a2f5e	todo	
+007a2ce8	622	FUN_007a2ce8	ref	src/Terminal/TerminalKeyEncode.h
+007a2f5e	1642	FUN_007a2f5e	ref	src/Terminal/TerminalKeyEncode.h
 007a35d0	57	FUN_007a35d0	todo	
 007a3609	155	FUN_007a3609	todo	
 007a36b7	156	FUN_007a36b7	todo	
@@ -21661,7 +21661,7 @@
 007e2bf8	96	FUN_007e2bf8	todo	
 007e2c58	18	FUN_007e2c58	todo	
 007e2c6a	8	FUN_007e2c6a	ref	src/Terminal/Screen.cpp,src/Terminal/Screen.h
-007e2c72	21	FUN_007e2c72	ref	src/Terminal/Screen.cpp,src/Terminal/Screen.h
+007e2c72	21	FUN_007e2c72	ref	src/Terminal/Screen.cpp,src/Terminal/Screen.h,src/Terminal/TerminalKeyEncode.h
 007e2c88	36	FUN_007e2c88	todo	
 007e2cac	13	FUN_007e2cac	todo	
 007e2cba	206	FUN_007e2cba	ref	src/Terminal/Screen.cpp
@@ -21734,8 +21734,8 @@
 007e3bc8	13	FUN_007e3bc8	todo	
 007e3bd6	9	FUN_007e3bd6	todo	
 007e3be0	13	FUN_007e3be0	todo	
-007e3bee	127	FUN_007e3bee	todo	
-007e3c6e	806	terminal_encodeKey	todo	
+007e3bee	127	FUN_007e3bee	ref	src/Terminal/TerminalKeyEncode.h
+007e3c6e	806	terminal_encodeKey	real	
 007e3f9c	116	FUN_007e3f9c	todo	
 007e4010	12	FUN_007e4010	todo	
 007e401c	12	FUN_007e401c	todo	

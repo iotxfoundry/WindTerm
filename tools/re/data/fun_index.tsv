@@ -1703,6 +1703,7 @@
 00674b1e	src/Editor/Engine/SuperKeymap.h
 00674cce	src/Editor/Engine/SuperKeymap.cpp
 00674cce	src/Editor/Engine/SuperKeymap.h
+00674cce	src/Terminal/TerminalKeyEncode.h
 00674cdc	src/Editor/Engine/SuperKeymap.cpp
 00674cdc	src/Editor/Engine/SuperKeymap.h
 00674d20	src/Editor/Engine/SuperKeymap.cpp
@@ -3682,6 +3683,8 @@
 007a2c94	src/Sessions/Commanders/SuperCommander.cpp
 007a2c94	src/Terminal/Screen.cpp
 007a2c94	src/Terminal/Screen.h
+007a2ce8	src/Terminal/TerminalKeyEncode.h
+007a2f5e	src/Terminal/TerminalKeyEncode.h
 007a3c1a	src/Terminal/Screen.cpp
 007a3c1a	src/Terminal/Screen.h
 007a3c1a	src/Terminal/TerminalCore.cpp
@@ -4280,6 +4283,7 @@
 007e2c6a	src/Terminal/Screen.h
 007e2c72	src/Terminal/Screen.cpp
 007e2c72	src/Terminal/Screen.h
+007e2c72	src/Terminal/TerminalKeyEncode.h
 007e2cba	src/Terminal/Screen.cpp
 007e2e42	src/Terminal/Screen.cpp
 007e2e42	src/Terminal/Screen.h
@@ -4347,6 +4351,7 @@
 007e3ae6	src/Terminal/Screen.h
 007e3af8	src/Sessions/Commanders/SuperCommander.cpp
 007e3b12	src/Sessions/Commanders/SuperCommander.cpp
+007e3bee	src/Terminal/TerminalKeyEncode.h
 007e4028	src/Terminal/Screen.cpp
 007e4028	src/Terminal/Screen.h
 007e4028	src/Widgets/Views/TerminalWidget.cpp
