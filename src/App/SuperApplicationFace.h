@@ -121,3 +121,37 @@ private:
 	QList<SavedWindowNode> m_quitTable;  // app+0x50 保存表槽位(批 163 承接)
 	QString m_historyPath;               // DAT_011c1240 内部面(注入缝)
 };
+
+// ───────── 元接口补录(2026-11-16,出处:QMetaObject 0x11a6ce0)─────────
+// rev=8,class="SuperApplication",**methods=31 / signals=3 / props=0**。
+// 这 31 条**就是脚本层(wind.actions / JsEngine)能调的全部应用级 API**,
+// 按索引钉住(顺序即 metacall 分发序,不可重排):
+//
+//   [窗口]   3 exit              4 activeWindow      5 openWindow
+//            6 windows           0 windowAdded(信号) 1 windowRemoved(信号)
+//   [主题]   7 setTheme  8 theme  9 themes
+//   [剪贴板] 10 copy  11 copy(重载)
+//   [光标]  12 hideCursor  13 isCursorHidden  30 showCursor
+//   [LED]   14 ledState  24 setLedState
+//   [对话框] 15 openProfileDialog  20 properties  26 setProperties
+//   [shell] 16 openShellDirectory  17 openShellDirectory(重载)
+//   [URL]   18 openUrl  22 searchOnline
+//   [声音]  19 playSound
+//   [搜索]  21 searchEngines
+//   [按键]  23 sendKeys
+//   [锁屏]  25 setLockScreenTimeout
+//   [透明度] 27 setWindowOpacity  28 setWindowOpacity  29 setWindowOpacity(三重重载)
+//   [选项]   2 optionChanged(信号)
+//
+// ⇒ 三条可读出的设计:
+//   ① **signal 只有 3 条**(windowAdded / windowRemoved / optionChanged),
+//      其余 28 条全是我们**能主动调**的动作 —— 与 SuperTerm(37 信号 / 0 槽)
+//      正好相反。应用层是"命令端",终端层是"事件端"。
+//   ② `setWindowOpacity` **三重重载**(27/28/29)是本表里唯一三重的,
+//      说明透明度支持三种参数形态(全局 / 按窗 / 按对象)。
+//   ③ `copy` 两重、`openShellDirectory` 两重 —— 重载都与"有无指定目标"有关。
+//
+// dtor 0x0075f8f0(**1682B**)是本类最大的一块;deleting 0x0075ffb4(23B)。
+// 另两块:启动 h90e0b4 0x0090e0b4(**1425B**)、事件 vt6 0x007620f2(1203B)。
+// 这三块(1682 + 1425 + 1203)合计 4.3KB,是 SuperApplication 的主体,
+// 留作独立批次逐个啃。
