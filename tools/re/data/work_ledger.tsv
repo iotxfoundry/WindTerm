@@ -27152,7 +27152,7 @@
 0092836e	131	FUN_0092836e	todo	
 009283f2	7	FUN_009283f2	todo	
 009283fa	10	FUN_009283fa	todo	
-00928404	80	FUN_00928404	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
+00928404	80	FUN_00928404	ref	src/Editor/Engine/AutoFormatCheck.h,src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
 00928454	85	FUN_00928454	todo	
 009284aa	13	FUN_009284aa	ref	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/MatchEngine.cpp
 009284b7	14	FUN_009284b7	todo	
@@ -27264,8 +27264,8 @@
 0092d500	193	FUN_0092d500	ref	src/Editor/Engine/MarkersStore.h
 0092d5c2	199	FUN_0092d5c2	todo	
 0092d692	212	FUN_0092d692	todo	
-0092d76e	103	FUN_0092d76e	todo	
-0092d7d6	73	FUN_0092d7d6	todo	
+0092d76e	103	FUN_0092d76e	ref	src/Editor/Engine/AutoFormatCheck.h
+0092d7d6	73	FUN_0092d7d6	ref	src/Editor/Engine/AutoFormatCheck.h
 0092d820	1381	session_stop_handlers	todo	
 0092dd8a	687	FUN_0092dd8a	todo	
 0092e03a	557	FUN_0092e03a	ref	src/Editor/Engine/EditorEngine.cpp
@@ -27302,7 +27302,7 @@
 00930d3e	131	FUN_00930d3e	todo	
 00930dc2	139	FUN_00930dc2	todo	
 00930e4e	113	FUN_00930e4e	ref	src/Editor/Engine/EditorHitTest.h
-00930ec0	61	FUN_00930ec0	todo	
+00930ec0	61	FUN_00930ec0	ref	src/Editor/Engine/AutoFormatCheck.h
 00930efe	99	FUN_00930efe	todo	
 00930f62	34	FUN_00930f62	todo	
 00930f84	26	FUN_00930f84	todo	
@@ -28445,7 +28445,7 @@
 00975646	11	FUN_00975646	todo	
 00975652	8	FUN_00975652	todo	
 0097565a	39	FUN_0097565a	todo	
-00975682	13	FUN_00975682	todo	
+00975682	13	FUN_00975682	ref	src/Editor/Engine/AutoFormatCheck.h
 00975690	21	FUN_00975690	todo	
 009756a6	33	FUN_009756a6	todo	
 009756c8	74	FUN_009756c8	todo	
@@ -28674,7 +28674,7 @@
 0098a7c4	387	FUN_0098a7c4	todo	
 0098a948	605	FUN_0098a948	todo	
 0098abae	60	FUN_0098abae	todo	
-0098abea	576	editor_freeSearchState	todo	
+0098abea	576	editor_freeSearchState	real	
 0098ae2a	190	FUN_0098ae2a	todo	
 0098aee8	105	FUN_0098aee8	todo	
 0098af52	148	FUN_0098af52	todo	
@@ -30520,7 +30520,7 @@
 00a245c6	154	FUN_00a245c6	ref	src/Editor/Engine/EditorEngine.cpp
 00a24660	496	FUN_00a24660	ref	src/Editor/Engine/EditorEngine.cpp
 00a24866	134	FUN_00a24866	todo	
-00a248f4	770	editor_checkAutoFormat	todo	
+00a248f4	770	editor_checkAutoFormat	real	
 00a24c26	577	FUN_00a24c26	todo	
 00a24e70	1	FUN_00a24e70	todo	
 00a24e72	12	FUN_00a24e72	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp

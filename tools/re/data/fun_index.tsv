@@ -6936,6 +6936,7 @@
 0092801a	src/Editor/Engine/EditorEngine.cpp
 0092801a	src/Editor/Engine/MarkersStore.h
 0092814a	src/Editor/Engine/EditorEngine.cpp
+00928404	src/Editor/Engine/AutoFormatCheck.h
 00928404	src/Editor/Engine/EditorContext.h
 00928404	src/Editor/Engine/EditorEngine.cpp
 009284aa	src/Editor/Engine/EditorEngine.cpp
@@ -6980,6 +6981,8 @@
 0092c482	src/Editor/Engine/EditorEngine.cpp
 0092d242	src/Editor/Engine/MarkersStore.h
 0092d500	src/Editor/Engine/MarkersStore.h
+0092d76e	src/Editor/Engine/AutoFormatCheck.h
+0092d7d6	src/Editor/Engine/AutoFormatCheck.h
 0092e03a	src/Editor/Engine/EditorEngine.cpp
 0092e270	src/Editor/Engine/EditorEngine.cpp
 0092e368	src/Editor/Engine/EditorContext.h
@@ -7021,6 +7024,7 @@
 00930c42	src/Editor/Engine/EditorEngine.cpp
 00930d1c	src/Editor/Engine/MarkersStore.h
 00930e4e	src/Editor/Engine/EditorHitTest.h
+00930ec0	src/Editor/Engine/AutoFormatCheck.h
 00930f9e	src/Editor/Engine/EditorContext.h
 00930f9e	src/Editor/Engine/MarkersStore.h
 00933366	src/Editor/Engine/EditorEngine.cpp
@@ -7303,6 +7307,7 @@
 00974d18	src/Editor/Engine/EditorSelection.h
 009753ca	src/Editor/Engine/EditorEngine.cpp
 0097557e	src/Editor/Engine/EditorSelection.h
+00975682	src/Editor/Engine/AutoFormatCheck.h
 00975bb8	src/Editor/Engine/EditorEngine.cpp
 00975bc6	src/Editor/Engine/EditorEngine.cpp
 0097710e	src/Editor/Engine/EditorEngine.cpp
