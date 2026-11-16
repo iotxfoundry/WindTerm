@@ -1880,6 +1880,7 @@
 006926c2	src/Actions/ToolBarBuilder.cpp
 006926c2	src/Editor/Config/CGlobalConfigFace.cpp
 006926c2	src/Editor/Config/CGlobalConfigFace.h
+006926c2	src/Widgets/Bars/KingMenuBar.h
 006926c2	src/Windows/Kit/KitWindowFactory.cpp
 006926c2	src/Windows/Kit/KitWindowFactory.h
 006926c2	src/Windows/Mux/MuxPaneGroup.cpp
@@ -1892,6 +1893,7 @@
 00692a70	src/Actions/ToolBarBuilder.h
 00692a70	src/Editor/Config/CGlobalConfigFace.cpp
 00692a70	src/Editor/Config/CGlobalConfigFace.h
+00692a70	src/Widgets/Bars/KingMenuBar.h
 00692a70	src/Windows/Kit/KitWindowFactory.cpp
 00692a70	src/Windows/Kit/KitWindowFactory.h
 00692a70	src/Windows/Mux/MuxPaneGroup.cpp

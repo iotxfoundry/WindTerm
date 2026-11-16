@@ -26,7 +26,7 @@
 | `Terminal` | 18 | 6596 | 15 | 335 | 80 |
 | `Utility` | 43 | 2706 | 26 | 5 | 14 |
 | `Widgets` | 6 | 741 | 3 | 4 | 0 |
-| `Widgets/Bars` | 36 | 1584 | 17 | 61 | 10 |
+| `Widgets/Bars` | 38 | 1672 | 17 | 63 | 16 |
 | `Widgets/Controls` | 100 | 5228 | 67 | 437 | 79 |
 | `Widgets/Dialogs` | 87 | 4747 | 53 | 408 | 109 |
 | `Widgets/Palette` | 2 | 65 | 0 | 1 | 0 |
@@ -35,7 +35,7 @@
 | `Widgets/Views` | 50 | 3775 | 24 | 128 | 60 |
 | `Windows/Kit` | 13 | 2766 | 11 | 431 | 43 |
 | `Windows/Mux` | 12 | 2947 | 9 | 635 | 27 |
-| **合计** | **652** | **70624** | **457** | **5442** | **1259** |
+| **合计** | **654** | **70712** | **457** | **5442** | **1265** |
 
 ## 2. 被引用最多的地址（多为共享腿，不要重复实现）
 
@@ -43,12 +43,12 @@
 |---|---:|---|
 | `FUN_006b2420` | 17 | src/Widgets/Dialogs/DefaultEditorDialogFace.h<br>src/Widgets/Dialogs/FocusModeDialogFace.cpp<br>src/Widgets/Dialogs/FocusModeDialogFace.h<br>src/Widgets/Dialogs/HighlightTextDialogFace.cpp |
 | `FUN_00692ef0` | 11 | src/Actions/ToolBarBuilder.cpp<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Windows/Kit/KitWindowAssemblyFace.cpp |
+| `FUN_00692a70` | 10 | src/Actions/ActionRegistryFace.h<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h |
 | `FUN_00809d78` | 9 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Editor/Config/CTerminalConfig.cpp<br>src/Editor/Config/CTerminalConfig.h |
 | `FUN_007664a2` | 9 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Windows/Kit/KitBar.cpp |
-| `FUN_00692a70` | 9 | src/Actions/ActionRegistryFace.h<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h |
+| `FUN_006926c2` | 9 | src/Actions/ToolBarBuilder.cpp<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Widgets/Bars/KingMenuBar.h |
 | `FUN_008d2f7e` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp |
 | `FUN_0076b9ec` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.h<br>src/Editor/Engine/KeymapEngine.cpp |
-| `FUN_006926c2` | 8 | src/Actions/ToolBarBuilder.cpp<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Windows/Kit/KitWindowFactory.cpp |
 | `FUN_0064b102` | 8 | src/App/JsEngine.cpp<br>src/App/JsEngine.h<br>src/App/StartupChain.cpp<br>src/Windows/Mux/MuxPane.cpp |
 | `FUN_0058dac2` | 8 | src/Widgets/Bars/BreadCrumbFace.cpp<br>src/Widgets/Bars/BreadCrumbFace.h<br>src/Widgets/Controls/SearchEditFace.cpp<br>src/Widgets/Controls/SearchEditFace.h |
 | `FUN_00b422d0` | 7 | src/Editor/Engine/CodecMemo.cpp<br>src/Editor/Engine/CodecMemo.h<br>src/Editor/Engine/EditorEngine.cpp<br>src/Editor/Engine/MatchEngine.cpp |

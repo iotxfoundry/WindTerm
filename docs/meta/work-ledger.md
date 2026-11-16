@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 974 | 2.51% | 424892 | 5.54% |
+| 真实现 | 975 | 2.52% | 425467 | 5.55% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
 | 引用档 | 2100 | 5.42% | 765920 | 9.98% |
-| 未触及(真工作) | 20631 | 53.24% | 5465561 | 71.25% |
+| 未触及(真工作) | 20630 | 53.24% | 5464986 | 71.24% |
 | 异常清理块(非函数) | 13944 | 35.99% | 779701 | 10.16% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -183,6 +183,7 @@
 | `src/Utility/Format.h` | 2 | 0 | 0 |
 | `src/Widgets/Bars/AddressBarFace.cpp` | 2 | 0 | 3 |
 | `src/Widgets/Bars/AddressBarFace.h` | 2 | 0 | 3 |
+| `src/Widgets/Bars/KingMenuBar.h` | 2 | 0 | 0 |
 | `src/Widgets/Controls/HoverButtonFace.cpp` | 2 | 0 | 0 |
 | `src/Widgets/Controls/HoverButtonFace.h` | 2 | 0 | 0 |
 | `src/Widgets/Controls/HtmlListFace.cpp` | 2 | 0 | 1 |

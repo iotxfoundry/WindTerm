@@ -17784,13 +17784,13 @@
 006919e0	2119	FUN_006919e0	todo	
 0069231a	878	FUN_0069231a	todo	
 006926a0	34	FUN_006926a0	real	src/Actions/ToolBarBuilder.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
-006926c2	164	FUN_006926c2	real	src/Actions/ToolBarBuilder.cpp,src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
+006926c2	164	FUN_006926c2	real	src/Actions/ToolBarBuilder.cpp,src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Widgets/Bars/KingMenuBar.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
 00692766	493	FUN_00692766	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 0069297e	166	FUN_0069297e	ref	src/Editor/Config/CGlobalConfigFace.h
 00692a24	75	FUN_00692a24	todo	
-00692a70	1119	FUN_00692a70	real	src/Actions/ActionRegistryFace.h,src/Actions/ToolBarBuilder.h,src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
+00692a70	1119	FUN_00692a70	real	src/Actions/ActionRegistryFace.h,src/Actions/ToolBarBuilder.h,src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Widgets/Bars/KingMenuBar.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
 00692ef0	310	FUN_00692ef0	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
-00693036	575	King::MenuBar::MenuBar	todo	
+00693036	575	King::MenuBar::MenuBar	real	
 00693296	332	FUN_00693296	todo	
 006933ea	117	FUN_006933ea	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
 00693470	3293	s_ToolBarPopup_693470	ref	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
