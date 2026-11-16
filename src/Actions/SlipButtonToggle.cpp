@@ -14,10 +14,12 @@ inline quint8 *flag30(SlipButtonFace *w) { return reinterpret_cast<quint8 *>(bas
 inline QVariant *pend40(SlipButtonFace *w) { return reinterpret_cast<QVariant *>(base(w) + 0x40); }
 inline quint32 *cnt48(SlipButtonFace *w) { return reinterpret_cast<quint32 *>(base(w) + 0x48); }
 inline bool busy88(SlipButtonFace *w) { return *reinterpret_cast<void **>(base(w) + 0x90) != nullptr; }
-
-// 0x008fae78 / 0x008faeac 发射器(cited:SlipButtonFace::emitSignalAt 面已落,
-//   此处不重复建模 moc 面 — 发射腿以注释锚定)。
 } // namespace
+
+// 0x008fae78 / 0x008faeac 发射器 — cited:私有 moc 面
+//   (SlipButtonFace::emitSignalAt 为 private;本族不落调用,锚定地址)。
+inline void emitClickedCited(SlipButtonFace *) { } // 0x008fae78 — cited
+inline void emitToggledCited(SlipButtonFace *) { } // 0x008faeac — cited
 
 // 出处:0x0056672a(179B)真身。
 void slipButtonSetChecked(SlipButtonFace *slip, bool on, bool busyFlag, bool emitToggled)
@@ -31,9 +33,8 @@ void slipButtonSetChecked(SlipButtonFace *slip, bool on, bool busyFlag, bool emi
 		*flag30(slip) = static_cast<quint8>((*flag30(slip) & 0xfe) | (on ? 1 : 0)); // @0056676x
 		pend40(slip)->clear();
 		slipButtonAnimate(slip); // FUN_005660dc @0056677x
-		if (emitToggled) {
-			// FUN_008faeac(slip, *(flag30)&1):toggled 信号 @0056678x — cited
-		}
+		if (emitToggled)
+			emitToggledCited(slip); // 0x008faeac toggled @0056678x — cited(私有发射面)
 	} else {
 		// 忙:QVariant 挂 +0x40,旧 +0x40/+0x48 存 +0x48(交换)@0056679x
 		//   (+0x48 低 30 位作挂起计数,收尾 0x0056595a→0x00566818 消化)— cited
@@ -45,7 +46,7 @@ void slipButtonToggle(SlipButtonFace *slip)
 {
 	const bool next = ((*flag30(slip) & 1) ^ 1) != 0; // @005667dx
 	slipButtonSetChecked(slip, next, ((*flag30(slip) >> 2) & 1) != 0, true); // @005667ex
-	// FUN_008fae78(slip, next):clicked 信号 @005667fx — cited
+	emitClickedCited(slip); // 0x008fae78 clicked @005667fx — cited(私有发射面)
 }
 
 // 出处:0x00566818(81B)真身。
