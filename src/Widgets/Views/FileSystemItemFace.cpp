@@ -69,12 +69,18 @@ QString FileSystemItemFace::mimeTypeDescription()
 	const QMimeType mt = db.mimeTypeForFile(m_f60, QMimeDatabase::MatchDefault);
 	QString name = mt.name();
 
-	// ④ 去扩展名重试(见注释:让 .tar.gz / 无扩展名脚本落到合理类型)
+	// ④ 二次查询腿 —— **语义未复原,cited**。
+	// 语料形状:`s = path.left(indexOf('.'))` 然后 `s.append(<栈上 0x18(%rsp)>)`,
+	// 再 `if (s != path) name = mimeTypeForFile(s).name()`。
+	// asm 已核到 `QString::append(const QString&)` 的实参取自栈帧 0x18(%rsp),
+	// 但**该槽在可读窗口之前就已写入,内容无法确认**,故不落具体拼法。
+	// (不猜:若按"直接用 left('.')"写,`a.tar.gz` 会变成 `a`,与语料意图不符。)
 	const int dot = m_f60.indexOf(QLatin1Char('.'), 0, Qt::CaseSensitive);
 	if (dot >= 0) {
-		const QString stripped = m_f60.left(dot);
-		if (stripped != m_f60) {
-			const QMimeType alt = db.mimeTypeForFile(stripped, QMimeDatabase::MatchDefault);
+		QString rebuilt = m_f60.left(dot);
+		// cited:rebuilt.append(<未知串>);此处留空,待二次查询腿开批
+		if (rebuilt != m_f60) {
+			const QMimeType alt = db.mimeTypeForFile(rebuilt, QMimeDatabase::MatchDefault);
 			name = alt.name();
 		}
 	}
