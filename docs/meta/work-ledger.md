@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 981 | 2.53% | 432865 | 5.64% |
-| 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2108 | 5.44% | 764434 | 9.96% |
-| 未触及(真工作) | 20617 | 53.21% | 5460458 | 71.18% |
+| 真实现 | 986 | 2.54% | 433954 | 5.66% |
+| 半成品 | 30 | 0.08% | 13050 | 0.17% |
+| 引用档 | 2122 | 5.48% | 769324 | 10.03% |
+| 未触及(真工作) | 20597 | 53.16% | 5454434 | 71.10% |
 | 异常清理块(非函数) | 13943 | 35.98% | 778317 | 10.15% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -160,6 +160,7 @@
 | `src/Widgets/Dialogs/FocusModeDialogFace.h` | 2 | 1 | 2 |
 | `src/Widgets/Dialogs/HighlightTextDialogFace.cpp` | 2 | 1 | 1 |
 | `src/Widgets/Dialogs/HighlightTextDialogFace.h` | 2 | 1 | 1 |
+| `src/Widgets/Dialogs/OneKeyDialogPages.cpp` | 2 | 1 | 2 |
 | `src/Widgets/Dialogs/PlaySoundDialogFace.cpp` | 2 | 1 | 0 |
 | `src/Widgets/Dialogs/PlaySoundDialogFace.h` | 2 | 1 | 2 |
 | `src/Widgets/Dialogs/RemoteFileDialogFace.cpp` | 3 | 0 | 0 |
@@ -242,6 +243,7 @@
 | `src/Widgets/Dialogs/HelpDialogFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/MsgBoxFace.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Dialogs/MsgBoxFace.h` | 1 | 0 | 0 |
+| `src/Widgets/Dialogs/OneKeyDialogPages.h` | 1 | 0 | 5 |
 | `src/Widgets/Dialogs/TableItemDialogFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/TableItemDialogFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Panes/OutputPane.h` | 1 | 0 | 9 |
