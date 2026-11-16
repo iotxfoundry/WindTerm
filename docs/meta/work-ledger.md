@@ -19,9 +19,9 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1014 | 2.62% | 468921 | 6.11% |
+| 真实现 | 1016 | 2.62% | 469003 | 6.11% |
 | 半成品 | 30 | 0.08% | 13023 | 0.17% |
-| 引用档 | 2197 | 5.67% | 775427 | 10.11% |
+| 引用档 | 2195 | 5.66% | 775345 | 10.11% |
 | 未触及(真工作) | 20497 | 52.90% | 5420713 | 70.66% |
 | 异常清理块(非函数) | 13940 | 35.98% | 770995 | 10.05% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
@@ -144,6 +144,8 @@
 | `src/Widgets/Dialogs/SyncInputDialogFace.h` | 3 | 1 | 2 |
 | `src/Widgets/Panes/ViewBase.h` | 4 | 0 | 25 |
 | `src/Widgets/Settings/SettingsFace.cpp` | 4 | 0 | 6 |
+| `src/Widgets/Views/TextViewConnectSignals.cpp` | 4 | 0 | 7 |
+| `src/Widgets/Views/TextViewCore.cpp` | 4 | 0 | 11 |
 | `src/Widgets/Views/TextViewIndentEmit.cpp` | 4 | 0 | 4 |
 | `src/Widgets/Views/TextViewMarginFace.cpp` | 4 | 0 | 0 |
 | `src/Widgets/Views/TextViewMargins.cpp` | 4 | 0 | 0 |
@@ -218,7 +220,6 @@
 | `src/Widgets/Views/DragMimeMetatypes.cpp` | 2 | 0 | 0 |
 | `src/Widgets/Views/SshAuthPage.h` | 2 | 0 | 0 |
 | `src/Widgets/Views/TextViewBufSub.cpp` | 2 | 0 | 0 |
-| `src/Widgets/Views/TextViewCore.cpp` | 2 | 0 | 13 |
 | `src/Windows/Kit/MainWindowFace.cpp` | 2 | 0 | 7 |
 | `src/Windows/Mux/MuxPane.cpp` | 2 | 0 | 0 |
 | `src/Windows/Mux/MuxPaneJs.h` | 2 | 0 | 0 |

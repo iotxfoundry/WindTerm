@@ -14969,8 +14969,8 @@
 005b56a0	5	thunk_FUN_008f2e28	todo	
 005b56a6	15	FUN_005b56a6	todo	
 005b56b6	455	session_optGet	real	
-005b58a8	213	s_text_highlightFold_5b58a8	ref	src/Widgets/Views/TextViewUiRefresh.cpp
-005b598e	231	s_text_highlightPair_5b598e	ref	src/Widgets/Views/TextViewUiRefresh.cpp
+005b58a8	213	s_text_highlightFold_5b58a8	ref	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewUiRefresh.cpp
+005b598e	231	s_text_highlightPair_5b598e	ref	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewUiRefresh.cpp
 005b5a86	100	FUN_005b5a86	todo	
 005b5af2	128	FUN_005b5af2	todo	
 005b5b7a	125	FUN_005b5b7a	todo	
@@ -15115,7 +15115,7 @@
 005ba5e8	124	FUN_005ba5e8	todo	
 005ba682	129	FUN_005ba682	todo	
 005ba71c	129	FUN_005ba71c	todo	
-005ba7b5	550	s_text_autoCopySelection_5ba7b5	ref	src/Widgets/Views/TextViewCore.cpp
+005ba7b5	550	s_text_autoCopySelection_5ba7b5	ref	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewCore.cpp
 005baa22	124	FUN_005baa22	todo	
 005baabc	109	FUN_005baabc	todo	
 005bab32	113	FUN_005bab32	todo	
@@ -15131,13 +15131,13 @@
 005bb0f6	150	FUN_005bb0f6	ref	src/Widgets/Views/TextViewUiRefresh.cpp
 005bb194	650	FUN_005bb194	todo	
 005bb496	133	FUN_005bb496	todo	
-005bb530	41	FUN_005bb530	ref	src/Widgets/Views/TextViewCore.cpp
+005bb530	41	FUN_005bb530	real	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewCore.cpp
 005bb55a	252	FUN_005bb55a	cleanup	
 005bb666	9	FUN_005bb666	todo	
 005bb670	133	FUN_005bb670	todo	
 005bb70a	141	FUN_005bb70a	cleanup	
 005bb79f	9	FUN_005bb79f	todo	
-005bb7a8	41	FUN_005bb7a8	ref	src/Widgets/Views/TextViewCore.cpp
+005bb7a8	41	FUN_005bb7a8	real	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewCore.cpp
 005bb7d2	264	FUN_005bb7d2	todo	
 005bb900	264	FUN_005bb900	todo	
 005bba28	269	FUN_005bba28	todo	
@@ -15360,15 +15360,15 @@
 005c6842	11	FUN_005c6842	ref	src/Widgets/Views/TextView.h
 005c684e	119	FUN_005c684e	todo	
 005c68c6	1103	textView_connectSignals	todo	
-005c6d16	445	s_TextView_5c6d16	ref	src/Widgets/Views/TextViewCore.cpp
+005c6d16	445	s_TextView_5c6d16	ref	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewCore.cpp
 005c6ee6	200	FUN_005c6ee6	todo	
 005c6fae	408	FUN_005c6fae	ref	src/Widgets/Views/TextView.h
-005c7154	273	FUN_005c7154	real	src/Widgets/Views/TextViewAboutToCopy.cpp,src/Widgets/Views/TextViewCore.cpp
+005c7154	273	FUN_005c7154	real	src/Widgets/Views/TextViewAboutToCopy.cpp,src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewCore.cpp
 005c728e	2878	format_message_html	real	
 005c7e84	411	FUN_005c7e84	real	
 005c8030	35	FUN_005c8030	ref	src/Widgets/Views/TextViewSave.cpp
 005c8054	1661	s_text_unifyEolOnSave_5c8054	real	src/Widgets/Views/TextViewSave.cpp
-005c87ae	5471	s_text_alternatingHexColumnColors_5c87ae	real	src/Widgets/Views/TextViewOptionChanged.cpp
+005c87ae	5471	s_text_alternatingHexColumnColors_5c87ae	real	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewOptionChanged.cpp
 005c9ebe	214	FUN_005c9ebe	real	src/Widgets/Views/TerminalPixmapGet.cpp
 005c9fba	1	FUN_005c9fba	todo	
 005c9fbc	1	FUN_005c9fbc	todo	
@@ -25461,11 +25461,11 @@
 008f2d60	19	FUN_008f2d60	todo	
 008f2d74	19	FUN_008f2d74	todo	
 008f2d88	19	FUN_008f2d88	todo	
-008f2d9c	19	FUN_008f2d9c	ref	src/Widgets/Views/TextViewUiRefresh.cpp
+008f2d9c	19	FUN_008f2d9c	ref	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewUiRefresh.cpp
 008f2db0	19	FUN_008f2db0	todo	
 008f2dc4	19	FUN_008f2dc4	todo	
 008f2dd8	19	FUN_008f2dd8	ref	src/Widgets/Views/TextViewUiRefresh.cpp
-008f2dec	19	FUN_008f2dec	ref	src/Widgets/Views/TextViewUiRefresh.cpp
+008f2dec	19	FUN_008f2dec	ref	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewUiRefresh.cpp
 008f2e00	19	FUN_008f2e00	todo	
 008f2e14	19	FUN_008f2e14	todo	
 008f2e28	19	FUN_008f2e28	todo	
@@ -26343,7 +26343,7 @@
 0090e000	24	SuperApplication_metaObject	qtplumb	
 0090e018	52	FUN_0090e018	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/SuperApplicationFace.cpp,src/Windows/Kit/MainWindowFace.cpp,src/Windows/Kit/MainWindowFace.h
 0090e04c	55	FUN_0090e04c	todo	
-0090e084	47	FUN_0090e084	ref	src/App/ApplicationTheme.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h,src/Windows/Kit/KitWindowAssemblyFace.cpp
+0090e084	47	FUN_0090e084	ref	src/App/ApplicationTheme.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h,src/Widgets/Views/TextViewConnectSignals.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp
 0090e0b4	1425	SuperApplication_h90e0b4	qtplumb	
 0090e64e	66	SuperApplication_qt_metacast	qtplumb	
 0090e690	93	SuperApplication_qt_metacall	qtplumb	

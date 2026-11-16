@@ -1101,7 +1101,9 @@
 005b3e46	src/Widgets/Views/TextView.h
 005b3e96	src/Editor/Config/SessionOptGet.h
 005b3e96	src/Widgets/Views/TextViewOptionChanged.cpp
+005b58a8	src/Widgets/Views/TextViewConnectSignals.cpp
 005b58a8	src/Widgets/Views/TextViewUiRefresh.cpp
+005b598e	src/Widgets/Views/TextViewConnectSignals.cpp
 005b598e	src/Widgets/Views/TextViewUiRefresh.cpp
 005b5d68	src/Widgets/Views/TextEdit.h
 005b5d68	src/Widgets/Views/TextView.h
@@ -1140,10 +1142,15 @@
 005b99de	src/Widgets/Views/TextView.h
 005ba388	src/Widgets/Views/TextViewSave.cpp
 005ba54e	src/Widgets/Views/TextViewSave.cpp
+005ba7b5	src/Widgets/Views/TextViewConnectSignals.cpp
 005ba7b5	src/Widgets/Views/TextViewCore.cpp
 005bb058	src/Widgets/Views/TextViewUiRefresh.cpp
 005bb0f6	src/Widgets/Views/TextViewUiRefresh.cpp
+005bb4e8	src/Widgets/Views/TextViewConnectSignals.cpp
+005bb530	src/Widgets/Views/TextViewConnectSignals.cpp
 005bb530	src/Widgets/Views/TextViewCore.cpp
+005bb6c2	src/Widgets/Views/TextViewConnectSignals.cpp
+005bb7a8	src/Widgets/Views/TextViewConnectSignals.cpp
 005bb7a8	src/Widgets/Views/TextViewCore.cpp
 005bc33c	src/Widgets/Views/TextViewConfig.cpp
 005bc33c	src/Widgets/Views/TextViewOptionChanged.cpp
@@ -1290,9 +1297,11 @@
 005c6752	src/Widgets/Views/TextView.h
 005c6834	src/Widgets/Views/TextView.h
 005c6842	src/Widgets/Views/TextView.h
+005c6d16	src/Widgets/Views/TextViewConnectSignals.cpp
 005c6d16	src/Widgets/Views/TextViewCore.cpp
 005c6fae	src/Widgets/Views/TextView.h
 005c7154	src/Widgets/Views/TextViewAboutToCopy.cpp
+005c7154	src/Widgets/Views/TextViewConnectSignals.cpp
 005c7154	src/Widgets/Views/TextViewCore.cpp
 005c71ec	src/Widgets/Views/TextViewAboutToCopy.cpp
 005c722b	src/Widgets/Views/TextViewAboutToCopy.cpp
@@ -1301,6 +1310,7 @@
 005c7f9e	src/Widgets/Bars/MessageBarLookup.cpp
 005c8030	src/Widgets/Views/TextViewSave.cpp
 005c8054	src/Widgets/Views/TextViewSave.cpp
+005c87ae	src/Widgets/Views/TextViewConnectSignals.cpp
 005c87ae	src/Widgets/Views/TextViewOptionChanged.cpp
 005c9ebe	src/Widgets/Views/TerminalPixmapGet.cpp
 005c9efc	src/Widgets/Views/TerminalPixmapGet.cpp
@@ -6835,8 +6845,10 @@
 008f0ffa	src/Widgets/Settings/TriggerPageFace.cpp
 008f0ffa	src/Widgets/Settings/TriggerPageFace.h
 008f2d38	src/Widgets/Views/TextViewUiRefresh.cpp
+008f2d9c	src/Widgets/Views/TextViewConnectSignals.cpp
 008f2d9c	src/Widgets/Views/TextViewUiRefresh.cpp
 008f2dd8	src/Widgets/Views/TextViewUiRefresh.cpp
+008f2dec	src/Widgets/Views/TextViewConnectSignals.cpp
 008f2dec	src/Widgets/Views/TextViewUiRefresh.cpp
 008f2ea0	src/Widgets/Views/TextViewAboutToCopy.cpp
 008f3010	src/Widgets/Views/TextViewUiRefresh.cpp
@@ -6934,6 +6946,7 @@
 0090e084	src/Sessions/Core/WorkspaceLoader.h
 0090e084	src/Widgets/Bars/BarFaces.cpp
 0090e084	src/Widgets/Bars/BarFaces.h
+0090e084	src/Widgets/Views/TextViewConnectSignals.cpp
 0090e084	src/Windows/Kit/KitWindowAssemblyFace.cpp
 0090e888	src/Sessions/Transfers/Modem.cpp
 0090e8bc	src/Sessions/Transfers/Modem.cpp
