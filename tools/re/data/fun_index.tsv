@@ -1,3 +1,4 @@
+0050153b	src/Editor/Config/RecentListAccessors.h
 0051f3ab	src/App/StateStore.h
 0051fba0	src/Windows/Mux/MuxPaneView.h
 005204a8	src/Editor/Engine/EditorEngine.cpp
@@ -5467,6 +5468,7 @@
 008a71e4	src/Editor/Config/CGlobalConfigFace.h
 008a71e4	src/Editor/Config/CTerminalConfig.h
 008a71e4	src/Editor/Config/ConfigProfilePaths.cpp
+008a71e4	src/Editor/Config/RecentListAccessors.h
 008a71e4	src/Editor/Config/TerminalConfigSignalFace.cpp
 008a71e4	src/Windows/Kit/KitWindowFactory.cpp
 008a7251	src/Editor/Config/CGlobalConfigFace.h
@@ -5610,10 +5612,16 @@
 008ace30	src/Editor/Config/KitRecentHistory.cpp
 008ace52	src/Editor/Config/CKitConfigFace.cpp
 008ace52	src/Editor/Config/CKitConfigFace.h
+008ace52	src/Editor/Config/RecentListAccessors.h
+008ace54	src/Editor/Config/RecentListAccessors.h
 008ace58	src/Editor/Config/CKitConfigFace.cpp
 008ace58	src/Editor/Config/CKitConfigFace.h
+008ace58	src/Editor/Config/RecentListAccessors.h
+008ace5a	src/Editor/Config/RecentListAccessors.h
 008ace64	src/Editor/Config/KitRecentHistory.cpp
 008ace72	src/Editor/Config/CGlobalConfigFace.h
+008ace72	src/Editor/Config/RecentListAccessors.h
+008ace74	src/Editor/Config/RecentListAccessors.h
 008ace7d	src/Editor/Config/KitRecentHistory.cpp
 008aceaf	src/Editor/Config/KitRecentHistory.cpp
 008acec9	src/Editor/Config/KitRecentHistory.cpp

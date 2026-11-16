@@ -9171,7 +9171,7 @@
 005014c1	20	FUN_005014c1	cleanup	
 005014d5	33	FUN_005014d5	cleanup	
 005014f6	69	FUN_005014f6	cleanup	
-0050153b	25	FUN_0050153b	cleanup	
+0050153b	25	FUN_0050153b	ref	src/Editor/Config/RecentListAccessors.h
 00501554	56	FUN_00501554	cleanup	
 0050158c	20	FUN_0050158c	cleanup	
 005015a0	12	FUN_005015a0	cleanup	
@@ -24241,7 +24241,7 @@
 008a5a8e	489	FUN_008a5a8e	real	src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp
 008a5c98	387	FUN_008a5c98	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
 008a5e36	5037	qlist_mapnodes_dispose	todo	
-008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/TerminalConfigSignalFace.cpp,src/Windows/Kit/KitWindowFactory.cpp
+008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/RecentListAccessors.h,src/Editor/Config/TerminalConfigSignalFace.cpp,src/Windows/Kit/KitWindowFactory.cpp
 008a7406	8355	cglobalconfig_destructor_full	todo	
 008a94aa	572	CKitConfig_dtor_deleting	real	
 008a971e	646	FUN_008a971e	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
@@ -24269,10 +24269,10 @@
 008acb70	301	FUN_008acb70	ref	src/Editor/Config/CGlobalConfigFace.h
 008accc8	324	FUN_008accc8	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008ace30	33	FUN_008ace30	real	src/Editor/Config/KitRecentHistory.cpp
-008ace52	5	FUN_008ace52	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
-008ace58	11	FUN_008ace58	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
+008ace52	5	FUN_008ace52	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h,src/Editor/Config/RecentListAccessors.h
+008ace58	11	FUN_008ace58	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h,src/Editor/Config/RecentListAccessors.h
 008ace64	13	FUN_008ace64	real	src/Editor/Config/KitRecentHistory.cpp
-008ace72	11	FUN_008ace72	ref	src/Editor/Config/CGlobalConfigFace.h
+008ace72	11	FUN_008ace72	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/RecentListAccessors.h
 008ace7d	50	FUN_008ace7d	ref	src/Editor/Config/KitRecentHistory.cpp
 008aceaf	107	FUN_008aceaf	real	src/Editor/Config/KitRecentHistory.cpp
 008acf1a	8808	FUN_008acf1a	todo	
