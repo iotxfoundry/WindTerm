@@ -2,6 +2,10 @@
 
 #include "App/IconCacheTree.h"
 
+#include <QByteArray>
+
+#include <cstring>
+
 // B 树槽:8 字节 std::string(旧 COW ABI)+ 8 字节值 = 0x10
 struct PtrSlot {
 	void *key;
@@ -280,4 +284,148 @@ void IconCacheTree::mergeChild(void *parentP, void *nodeP, void *siblingP)
 		}
 		(void)from;
 	}
+}
+
+// 出处:0x005dea40(906B)真身 = iconlist_splitHalf(同分裂算法,负载 QIcon)。
+void IconCacheTree::splitHalfIconList(void *oldNode, void *freshNode, unsigned kind)
+{
+	auto *const oldP = static_cast<char *>(oldNode);
+	auto *const fresh = static_cast<char *>(freshNode);
+
+	const unsigned total = static_cast<unsigned char>(oldP[3]);
+	const unsigned capacity = static_cast<unsigned char>(oldP[2]);
+	unsigned move;
+	if (kind == 0)
+		move = total - 1;
+	else if (kind == capacity)
+		move = 0;
+	else
+		move = total >> 1;
+
+	fresh[3] = static_cast<char>(move);
+	oldP[3] = static_cast<char>(total - move);
+
+	// 搬槽:shared_null 占位 + 互换两个 8 字节 + QIcon 析构(等价 swap)
+	for (unsigned i = 0; i < move; ++i) {
+		auto *const dst = reinterpret_cast<PtrSlot *>(fresh + 0x10 + static_cast<long>(i) * 0x10);
+		auto *const src = reinterpret_cast<PtrSlot *>(
+		    oldP + 0x10 + static_cast<long>(static_cast<unsigned char>(oldP[3]) + i + 1) * 0x10);
+		void *const tk = dst->key;
+		dst->key = src->key;
+		src->key = tk;
+		void *const tv = dst->value; // QIcon(8 字节)
+		dst->value = src->value;
+		src->value = tv;
+	}
+	// 中间槽留给父(与 splitHalf 同)
+	oldP[3] = static_cast<char>(static_cast<unsigned char>(oldP[3]) - 1);
+
+	// 父的 count+1 槽:值置 shared_null 并 +1,QIcon 用空图标占位
+	auto *const parent = *reinterpret_cast<char **>(oldP + 0x08);
+	if (parent != nullptr) {
+		auto *const slot = reinterpret_cast<PtrSlot *>(
+		    parent + 0x10 + static_cast<long>(static_cast<unsigned char>(parent[3]) + 1) * 0x10);
+		slot->key = nullptr;
+		slot->value = nullptr;
+	}
+	// 子指针右移:与 splitHalf 的 ④ 同(cited)
+}
+
+// 出处:0x006ed5ec(903B)真身 = iconCache_lookupEntry3(键 QByteArray,容量 15)。
+void *IconCacheTree::lookupOrInsertBytes(void *cacheRoot, const QByteArray &key)
+{
+	auto **const slot = &*reinterpret_cast<NameTreeNode **>(cacheRoot);
+	if (*slot == nullptr) {
+		auto *const root = new NameTreeNode(); // 0x20
+		root->leaf = 1;
+		root->capacity = 1;
+		root->count = 0;
+		root->parent = root;
+		*slot = root;
+	}
+
+	NameTreeNode *node = *slot;
+	int i = 0;
+	for (;;) {
+		// 二分:qstrcmp 语义(区分大小写,<0 表示键更小)
+		int lo = 0;
+		int hi = node->count;
+		while (lo != hi) {
+			const int mid = (hi + lo) / 2;
+			const auto *const cell =
+			    reinterpret_cast<const QByteArray *>(reinterpret_cast<char *>(node) + 0x10
+			                                          + (mid + 1) * 0x10);
+			if (cell->compare(key) < 0)
+				lo = mid + 1;
+			else
+				hi = mid;
+		}
+		i = lo;
+		if (node->leaf != 0)
+			break;
+		// 容量 15 → 子表在 +0x100
+		auto *const child = *reinterpret_cast<NameTreeNode **>(
+		    reinterpret_cast<char *>(node) + 0x100 + static_cast<long>(i) * 8);
+		if (child == nullptr)
+			break;
+		node = child;
+	}
+
+	if (node->count == node->capacity) {
+		splitHalf(node, node->parent, 0);
+		reinsertAfterSplit(node, QString());
+	}
+	return reinterpret_cast<char *>(node) + 0x10 + (static_cast<long>(i) + 1) * 0x10;
+}
+
+// 出处:0x00924290(996B)真身 = iconCache_lookupEntry6(键 QByteArray,内联比较,容量 15)。
+// 与 lookupEntry3 的唯一差别是比较器**内联展开**(先比长度、再逐字节)。
+void *IconCacheTree::lookupOrInsertBytesInline(void *cacheRoot, const QByteArray &key)
+{
+	auto **const slot = &*reinterpret_cast<NameTreeNode **>(cacheRoot);
+	if (*slot == nullptr) {
+		auto *const root = new NameTreeNode();
+		root->leaf = 1;
+		root->capacity = 1;
+		root->count = 0;
+		root->parent = root;
+		*slot = root;
+	}
+
+	NameTreeNode *node = *slot;
+	int i = 0;
+	for (;;) {
+		int lo = 0;
+		int hi = node->count;
+		while (lo != hi) {
+			const int mid = (hi + lo) / 2;
+			// 内联比较:先比长度,长度相等再逐字节(与 qstrcmp 结果一致)
+			const auto *const cell =
+			    reinterpret_cast<const QByteArray *>(reinterpret_cast<char *>(node) + 0x10
+			                                          + (mid + 1) * 0x10);
+			const int n = qMin(cell->size(), key.size());
+			const int raw = (n == 0) ? (cell->size() - key.size())
+			                         : memcmp(cell->constData(), key.constData(),
+			                                  static_cast<size_t>(n));
+			const int cmp = (raw != 0) ? raw : (cell->size() - key.size());
+			if (cmp < 0)
+				lo = mid + 1;
+			else
+				hi = mid;
+		}
+		i = lo;
+		if (node->leaf != 0)
+			break;
+		auto *const child = *reinterpret_cast<NameTreeNode **>(
+		    reinterpret_cast<char *>(node) + 0x100 + static_cast<long>(i) * 8);
+		if (child == nullptr)
+			break;
+		node = child;
+	}
+
+	if (node->count == node->capacity) {
+		splitHalf(node, node->parent, 0);
+		reinsertAfterSplit(node, QString());
+	}
+	return reinterpret_cast<char *>(node) + 0x10 + (static_cast<long>(i) + 1) * 0x10;
 }

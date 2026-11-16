@@ -65,11 +65,20 @@ void splitHalf(void *oldNode, void *freshNode, unsigned kind);
 // (同尺寸、同局部布局、同调用序)。此处以**转发**承接,不重复一份实现。
 void splitHalf2(void *oldNode, void *freshNode, unsigned kind);
 
+// 0x005dea40(906B):图标**列表**的对半切(同算法,负载 = {引用计数, QIcon})。
+void splitHalfIconList(void *oldNode, void *freshNode, unsigned kind);
+
 // 0x0093a402(959B):B 树删除的节点合并(容量 15 那棵树)。
 void mergeChild(void *parent, void *node, void *sibling);
 
-// 0x007597be(998B):按名字查;未命中则插入(B 树,满了先分裂)。
+// 0x007597be(998B):按名字查;未命中则插入(B 树,满了先分裂)。键 = QString,容量 26。
 QIcon *lookupOrInsertName(void *cacheRoot, const QString &name);
+
+// 0x006ed5ec(903B):同上,键 = QByteArray(qstrcmp),容量 15。
+void *lookupOrInsertBytes(void *cacheRoot, const QByteArray &key);
+
+// 0x00924290(996B):同上,键 = QByteArray(内联比较),容量 15。
+void *lookupOrInsertBytesInline(void *cacheRoot, const QByteArray &key);
 
 // 0x0093d9e0(799B):路径对象指向的槽,末位换入删除。
 void removeEntry(void *pathObject);
@@ -149,3 +158,33 @@ QIcon lookupBestSize(void *themeRoot, int wantedSize);
 //   `iconlist_splitHalf`(906):icon **列表**的对半切(另一容器);
 //   `lookupEntry3`(903)/`lookupEntry6`(996):**另一套结构**(不碰本文件两种子表偏移),
 //   待单独定。三者都需先认容器再落,不宜与 B 树混写。
+
+// ## 0x005dea40(906B)`iconlist_splitHalf` —— 同一分裂算法,**槽负载是 QIcon**
+//   参数与三分支(`kind==0` → count−1;`kind==cap` → 0;其余 → 对半)与
+//   `splitHalf` **完全一致**,唯一差别是**槽内容**:
+//     条目 = `{ 引用计数对象(8B); QIcon(8B) }`,共 0x10;
+//   搬运用"`shared_null` 占位 + 互换两个 8 字节 + `QIcon` 析构收尾",
+//   语义等价于 swap(需要手工维护引用计数 → 不能直接 std::swap)。
+//   ⇒ 由此确认:**分裂算法与负载类型正交** —— 同一套下标算术能配
+//     "字符串/值指针"(4.1 的树)与"引用计数/QIcon"(图标列表)两种负载。
+//     写第三份之前先问:是新的负载,还是新的算法?
+
+// ═══ 第四轮:`lookupEntry3` / `lookupEntry6` = **同一 B 树模板的另两份实例化** ═══
+//
+// 三份实例的差别只有**键比较器**(与容量):
+//   `0x006ed5ec`(903B)lookupEntry3 —— 键 **QByteArray**,比较走 **`qstrcmp`**,容量 **15**(子表 +0x100)
+//   `0x007597be`(998B)lookupEntry5 —— 键 **QString**,比较走 **`operator<`**,容量 **26**(子表 +0x1B0)
+//   `0x00924290`(996B)lookupEntry6 —— 键 **QByteArray**,比较**内联展开**(先比长度、再逐字节),容量 **15**
+//   ⇒ 三者的 `operator_new(0x20)` + `[0]=1`(叶)/`[1]=0`/`[2]=1`/`[3]=0` + `+0x08 = 自身`
+//     **逐字相同**,下探结构也相同 —— 确认是同一模板。
+//
+// ⇒ 四条可复用结论:
+//   1. **容量 15 与 26 是两个固定档**,分别对应 "QByteArray 键" 与 "QString 键" 的树;
+//      同一棵树里不会混用。
+//   2. **QByteArray 键的比较有两种落地**:调 `qstrcmp`(3)与内联(6) ——
+//      内联版是编译器把 `operator<`/`compare` 展开的结果,**语义须与 qstrcmp 一致**
+//      (先长度、后逐字节,区分大小写)。
+//   3. 建根时 `[2] = 1`(**容量初始为 1**),不是 0 —— 第一次插入就会触发扩容腿,
+//      所以"容量从 1 起、按需增长"是这套树的自适应策略。
+//   4. 三份实例共享同一套 `splitHalf` / `mergeChild` 下标算术,
+//      分支只看 `[3]`(键数)与 `[2]`(容量),**与键类型无关**。

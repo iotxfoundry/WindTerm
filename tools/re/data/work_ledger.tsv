@@ -15586,7 +15586,7 @@
 005de1a4	674	FUN_005de1a4	ref	src/App/ThemeIcons.cpp
 005de450	696	FUN_005de450	todo	
 005de710	804	FUN_005de710	todo	
-005dea40	906	iconlist_splitHalf	todo	
+005dea40	906	iconlist_splitHalf	real	
 005dedee	687	FUN_005dedee	todo	
 005df09e	1006	iconCache_lookupEntry	real	src/App/ThemeIcons.cpp,src/App/ThemeIcons.h
 005df49f	304	FUN_005df49f	todo	
@@ -18604,7 +18604,7 @@
 006ecd5c	754	FUN_006ecd5c	todo	
 006ed04e	750	FUN_006ed04e	todo	
 006ed33c	687	FUN_006ed33c	todo	
-006ed5ec	903	iconCache_lookupEntry3	todo	
+006ed5ec	903	iconCache_lookupEntry3	real	
 006ed980	244	FUN_006ed980	todo	
 006eda74	50	FUN_006eda74	todo	
 006edad0	50	FUN_006edad0	ref	src/Widgets/Dialogs/TextMarkDialogFace.cpp
@@ -26874,7 +26874,7 @@
 00923650	1880	trigger_findFont	ref	src/Editor/Engine/EditorContext.h
 00923da8	789	s_TriggerHighlightTextFont_923da8	todo	
 009240c0	462	FUN_009240c0	todo	
-00924290	996	iconCache_lookupEntry6	todo	
+00924290	996	iconCache_lookupEntry6	real	
 00924680	1137	runstyles_fill_range_u8	todo	
 00924af2	229	Uint32SkipRunStyles_dtor	todo	
 00924bd8	634	Uint32SkipRunStyles_qt_metacall	qtplumb	
