@@ -15322,8 +15322,8 @@
 005c1b1a	136	FUN_005c1b1a	todo	
 005c1bc0	136	FUN_005c1bc0	todo	
 005c1c66	132	FUN_005c1c66	todo	
-005c1d08	124	FUN_005c1d08	todo	
-005c1d9c	124	FUN_005c1d9c	todo	
+005c1d08	124	FUN_005c1d08	ref	src/Widgets/Views/TextViewHighlightSel.cpp
+005c1d9c	124	FUN_005c1d9c	ref	src/Widgets/Views/TextViewHighlightSel.cpp
 005c1e30	129	FUN_005c1e30	todo	
 005c1ec2	129	FUN_005c1ec2	todo	
 005c1f54	109	FUN_005c1f54	todo	
@@ -15347,7 +15347,7 @@
 005c51aa	335	FUN_005c51aa	real	src/Widgets/Views/TextViewTermOps.cpp
 005c5346	552	FUN_005c5346	real	src/Widgets/Views/TextViewTermOps.cpp
 005c55b6	552	FUN_005c55b6	real	src/Widgets/Views/TextViewTermOps.cpp
-005c5826	568	FUN_005c5826	todo	
+005c5826	568	FUN_005c5826	real	src/Widgets/Views/TextViewHighlightSel.cpp
 005c5a96	709	FUN_005c5a96	real	src/Terminal/MarkerTooltipGate.cpp
 005c5da0	9	FUN_005c5da0	ref	src/Widgets/Views/TextViewUiRefresh.cpp
 005c5daa	951	marker_showTooltip	real	

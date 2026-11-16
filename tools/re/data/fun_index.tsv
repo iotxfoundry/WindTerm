@@ -1227,6 +1227,8 @@
 005c15f2	src/Widgets/Views/TextViewIndentEmit.cpp
 005c1936	src/Widgets/Views/TextViewCore.cpp
 005c19d0	src/Widgets/Views/TextViewCore.cpp
+005c1d08	src/Widgets/Views/TextViewHighlightSel.cpp
+005c1d9c	src/Widgets/Views/TextViewHighlightSel.cpp
 005c207a	src/Widgets/Views/TextViewConfig.cpp
 005c207a	src/Widgets/Views/TextViewMargins.cpp
 005c2196	src/Widgets/Views/TextViewConfig.cpp
@@ -1268,6 +1270,13 @@
 005c5444	src/Widgets/Views/TextViewTermOps.cpp
 005c55b6	src/Widgets/Views/TextViewTermOps.cpp
 005c56b4	src/Widgets/Views/TextViewTermOps.cpp
+005c5826	src/Widgets/Views/TextViewHighlightSel.cpp
+005c5841	src/Widgets/Views/TextViewHighlightSel.cpp
+005c584a	src/Widgets/Views/TextViewHighlightSel.cpp
+005c5853	src/Widgets/Views/TextViewHighlightSel.cpp
+005c5856	src/Widgets/Views/TextViewHighlightSel.cpp
+005c59e8	src/Widgets/Views/TextViewHighlightSel.cpp
+005c5a24	src/Widgets/Views/TextViewHighlightSel.cpp
 005c5a96	src/Terminal/MarkerTooltipGate.cpp
 005c5da0	src/Widgets/Views/TextViewUiRefresh.cpp
 005c61ce	src/Widgets/Views/TextViewUiRefresh.cpp
