@@ -19742,7 +19742,7 @@
 0075509a	354	FUN_0075509a	todo	
 00755204	529	FUN_00755204	todo	
 0075541e	1548	King::resolveIconPaths	todo	
-00755a82	499	iconTheme_lookupBestSize	todo	
+00755a82	499	iconTheme_lookupBestSize	real	
 00755c86	1616	King::loadIconTheme	todo	
 00756336	129	King::loadSvgIcon	todo	
 007563c0	956	s_gui_theme_7563c0	todo	
@@ -27430,8 +27430,8 @@
 0093d5a0	199	FUN_0093d5a0	ref	src/Editor/Engine/ENodes.h
 0093d668	263	FUN_0093d668	todo	
 0093d786	451	FUN_0093d786	todo	
-0093d960	120	FUN_0093d960	todo	
-0093d9e0	799	iconCache_removeEntry	todo	
+0093d960	120	FUN_0093d960	ref	src/App/IconCacheTree.h
+0093d9e0	799	iconCache_removeEntry	real	
 0093dd00	524	FUN_0093dd00	todo	
 0093df0c	687	FUN_0093df0c	todo	
 0093e1bc	737	FUN_0093e1bc	todo	

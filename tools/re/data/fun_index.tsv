@@ -7034,6 +7034,7 @@
 0093830d	src/Editor/Engine/CodecMemo.cpp
 0093830d	src/Editor/Engine/MatchEngine.h
 0093d5a0	src/Editor/Engine/ENodes.h
+0093d960	src/App/IconCacheTree.h
 0093f250	src/Editor/Engine/ENodes.h
 0093f7aa	src/Editor/Engine/ENodes.h
 0093f7aa	src/Editor/Engine/EditorEngine.cpp
