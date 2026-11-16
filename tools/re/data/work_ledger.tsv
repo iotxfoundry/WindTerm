@@ -14464,7 +14464,7 @@
 0058c362	871	s_TreeView_58c362	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h,src/Widgets/Settings/SettingsFace.cpp
 0058c6f2	82	FUN_0058c6f2	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 0058c744	23	FUN_0058c744	todo	
-0058c75c	20	FUN_0058c75c	todo	
+0058c75c	20	FUN_0058c75c	ref	src/Widgets/Dialogs/OneKeyConfirm.cpp,src/Widgets/Dialogs/OneKeyConfirm.h
 0058c770	222	FUN_0058c770	todo	
 0058c856	306	FUN_0058c856	ref	src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h,src/Widgets/Settings/SettingsFace.cpp
 0058c988	43	FUN_0058c988	todo	
@@ -16952,7 +16952,7 @@
 00652bf6	83	FUN_00652bf6	todo	
 00652c4a	15	FUN_00652c4a	real	
 00652c5a	235	FUN_00652c5a	ref	src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h,src/Widgets/Dialogs/RowActionDispatcher.cpp,src/Widgets/Dialogs/RowActionDispatcher.h
-00652d46	866	s_session_oneKey_652d46	todo	
+00652d46	866	s_session_oneKey_652d46	ref	src/Widgets/Dialogs/OneKeyConfirm.cpp,src/Widgets/Dialogs/OneKeyConfirm.h
 0065312e	494	s_session_oneKeyType_65312e	cleanup	
 00653362	1064	s_expect_username_653362	todo	
 00653826	113	FUN_00653826	todo	
@@ -16969,7 +16969,7 @@
 00655205	639	FUN_00655205	todo	
 00655484	4745	listmodel_sort_range	todo	
 00656726	219	FUN_00656726	todo	
-00656802	388	FUN_00656802	todo	
+00656802	388	FUN_00656802	ref	src/Widgets/Dialogs/OneKeyConfirm.cpp,src/Widgets/Dialogs/OneKeyConfirm.h
 0065698e	3963	FUN_0065698e	todo	
 00657909	861	mergesort_range2	todo	
 00657c66	4079	s_OneKeyPageAccount_657c66	todo	
@@ -17958,7 +17958,7 @@
 0069ea50	27	FUN_0069ea50	ref	src/Widgets/Settings/TriggerDataFace.cpp,src/Widgets/Settings/TriggerDataFace.h
 0069ea70	27	FUN_0069ea70	todo	
 0069ea90	27	FUN_0069ea90	todo	
-0069eab0	27	FUN_0069eab0	todo	
+0069eab0	27	FUN_0069eab0	ref	src/Widgets/Dialogs/OneKeyConfirm.cpp,src/Widgets/Dialogs/OneKeyConfirm.h
 0069eacc	99	FUN_0069eacc	todo	
 0069eb30	19	FUN_0069eb30	ref	src/Editor/Engine/EditorEngine.cpp
 0069eb50	244	FUN_0069eb50	todo	
@@ -18240,8 +18240,8 @@
 006bfb8c	984	expectDialog_collectRows	ref	src/Widgets/Dialogs/ExpectDialogFace.cpp
 006c0006	167	FUN_006c0006	real	
 006c00ce	2230	dialog_buttonsConnect	todo	
-006c0994	593	FUN_006c0994	real	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h,src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp,src/Widgets/Dialogs/OneKeyDuplicateCmd.h
-006c0c3e	1512	s_session_oneKey_6c0c3e	todo	
+006c0994	593	FUN_006c0994	real	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyConfirm.cpp,src/Widgets/Dialogs/OneKeyConfirm.h,src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h,src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp,src/Widgets/Dialogs/OneKeyDuplicateCmd.h
+006c0c3e	1512	s_session_oneKey_6c0c3e	real	src/Widgets/Dialogs/OneKeyConfirm.h
 006c1276	90	FUN_006c1276	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
 006c12d0	507	FUN_006c12d0	real	src/Widgets/Dialogs/OneKeyDialogPages.cpp,src/Widgets/Dialogs/OneKeyDialogPages.h
 006c1506	209	FUN_006c1506	real	src/Widgets/Dialogs/OneKeyDuplicateCmd.h
@@ -18254,9 +18254,9 @@
 006c2170	1736	FUN_006c2170	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h
 006c2878	1185	s_king__oneKeySSH_6c2878	real	
 006c2dc6	1547	s_session_oneKey_6c2dc6	real	src/Widgets/Dialogs/OneKeySessionTree.h
-006c348e	729	s_session__windows_6c348e	todo	
+006c348e	729	s_session__windows_6c348e	real	src/Widgets/Dialogs/WindowsTableSync.h
 006c37b0	997	expectDialog_saveRows	real	
-006c3c0e	653	FUN_006c3c0e	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
+006c3c0e	653	FUN_006c3c0e	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h,src/Widgets/Dialogs/WindowsTableSync.h
 006c3eb6	1223	s_terminal_expect_username_6c3eb6	real	src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
 006c441a	372	FUN_006c441a	todo	
 006c458e	53	FUN_006c458e	todo	
@@ -22196,7 +22196,7 @@
 0080681c	148	FUN_0080681c	todo	
 008068c8	52	FUN_008068c8	todo	
 00806904	75	FUN_00806904	ref	src/Editor/Config/ProfileLoader.h
-00806958	80	FUN_00806958	ref	src/Editor/Config/ProfileLoader.h
+00806958	80	FUN_00806958	ref	src/Editor/Config/ProfileLoader.h,src/Widgets/Dialogs/OneKeyConfirm.cpp,src/Widgets/Dialogs/OneKeyConfirm.h
 008069b0	211	s_session_uuid_8069b0	todo	
 00806a9e	191	CTerminalConfig_h806a9e	qtplumb	
 00806b7e	75	FUN_00806b7e	todo	
@@ -22251,7 +22251,7 @@
 00810b10	78	FUN_00810b10	todo	
 00810b5e	112	s_session_protocol_810b5e	ref	src/Widgets/Dialogs/RowActionDispatcher.cpp,src/Widgets/Dialogs/RowActionDispatcher.h
 00810bd6	112	s_session_system_810bd6	todo	
-00810c4e	258	FUN_00810c4e	todo	
+00810c4e	258	FUN_00810c4e	ref	src/Widgets/Dialogs/OneKeyConfirm.cpp,src/Widgets/Dialogs/OneKeyConfirm.h
 00810d6e	1760	s_session_protocol_810d6e	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Views/TerminalWidget.cpp
 00811512	2772	s_session_protocol_811512	todo	
 0081214e	2039	CTerminalConfig_parse	todo	

@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1020 | 2.63% | 456876 | 5.96% |
+| 真实现 | 1022 | 2.64% | 459117 | 5.98% |
 | 半成品 | 30 | 0.08% | 13050 | 0.17% |
-| 引用档 | 2164 | 5.58% | 777694 | 10.14% |
-| 未触及(真工作) | 20522 | 52.96% | 5423832 | 70.70% |
+| 引用档 | 2169 | 5.60% | 779253 | 10.16% |
+| 未触及(真工作) | 20515 | 52.94% | 5420032 | 70.65% |
 | 异常清理块(非函数) | 13942 | 35.98% | 777627 | 10.14% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -198,6 +198,7 @@
 | `src/Widgets/Dialogs/LogDialogFace.h` | 1 | 1 | 0 |
 | `src/Widgets/Dialogs/MasterPasswordDialogFace.cpp` | 1 | 1 | 3 |
 | `src/Widgets/Dialogs/MasterPasswordDialogFace.h` | 1 | 1 | 0 |
+| `src/Widgets/Dialogs/OneKeyConfirm.h` | 2 | 0 | 6 |
 | `src/Widgets/Dialogs/OneKeyDeleteRow.cpp` | 2 | 0 | 4 |
 | `src/Widgets/Dialogs/OneKeyDeleteRow.h` | 2 | 0 | 5 |
 | `src/Widgets/Dialogs/OneKeyDialogPages.h` | 2 | 0 | 4 |
@@ -260,6 +261,7 @@
 | `src/Widgets/Dialogs/HelpDialogFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/MsgBoxFace.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Dialogs/MsgBoxFace.h` | 1 | 0 | 0 |
+| `src/Widgets/Dialogs/OneKeyConfirm.cpp` | 1 | 0 | 6 |
 | `src/Widgets/Dialogs/OneKeyDialogBuild.h` | 1 | 0 | 2 |
 | `src/Widgets/Dialogs/OneKeyDialogTabChanged.h` | 1 | 0 | 7 |
 | `src/Widgets/Dialogs/OneKeyOpenNameDialog.cpp` | 1 | 0 | 6 |
@@ -270,6 +272,7 @@
 | `src/Widgets/Dialogs/TableItemDialogFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/TableItemDialogFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/TitleLabelBuild.cpp` | 1 | 0 | 1 |
+| `src/Widgets/Dialogs/WindowsTableSync.h` | 1 | 0 | 1 |
 | `src/Widgets/Panes/OutputPane.h` | 1 | 0 | 9 |
 | `src/Widgets/Settings/PasteSettingsPageFace.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Settings/PasteSettingsPageFace.h` | 1 | 0 | 1 |
