@@ -13329,7 +13329,7 @@
 005247c5	55	FUN_005247c5	ref	src/Widgets/Bars/AddressBarFace.cpp,src/Widgets/Bars/AddressBarFace.h
 005247fc	52	FUN_005247fc	todo	
 00524830	44	FUN_00524830	todo	
-0052485c	165	AddressListModel_dtor	todo	
+0052485c	165	AddressListModel_dtor	real	
 00524902	178	AddressListModel_dtor_deleting	todo	
 005249c0	39	qt_byte_array_unref	todo	
 005249f0	39	qt_array_data_unref	todo	
@@ -17854,7 +17854,7 @@
 00696cc8	186	FUN_00696cc8	todo	
 00696d92	21	FUN_00696d92	todo	
 00696da8	21	FUN_00696da8	todo	
-00696dbe	208	ToolRunner_dtor	todo	
+00696dbe	208	ToolRunner_dtor	real	
 00696e8e	23	ToolRunner_dtor_deleting	todo	
 00696ea6	264	FUN_00696ea6	todo	
 00696fbe	222	FUN_00696fbe	todo	
@@ -19717,7 +19717,7 @@
 00753550	437	FUN_00753550	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h
 00753706	470	FUN_00753706	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h,src/Windows/Mux/MuxPaneView.h
 007538f6	121	FUN_007538f6	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h,src/Windows/Mux/MuxPaneView.h
-00753978	312	ApplicationTheme_dtor	todo	
+00753978	312	ApplicationTheme_dtor	real	
 00753ab0	23	ApplicationTheme_dtor_deleting	todo	
 00753ac8	40	FUN_00753ac8	ref	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h
 00753af0	32	FUN_00753af0	todo	
