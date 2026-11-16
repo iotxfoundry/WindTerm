@@ -18224,7 +18224,7 @@
 006be6dc	67	FUN_006be6dc	todo	
 006be720	268	FUN_006be720	todo	
 006be86e	137	FUN_006be86e	todo	
-006be908	573	s_text_pattern_6be908	todo	
+006be908	573	s_text_pattern_6be908	ref	src/Widgets/Dialogs/ExpectDialogRows.h
 006bebad	412	FUN_006bebad	todo	
 006bed62	85	FUN_006bed62	todo	
 006bedc0	342	FUN_006bedc0	todo	
@@ -18255,7 +18255,7 @@
 006c2878	1185	s_king__oneKeySSH_6c2878	todo	
 006c2dc6	1547	s_session_oneKey_6c2dc6	todo	
 006c348e	729	s_session__windows_6c348e	todo	
-006c37b0	997	expectDialog_saveRows	todo	
+006c37b0	997	expectDialog_saveRows	real	
 006c3c0e	653	FUN_006c3c0e	todo	
 006c3eb6	1223	s_terminal_expect_username_6c3eb6	todo	
 006c441a	372	FUN_006c441a	todo	
@@ -18315,7 +18315,7 @@
 006c7200	27	FUN_006c7200	todo	
 006c7220	27	FUN_006c7220	todo	
 006c723b	58	FUN_006c723b	todo	
-006c7280	2295	FUN_006c7280	ref	src/Widgets/Dialogs/ExpectDialogFace.cpp,src/Widgets/Dialogs/ExpectDialogFace.h
+006c7280	2295	FUN_006c7280	ref	src/Widgets/Dialogs/ExpectDialogFace.cpp,src/Widgets/Dialogs/ExpectDialogFace.h,src/Widgets/Dialogs/ExpectDialogRows.h
 006c7c20	50	FUN_006c7c20	todo	
 006c7c70	38	FUN_006c7c70	todo	
 006c7c96	4449	FUN_006c7c96	todo	

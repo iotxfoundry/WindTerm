@@ -2178,6 +2178,7 @@
 006bdced	src/Widgets/Dialogs/NameDialogFace.h
 006bdd62	src/Widgets/Dialogs/ExpectDialogFace.cpp
 006bdd62	src/Widgets/Dialogs/ExpectDialogFace.h
+006be908	src/Widgets/Dialogs/ExpectDialogRows.h
 006bfb8c	src/Widgets/Dialogs/ExpectDialogFace.cpp
 006bfc85	src/Widgets/Dialogs/ExpectDialogFace.cpp
 006bfcd0	src/Widgets/Dialogs/ExpectDialogFace.cpp
@@ -2185,6 +2186,7 @@
 006c7080	src/Widgets/Dialogs/TableItemDialogFace.h
 006c7280	src/Widgets/Dialogs/ExpectDialogFace.cpp
 006c7280	src/Widgets/Dialogs/ExpectDialogFace.h
+006c7280	src/Widgets/Dialogs/ExpectDialogRows.h
 006c955c	src/Widgets/Dialogs/PasswordDialogFace.cpp
 006c955c	src/Widgets/Dialogs/PasswordDialogFace.h
 006c9e70	src/Widgets/Dialogs/PasswordDialogFace.cpp
