@@ -64,3 +64,9 @@ void quickBarRefreshThunk(QWidget *quickbar)
 {
 	quickBarRefresh(static_cast<QuickBarFace *>(quickbar)); // s_king__config_56f866(*param_2)
 }
+
+// 出处:0x0056f0ef(128B)真身(闭包 impl):openQuickDialog(宿主, 空串)。
+void quickBarOpenDialogEmpty(QWidget *quickbar)
+{
+	quickBarOpenDialog(quickbar, QString()); // FUN_0056efde(host, shared_null)@0056f119
+}

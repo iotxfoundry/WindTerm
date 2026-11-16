@@ -37,3 +37,6 @@ void quickDialogOnFinished(QWidget *quickbar, void *dialog, int code);
 //   s_king__config_56f866(*param_2)。刷新主腿本体未转写 — 调用点以
 //   quickBarRefresh() 承接(见 QuickBarRefresh.h)。
 void quickBarRefreshThunk(QWidget *quickbar);
+
+// 0x0056f0ef(128B)真身(闭包):空串出参 → openQuickDialog(host,"")。
+void quickBarOpenDialogEmpty(QWidget *quickbar);
