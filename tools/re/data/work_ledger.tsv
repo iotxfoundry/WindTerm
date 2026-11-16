@@ -21919,7 +21919,7 @@
 007ea73c	152	FUN_007ea73c	ref	src/Sessions/Commanders/SuperCommander.cpp,src/Terminal/Screen.cpp,src/Terminal/Screen.h
 007ea7e6	32	FUN_007ea7e6	ref	src/Terminal/Screen.cpp,src/Terminal/Screen.h,src/Widgets/Views/TerminalWidget.cpp
 007ea806	71	FUN_007ea806	real	src/Terminal/Screen.cpp,src/Terminal/Screen.h
-007ea84e	805	palette_parseSchemeLine	todo	
+007ea84e	805	palette_parseSchemeLine	real	
 007eab83	191	FUN_007eab83	todo	
 007eac52	352	FUN_007eac52	ref	src/Terminal/Screen.cpp,src/Terminal/Screen.h
 007eadba	299	FUN_007eadba	todo	
