@@ -537,6 +537,35 @@ protected:
 //   水平头:setHighlightSections(true)/setStretchLastSection(true)/
 //     setSectionResizeMode(0 /*Interactive*/)/setDefaultAlignment(1);
 //   水平头 show()/垂直头 hide()。
+// ConnectionTriggerPageFace — kind 1 的"连接后触发"页。
+//
+// 出处:装配 FUN_006fde04(210B,见 TriggerPageFace 注释)、
+// ctor FUN_006fdf10(281B,**+0x38 = kind**);
+// dtor 0x006f66fe(29B)真身 ⇒ 只看得到 vptr 复位 + QWidget 析构;
+// deleting 0x006f673c(47B)真身:operator_delete(_, **0x48**)⇒ sizeof 0x48。
+// 元接口 = **TriggerPage 的**(QMetaObject 0x011a4c60,methods=1 signals=1
+//   `triggerEnabled`),本类无自有记录。
+//
+// 字段(装配 + ctor 双向实读):
+//   +0x38 int   kind(= 1)
+//   +0x40 0x78 件(TriggerActionWidget,由 FUN_006fdcde 造)
+//   ⇒ 0x40 + 8 = 0x48 = sizeof,自洽。
+//
+// ⚠ dtor 只有 29B(零释放),而 +0x40 是 new 出来的 0x78 件 ——
+//   说明该件以 `this` 为父,走 QObject 树释放,**不在 dtor 里**。
+class ConnectionTriggerPageFace : public TriggerPageFace {
+	Q_OBJECT
+public:
+	explicit ConnectionTriggerPageFace(QWidget *parent = nullptr); // FUN_006fdf10
+	~ConnectionTriggerPageFace() override;                         // 0x006f66fe
+
+	void assembleConnectionPage(); // FUN_006fde04
+
+private:
+	int m_kind38 = 1;              // +0x38
+	QWidget *m_action40 = nullptr; // +0x40(0x78 件,父子链释放)
+};
+
 namespace TriggerWidgetKit {
 void setupTable(QTableWidget *table, const QStringList &labels);
 
