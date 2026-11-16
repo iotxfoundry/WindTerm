@@ -3156,6 +3156,7 @@
 0075c6c6	src/Widgets/Controls/SearchEditFace.h
 0075cfcc	src/App/SuperApplicationFace.cpp
 0075d0a4	src/App/SuperApplicationFace.cpp
+0075d0ac	src/Sessions/Transports/ProxySetup.h
 0075d108	src/App/SuperApplicationFace.cpp
 0075d22e	src/App/SuperApplicationFace.cpp
 0075d3f8	src/App/SuperApplicationFace.cpp
@@ -3275,6 +3276,7 @@
 00760ffe	src/App/SuperApplicationFace.cpp
 00760ffe	src/Widgets/Dialogs/ProfileDialogFace.cpp
 00760ffe	src/Widgets/Dialogs/ProfileDialogFace.h
+0076185e	src/Sessions/Transports/ProxySetup.h
 007625b6	src/App/StartupChain.cpp
 007626ce	src/App/StartupChain.cpp
 007626ce	src/App/StartupChain.h

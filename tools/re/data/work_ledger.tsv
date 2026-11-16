@@ -15756,7 +15756,7 @@
 005ebb74	128	s_SearchPane_5ebb74	todo	
 005ebbfc	154	FUN_005ebbfc	todo	
 005ebc9e	543	s_ExplorerPane_5ebc9e	todo	
-005ebede	998	scriptcmd_dispatchBuffer	todo	
+005ebede	998	scriptcmd_dispatchBuffer	real	
 005ec2dc	547	FUN_005ec2dc	todo	
 005ec510	1	FUN_005ec510	todo	
 005ec512	22	FUN_005ec512	todo	
@@ -19841,7 +19841,7 @@
 0075d02a	76	FUN_0075d02a	todo	
 0075d07e	38	FUN_0075d07e	todo	
 0075d0a4	7	FUN_0075d0a4	ref	src/App/SuperApplicationFace.cpp
-0075d0ac	84	FUN_0075d0ac	todo	
+0075d0ac	84	FUN_0075d0ac	ref	src/Sessions/Transports/ProxySetup.h
 0075d108	278	FUN_0075d108	ref	src/App/SuperApplicationFace.cpp
 0075d22e	409	s_ShowFolders_75d22e	ref	src/App/SuperApplicationFace.cpp
 0075d3f8	237	FUN_0075d3f8	ref	src/App/SuperApplicationFace.cpp
@@ -19886,7 +19886,7 @@
 00760ffe	467	FUN_00760ffe	ref	src/App/StartupChain.cpp,src/App/SuperApplicationFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.h
 007611f5	92	FUN_007611f5	todo	
 0076125a	1467	urls_expandFiles	todo	
-0076185e	209	FUN_0076185e	todo	
+0076185e	209	FUN_0076185e	ref	src/Sessions/Transports/ProxySetup.h
 00761950	903	s_application_masterPassword_761950	todo	
 00761d5c	404	s_application_proxyPassword_761d5c	todo	
 00761f36	387	s_application_proxyPassword_761f36	todo	
@@ -23749,7 +23749,7 @@
 00876346	9	TcpBridge_vt15	qtplumb	
 00876350	99	FUN_00876350	todo	
 008763bc	18	FUN_008763bc	todo	
-008763ce	922	net_applyProxyType	todo	
+008763ce	922	net_applyProxyType	real	
 00876780	218	s_ProxyCommand_876780	ref	src/Sessions/Bridges/ProxyCommandSocket.h
 0087685a	9	FUN_0087685a	ref	src/Sessions/Bridges/ProxyCommandSocket.h,src/Sessions/Bridges/TelnetBridge.cpp,src/Sessions/Bridges/TelnetBridge.h,src/Sessions/Transports/TelnetSession.cpp
 00876864	23	FUN_00876864	real	src/Sessions/Bridges/ProxyCommandSocket.h,src/Sessions/Bridges/TcpBridge.cpp,src/Sessions/Bridges/TcpBridge.h,src/Sessions/Bridges/TelnetBridge.cpp,src/Sessions/Bridges/TelnetBridge.h
