@@ -13952,7 +13952,7 @@
 0055eb9a	156	FUN_0055eb9a	todo	
 0055ec36	365	FUN_0055ec36	todo	
 0055edac	54	FUN_0055edac	todo	
-0055ede2	456	FUN_0055ede2	todo	
+0055ede2	456	FUN_0055ede2	ref	src/Widgets/Bars/QuickCommands.h
 0055efaa	34	FUN_0055efaa	todo	
 0055efcc	28	FUN_0055efcc	todo	
 0055efe8	327	FUN_0055efe8	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h
@@ -18389,14 +18389,14 @@
 006cf644	183	FUN_006cf644	todo	
 006cf704	205	FUN_006cf704	todo	
 006cf7d1	127	FUN_006cf7d1	ref	src/Widgets/Dialogs/QuickDialogFace.cpp
-006cf858	190	s_quickbar_showMultipleGroups_6cf858	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
-006cf926	190	s_quickbar_showGroupTitle_6cf926	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
-006cf9f5	190	s_quickbar_showCommandsInOrder_6cf9f5	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
+006cf858	190	s_quickbar_showMultipleGroups_6cf858	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h,src/Widgets/Bars/QuickBarConfigSlots.h
+006cf926	190	s_quickbar_showGroupTitle_6cf926	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h,src/Widgets/Bars/QuickBarConfigSlots.cpp,src/Widgets/Bars/QuickBarConfigSlots.h
+006cf9f5	190	s_quickbar_showCommandsInOrder_6cf9f5	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h,src/Widgets/Bars/QuickBarConfigSlots.h
 006cfac6	356	FUN_006cfac6	todo	
-006cfc46	214	s_quick_uuid_6cfc46	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
-006cfd2c	157	FUN_006cfd2c	todo	
-006cfdd9	98	FUN_006cfdd9	todo	
-006cfe3b	85	FUN_006cfe3b	todo	
+006cfc46	214	s_quick_uuid_6cfc46	ref	src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h,src/Widgets/Bars/QuickCommands.cpp
+006cfd2c	157	FUN_006cfd2c	real	src/Widgets/Bars/QuickCommands.h
+006cfdd9	98	FUN_006cfdd9	real	
+006cfe3b	85	FUN_006cfe3b	real	
 006cfe98	1230	FUN_006cfe98	stub	src/Widgets/Dialogs/QuickDialogFace.cpp,src/Widgets/Dialogs/QuickDialogFace.h
 006d0366	145	FUN_006d0366	todo	
 006d0408	21	FUN_006d0408	todo	
@@ -32008,7 +32008,7 @@
 00aee810	138	FUN_00aee810	todo	
 00aee8a0	114	json_value_swap	todo	
 00aee920	63	json_tokenSwap	todo	
-00aee960	111	FUN_00aee960	todo	
+00aee960	111	FUN_00aee960	ref	src/Widgets/Bars/QuickCommands.cpp,src/Widgets/Bars/QuickCommands.h
 00aee9d0	5	FUN_00aee9d0	ref	src/Editor/Config/ConfigBridge.cpp
 00aee9e0	931	FUN_00aee9e0	todo	
 00aeede0	49	FUN_00aeede0	todo	
