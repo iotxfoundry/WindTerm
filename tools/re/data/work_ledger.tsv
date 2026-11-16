@@ -27853,7 +27853,7 @@
 00951ed9	361	FUN_00951ed9	cleanup	
 00952042	70	FUN_00952042	todo	
 00952088	135	FUN_00952088	ref	src/Editor/Engine/EditorEngine.cpp
-0095210f	226	FUN_0095210f	cleanup	
+0095210f	226	FUN_0095210f	ref	src/Editor/Config/SchemeTheme.h
 009521f2	179	FUN_009521f2	todo	
 009522a6	390	FUN_009522a6	todo	
 00952430	29	RGBAImage_metaObject	qtplumb	
@@ -29156,8 +29156,8 @@
 009bad6e	40	FUN_009bad6e	todo	
 009bad96	1343	s_text_preferThemeFonts_9bad96	todo	
 009bb36d	396	FUN_009bb36d	todo	
-009bb4fa	8683	FUN_009bb4fa	todo	
-009bd8f6	2602	scheme_themeParse	todo	
+009bb4fa	8683	FUN_009bb4fa	ref	src/Editor/Config/SchemeTheme.cpp,src/Editor/Config/SchemeTheme.h
+009bd8f6	2602	scheme_themeParse	real	
 009be3e8	19	FUN_009be3e8	todo	
 009be3fc	37	FUN_009be3fc	todo	
 009be422	81	FUN_009be422	todo	
@@ -29199,7 +29199,7 @@
 009c1972	440	FUN_009c1972	todo	
 009c1b30	4273	FUN_009c1b30	todo	
 009c2fa0	225	FUN_009c2fa0	todo	
-009c3090	2218	FUN_009c3090	todo	
+009c3090	2218	FUN_009c3090	ref	src/Editor/Config/SchemeTheme.cpp,src/Editor/Config/SchemeTheme.h
 009c393a	235	FUN_009c393a	todo	
 009c3a26	353	FUN_009c3a26	todo	
 009c3bba	55	FUN_009c3bba	cleanup	

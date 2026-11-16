@@ -7101,6 +7101,7 @@
 009502de	src/Editor/Engine/EditorContext.h
 009502de	src/Editor/Engine/EditorEngine.cpp
 00952088	src/Editor/Engine/EditorEngine.cpp
+0095210f	src/Editor/Config/SchemeTheme.h
 00955042	src/Widgets/Controls/CompleteListFace.h
 00955368	src/Editor/Engine/EditorEngine.cpp
 00955856	src/Widgets/Controls/CompleteModelFace.h
@@ -7398,6 +7399,10 @@
 009b9c0e	src/App/ApplicationTheme.cpp
 009ba94c	src/Editor/Engine/EditorEngine.cpp
 009ba966	src/Editor/Engine/EditorEngine.cpp
+009bb4fa	src/Editor/Config/SchemeTheme.cpp
+009bb4fa	src/Editor/Config/SchemeTheme.h
+009c3090	src/Editor/Config/SchemeTheme.cpp
+009c3090	src/Editor/Config/SchemeTheme.h
 009c3e06	src/Actions/UndoListActionFace.cpp
 009c3e06	src/Actions/UndoListActionFace.h
 009c7114	src/Editor/Engine/EditorContext.h
