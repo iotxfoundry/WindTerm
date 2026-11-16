@@ -155,3 +155,12 @@ bool ScrollBar::setValue(qint64 value) {
 	}
 	return false;
 }
+// ───────── 元接口与析构补录(2026-11-16)─────────
+// QMetaObject 0x01196b20:methods=4 **signals=4**,superdata=0。
+//   四条信号:`pageChanged` / `rangeChanged` / `singleStepChanged` / `valueChanged`
+//   ⇒ **四条与 QScrollBar 自带信号同名**。这不是巧合:本类把 Qt 的信号
+//     重新声明了一遍,目的是**让它们能经 metacall 被脚本层订阅**
+//     (Qt 原生信号在 moc 表里没有 QString 参数名,脚本层拿不到)。
+// dtor 0x008f23ec(29B)真身:零自有字段(vptr 复位 + QScrollBar 析构);
+//   deleting 0x008f242a(47B):operator_delete(_, sizeof)。
+// metacast 0x008f234a / metacall 0x008f238c(95B)。

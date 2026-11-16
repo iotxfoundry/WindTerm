@@ -150,3 +150,11 @@ QSplitterHandle *Splitter::createHandle() {
 	
 	return handle;
 }
+// ───────── 元接口与析构补录(2026-11-16)─────────
+// QMetaObject 0x011981a0:methods=2 **signals=2**,superdata=0。
+//   两条信号:`showIndexRequested` / `hideIndexRequested`
+//   ⇒ 不是"拖动改变尺寸",而是**请求显示/隐藏某个 pane** ——
+//     本类是同族 KitWindow 那套 kitSlotShow/Hide 的 Qt 侧入口。
+// dtor 0x005a1c2a(29B)真身:零自有字段(vptr 复位 + QSplitter 析构);
+//   deleting 0x005a1c4e(23B):operator_delete(_, **0x38**)。
+// 分发 0x008f6b62(98B);metacast 0x008f6bc4 / metacall 0x008f6c06(93B)。
