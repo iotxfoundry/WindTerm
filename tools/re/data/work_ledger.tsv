@@ -15527,7 +15527,7 @@
 005d7c1e	9	FUN_005d7c1e	ref	src/App/StateStore.h
 005d7c28	191	FUN_005d7c28	todo	
 005d7cf8	174	FUN_005d7cf8	ref	src/Actions/ActionRegistryFace.cpp,src/Actions/ActionRegistryFace.h,src/App/StartupChain.cpp,src/Editor/Config/CTerminalConfig.cpp,src/Editor/Engine/KeymapEngine.cpp,src/Editor/Engine/KeymapEngine.h
-005d7dae	438	cfg_ensureProfileDir	ref	src/App/StartupChain.cpp,src/App/StateStore.cpp,src/Editor/Config/KitRecentHistory.cpp,src/Editor/Engine/KeymapEngine.cpp,src/Editor/Engine/KeymapEngine.h,src/Sessions/Core/SuperSessionPrivate.cpp
+005d7dae	438	cfg_ensureProfileDir	ref	src/App/StartupChain.cpp,src/App/StateStore.cpp,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp,src/Editor/Engine/KeymapEngine.cpp,src/Editor/Engine/KeymapEngine.h,src/Sessions/Core/SuperSessionPrivate.cpp
 005d7f8e	782	s_wind_config_5d7f8e	ref	src/Editor/Config/CTerminalConfig.cpp
 005d82ce	590	s_wind_variables_5d82ce	todo	
 005d8546	451	s_profile_config_5d8546	todo	
@@ -15603,7 +15603,7 @@
 005dfc2c	2122	lexer_scanDir	real	
 005e050e	614	FUN_005e050e	todo	
 005e0784	3693	s_text_useTabPosition_5e0784	todo	
-005e1732	472	CEditorConfig_h5e1732	real	
+005e1732	472	CEditorConfig_h5e1732	real	src/Editor/Config/ConfigProfilePaths.cpp
 005e1932	28	CEditorConfig_dtor	todo	
 005e194e	5	CEditorConfig_vt5	real	
 005e1954	5	CEditorConfig_vt6	real	
@@ -19826,7 +19826,7 @@
 0075c40d	74	FUN_0075c40d	ref	src/App/StartupChain.cpp
 0075c458	24	global_setting_get	ref	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 0075c470	15	FUN_0075c470	todo	
-0075c480	80	FUN_0075c480	real	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h,src/Editor/Config/CTerminalConfig.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
+0075c480	80	FUN_0075c480	real	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h,src/Editor/Config/CTerminalConfig.cpp,src/Editor/Config/TerminalConfigSignalFace.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h
 0075c4d0	408	s_application_windowOpacity_75c4d0	ref	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 0075c6a0	37	FUN_0075c6a0	ref	src/App/SuperApplicationFace.cpp
 0075c6c6	81	FUN_0075c6c6	ref	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
@@ -22213,7 +22213,7 @@
 008086d0	198	FUN_008086d0	ref	src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h,src/Windows/Kit/KitWindowFactory.h
 008087a6	669	FUN_008087a6	todo	
 00808a8e	4353	FUN_00808a8e	todo	
-00809b90	432	FUN_00809b90	real	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.cpp,src/Editor/Config/CTerminalConfig.h
+00809b90	432	FUN_00809b90	real	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.cpp,src/Editor/Config/CTerminalConfig.h,src/Editor/Config/TerminalConfigSignalFace.cpp
 00809d78	121	FUN_00809d78	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.cpp,src/Editor/Config/CTerminalConfig.h,src/Sessions/Core/SuperSessionPrivate.cpp,src/Terminal/Screen.cpp,src/Windows/Kit/KitWindowFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
 00809dfa	680	CTerminalConfig_vt7	qtplumb	
 0080a0a2	23	CTerminalConfig_vt8	qtplumb	
@@ -24230,28 +24230,28 @@
 008a55b0	390	FUN_008a55b0	ref	src/Widgets/Panes/PaneVariantCast.cpp
 008a5750	1	CGlobalConfig_vt14	qtplumb	
 008a5752	124	FUN_008a5752	todo	
-008a57ce	8	FUN_008a57ce	todo	
-008a57d6	9	CTerminalConfig_h8a57d6	qtplumb	
-008a57e0	1	FUN_008a57e0	todo	
-008a57e2	21	FUN_008a57e2	todo	
-008a57f8	17	FUN_008a57f8	todo	
+008a57ce	8	FUN_008a57ce	stub	
+008a57d6	9	CTerminalConfig_h8a57d6	real	
+008a57e0	1	FUN_008a57e0	stub	
+008a57e2	21	FUN_008a57e2	real	
+008a57f8	17	FUN_008a57f8	real	
 008a580a	12	FUN_008a580a	real	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
 008a5816	202	FUN_008a5816	todo	
-008a58f0	390	FUN_008a58f0	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
-008a5a8e	489	FUN_008a5a8e	real	src/Editor/Config/KitRecentHistory.cpp
+008a58f0	390	FUN_008a58f0	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/ConfigProfilePaths.cpp
+008a5a8e	489	FUN_008a5a8e	real	src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp
 008a5c98	387	FUN_008a5c98	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
 008a5e36	5037	qlist_mapnodes_dispose	todo	
-008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Windows/Kit/KitWindowFactory.cpp
+008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/TerminalConfigSignalFace.cpp,src/Windows/Kit/KitWindowFactory.cpp
 008a7406	8355	cglobalconfig_destructor_full	todo	
 008a94aa	572	CKitConfig_dtor_deleting	real	
 008a971e	646	FUN_008a971e	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
-008a99de	800	FUN_008a99de	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/KitRecentHistory.cpp,src/Windows/Kit/KitWindowFactory.h
+008a99de	800	FUN_008a99de	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp,src/Windows/Kit/KitWindowFactory.h
 008a9d3c	1489	s_FilterEdit_8a9d3c	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
-008aa39e	800	FUN_008aa39e	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/KitRecentHistory.cpp,src/Windows/Kit/KitWindowFactory.h
-008aa6fc	363	FUN_008aa6fc	real	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/KitRecentHistory.cpp
+008aa39e	800	FUN_008aa39e	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp,src/Windows/Kit/KitWindowFactory.h
+008aa6fc	363	FUN_008aa6fc	real	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp
 008aa890	5	thunk_FUN_008aa6fc	todo	
 008aa896	78	FUN_008aa896	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
-008aa8e4	265	FUN_008aa8e4	real	src/Editor/Config/KitRecentHistory.cpp
+008aa8e4	265	FUN_008aa8e4	real	src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp
 008aaa0e	5	thunk_FUN_008aa8e4	ref	src/Editor/Config/KitRecentHistory.cpp
 008aaa14	26	FUN_008aaa14	todo	
 008aaa2e	1	FUN_008aaa2e	todo	
@@ -31484,11 +31484,11 @@
 00a856e0	559	FUN_00a856e0	todo	
 00a85960	1495	FUN_00a85960	todo	
 00a85f50	18	FUN_00a85f50	todo	
-00a85f62	385	FUN_00a85f62	ref	src/Windows/Mux/MuxPaneGroup.h,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
+00a85f62	385	FUN_00a85f62	ref	src/Editor/Config/TerminalConfigSignalFace.cpp,src/Windows/Mux/MuxPaneGroup.h,src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
 00a860f4	33	FUN_00a860f4	todo	
 00a86116	43	FUN_00a86116	todo	
-00a86142	57	FUN_00a86142	ref	src/Editor/Config/CGlobalConfigFace.h
-00a86184	1528	variantmap_set	ref	src/App/StateStore.h
+00a86142	57	FUN_00a86142	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/TerminalConfigSignalFace.cpp
+00a86184	1528	variantmap_set	ref	src/App/StateStore.h,src/Editor/Config/TerminalConfigSignalFace.cpp
 00a867c0	111	FUN_00a867c0	todo	
 00a86830	245	FUN_00a86830	todo	
 00a86926	50	FUN_00a86926	todo	

@@ -19,14 +19,14 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 996 | 2.57% | 451502 | 5.89% |
-| 半成品 | 30 | 0.08% | 13006 | 0.17% |
-| 引用档 | 2132 | 5.50% | 770235 | 10.04% |
-| 未触及(真工作) | 20577 | 53.10% | 5436019 | 70.86% |
+| 真实现 | 1000 | 2.58% | 451939 | 5.89% |
+| 半成品 | 32 | 0.08% | 13015 | 0.17% |
+| 引用档 | 2131 | 5.50% | 769845 | 10.04% |
+| 未触及(真工作) | 20573 | 53.09% | 5435972 | 70.86% |
 | 异常清理块(非函数) | 13943 | 35.98% | 778317 | 10.15% |
-| Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
+| Qt 元数据桩(非逆向对象) | 1069 | 2.76% | 222347 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
-| **真工作分母** | **23735** | — | — | — |
+| **真工作分母** | **23736** | — | — | — |
 
 > 真工作分母 = 合计 − 异常清理块 − Qt 元数据桩。「未触及(真工作)」一栏才是真正的待办量。
 
@@ -65,17 +65,17 @@
 | `src/Sessions/Transfers/Modem.cpp` | 18 | 0 | 14 |
 | `src/Sessions/Transfers/Modem.h` | 17 | 1 | 4 |
 | `src/Sessions/Transfers/XYModem.h` | 17 | 1 | 3 |
+| `src/Editor/Config/CGlobalConfigFace.h` | 17 | 0 | 23 |
 | `src/Sessions/Core/WorkspaceLoader.h` | 17 | 0 | 31 |
 | `src/Sessions/Transfers/XYModem.cpp` | 17 | 0 | 0 |
 | `src/Windows/Kit/KitBar.cpp` | 17 | 0 | 13 |
 | `src/Windows/Kit/KitDockFace.cpp` | 17 | 0 | 18 |
-| `src/Editor/Config/CGlobalConfigFace.h` | 16 | 0 | 24 |
 | `src/Windows/Kit/KitWindowFactory.cpp` | 16 | 0 | 5 |
 | `src/Windows/Mux/MuxPaneView.h` | 16 | 0 | 14 |
 | `src/Actions/ActionFactory.cpp` | 15 | 0 | 3 |
 | `src/App/StartupChain.h` | 14 | 0 | 17 |
+| `src/Editor/Config/CGlobalConfigFace.cpp` | 14 | 0 | 14 |
 | `src/Editor/Engine/SuperKeymap.h` | 14 | 0 | 22 |
-| `src/Editor/Config/CGlobalConfigFace.cpp` | 13 | 0 | 15 |
 | `src/Editor/Config/DeepEngineFace.cpp` | 13 | 0 | 19 |
 | `src/Editor/Config/DeepEngineFace.h` | 13 | 0 | 19 |
 | `src/Sessions/Transfers/ZModem.cpp` | 13 | 0 | 4 |
@@ -122,6 +122,7 @@
 | `src/App/ApplicationTheme.cpp` | 5 | 0 | 10 |
 | `src/App/ApplicationTheme.h` | 5 | 0 | 1 |
 | `src/Editor/Config/CTerminalConfig.cpp` | 5 | 0 | 7 |
+| `src/Editor/Config/ConfigProfilePaths.cpp` | 5 | 0 | 4 |
 | `src/Editor/Engine/MatchEngine.h` | 5 | 0 | 27 |
 | `src/Sessions/Commanders/TelnetCommander.h` | 5 | 0 | 11 |
 | `src/Widgets/Controls/SplitterGroup.cpp` | 5 | 0 | 9 |
@@ -176,6 +177,7 @@
 | `src/Widgets/Dialogs/TriggerActionDialogFace.h` | 2 | 1 | 1 |
 | `src/Widgets/Panes/PaneVariantCast.cpp` | 2 | 1 | 17 |
 | `src/Widgets/Settings/SettingsFace.h` | 3 | 0 | 0 |
+| `src/Editor/Config/TerminalConfigSignalFace.cpp` | 2 | 0 | 4 |
 | `src/Editor/Engine/ENodes.h` | 2 | 0 | 51 |
 | `src/Editor/Engine/MatchEngine.cpp` | 2 | 0 | 15 |
 | `src/Sessions/Transfers/XModem.cpp` | 2 | 0 | 1 |
@@ -336,7 +338,7 @@
 | `ButtonBar` | `src/Widgets/Bars/ButtonBarFace.h` | 0 | 0 |
 | `ButtonBarPanel` | `src/Widgets/Bars/ButtonBarPanelFace.h` | 0 | 0 |
 | `CEditorConfig` | `src/Editor/Config/CEditorConfigFace.h` | 0 | 0 |
-| `CGlobalConfig` | `src/Editor/Config/CGlobalConfigFace.h` | 16 | 0 |
+| `CGlobalConfig` | `src/Editor/Config/CGlobalConfigFace.h` | 17 | 0 |
 | `CKitConfig` | `src/Editor/Config/CKitConfigFace.h` | 1 | 0 |
 | `CTerminalConfig` | `src/Editor/Config/CTerminalConfig.h` | 3 | 0 |
 | `CaptureGroupsButton` | `src/Widgets/Settings/TriggerPageFace.h` | 38 | 0 |
@@ -484,7 +486,7 @@
 | `SftpFileSystemItem` | `src/Widgets/Views/SftpFileSystemItemFace.h` | 0 | 0 |
 | `SftpFolder` | `src/Sessions/Transfers/SftpFolderFace.h` | 0 | 0 |
 | `SftpTransfer` | `src/Sessions/Transfers/SftpTransferFace.h` | 0 | 0 |
-| `SharedConfigHandler` | `src/Editor/Config/CGlobalConfigFace.h` | 16 | 0 |
+| `SharedConfigHandler` | `src/Editor/Config/CGlobalConfigFace.h` | 17 | 0 |
 | `ShellBridge` | `src/Sessions/Bridges/ShellBridge.h` | 0 | 0 |
 | `ShellCommander` | `src/Sessions/Commanders/ShellCommander.h` | 0 | 0 |
 | `ShellExecutor` | `src/Sessions/Core/ShellExecutorFace.h` | 0 | 0 |
