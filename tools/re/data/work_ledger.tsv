@@ -30007,7 +30007,7 @@
 00a10472	16	FUN_00a10472	ref	src/Editor/Engine/MarkersStore.h
 00a10482	55	FUN_00a10482	ref	src/Editor/Engine/MarkersStore.h
 00a104ba	143	FUN_00a104ba	todo	
-00a1054a	968	scanner_freeEntries	todo	
+00a1054a	968	scanner_freeEntries	real	
 00a10912	23	FUN_00a10912	todo	
 00a1092a	403	FUN_00a1092a	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/MarkersStore.h
 00a10ad0	49	FUN_00a10ad0	todo	
