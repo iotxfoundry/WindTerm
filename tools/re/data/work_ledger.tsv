@@ -31462,7 +31462,7 @@
 00a84740	385	FUN_00a84740	todo	
 00a848d6	187	FUN_00a848d6	ref	src/Editor/Engine/MatchEngine.h
 00a849a5	295	FUN_00a849a5	todo	
-00a84ade	1556	xpr_compileStr	todo	
+00a84ade	1556	xpr_compileStr	real	
 00a8512e	1151	FUN_00a8512e	todo	
 00a855c5	8	FUN_00a855c5	todo	
 00a855ce	1	FUN_00a855ce	todo	
