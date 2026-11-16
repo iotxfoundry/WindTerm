@@ -7288,11 +7288,13 @@
 00974856	src/Editor/Engine/EditorEngine.cpp
 00974b5e	src/Editor/Engine/EditorEngine.cpp
 00974d18	src/Editor/Engine/EditorEngine.cpp
+00974d18	src/Editor/Engine/EditorSelection.h
 009753ca	src/Editor/Engine/EditorEngine.cpp
 0097557e	src/Editor/Engine/EditorSelection.h
 00975bb8	src/Editor/Engine/EditorEngine.cpp
 00975bc6	src/Editor/Engine/EditorEngine.cpp
 0097710e	src/Editor/Engine/EditorEngine.cpp
+0097710e	src/Editor/Engine/EditorSelection.h
 009783fa	src/Editor/Engine/EditorEngine.cpp
 009786fa	src/Editor/Engine/EditorEngine.cpp
 0097a2a4	src/Editor/Engine/EditorEngine.cpp

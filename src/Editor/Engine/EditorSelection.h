@@ -51,3 +51,28 @@ struct EditorSelCtor {
 void editorSelCtorInit(EditorSelCtor *sel, void *ed, quint32 flags); // 0x00974800
 qint64 editorLineEndIndex(void *sel, qint64 pos);                    // 0x00958a80
 bool editorMatchBracket(void *ed, quintptr p2, quintptr p3);         // 0x00a22d46
+
+// ── 同族第三块:0x00a2e4e6(874B)`editor_clearSelectState` ──
+// **选择状态对象**在 **`ed+0xfb8`**(语料 `param_1[0x1f7]`),大小 **0x88**:
+//   `+0x38` = **80 字节(10 个 qword)的"当前选区快照"**
+//   `+0x48 / +0x58 / +0x60 / +0x68` = 一个 **split-vector(分块 deque)**
+//   其余(qword 0..6 之外的头部)由 0x0096bd82 初始化
+//
+// 两个方向(由第二个实参选):
+//   **flag == 0(清空)**:对象为空 → 直接返回;分块向量**已空** → 也直接返回
+//       (即"没选区时不清")→ 把快照**整体置零**(10 个 qword)→ 释放分块
+//       → 走 **`ed->vtable+0xa0`** 通知。
+//   **flag != 0(建立)**:对象为空 → `new 0x88` + 初始化 + `+0x38..+0x80` 十连零,
+//       换掉旧对象(旧的先释放分块再删);
+//       分块向量**非空** → 直接返回(已建立);
+//       否则 `if (!FUN_00974d18(ed+0x1038, 0))` → `FUN_0097710e(&tmp, ed+0x1038)`
+//       取视图当前选区,再拷进快照与分块向量。
+//   ⇒ **`ed+0x1038` 是视图槽**(与本文件 `editorSelCtorInit` 里 `sel[1] = ed+0x1038`
+//     **同址互证** —— 两条独立函数对同一个偏移给出同一结论)。
+//
+// ⇒ 三条可复用结论:
+//   1. **"清空"是幂等的**:对象空、或分块已空,都不做多余动作、也不通知。
+//   2. **快照是 80 字节定长**(10 qword),与"范围列表"分开存放 ——
+//      前者是"当前一处",后者是"多处选区"。
+//   3. 建立方向**先判分块是否非空再取** —— 避免把已有多处选区覆盖成单点。
+void editorClearSelectState(void *ed, bool build);

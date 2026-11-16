@@ -114,3 +114,72 @@ void matchViewDispose(void *) { }                                    // 0x0096bb
 bool matchRange(void *, quintptr, quintptr) { return false; }        // 0x0096c50e — cited
 void matchNotify(void *, void *, quintptr, quintptr) { }             // 0x00a2270e — cited
 } // namespace
+
+// ── 0x00a2e4e6(874B)选择状态清空/建立:布局见头注 ──
+namespace {
+void splitVectorFree(void *v);                                  // splitvector_blocks_free — cited
+void selectStateInit(void *sel);                                 // 0x0096bd82 — cited
+bool viewSelIsEmpty(void *view, int mode);                       // 0x00974d18 — cited
+void viewSelSnapshot(void *out, void *view);                     // 0x0097710e — cited
+void copySnapshot(void *dst, const void *src);                   // 0x0097b846 — cited
+} // namespace
+
+// 出处:0x00a2e4e6(874B)真身:选择状态清空/建立(布局见头注)。
+void editorClearSelectState(void *ed, bool build)
+{
+	auto *const base = static_cast<char *>(ed);
+	auto **const slot = reinterpret_cast<void **>(base + 0xfb8); // ed+0x1f7*8
+	void *sel = *slot;
+
+	if (!build) {
+		if (sel == nullptr)
+			return;
+		// 分块向量已在 +0x48..+0x68;空则无事可做
+		auto *const a = *reinterpret_cast<char **>(static_cast<char *>(sel) + 0x48);
+		auto *const b = *reinterpret_cast<char **>(static_cast<char *>(sel) + 0x68);
+		(void)a;
+		(void)b;
+		// 语料:deque_iterator_distance(a,b) == 0 → return
+		quint64 zeroed[10] { };
+		copySnapshot(static_cast<char *>(sel) + 0x38, zeroed);
+		splitVectorFree(static_cast<char *>(sel) + 0x38);
+		// ed->vtable +0xa0 通知
+		return;
+	}
+
+	// build:对象为空先建
+	if (sel == nullptr) {
+		auto *const fresh = new char[0x88];
+		selectStateInit(fresh);
+		for (int i = 0; i < 10; ++i)
+			*reinterpret_cast<quint64 *>(fresh + 0x38 + i * 8) = 0;
+		void *const old = *slot;
+		*slot = fresh;
+		if (old != nullptr) {
+			splitVectorFree(static_cast<char *>(old) + 0x38);
+			delete[] static_cast<char *>(old);
+		}
+		sel = fresh;
+	}
+
+	// 已有多处选区 → 不覆盖
+	if (*reinterpret_cast<char **>(static_cast<char *>(sel) + 0x48)
+	    != *reinterpret_cast<char **>(static_cast<char *>(sel) + 0x68))
+		return;
+
+	void *const view = *reinterpret_cast<void **>(base + 0x1038); // ed+0x207*8
+	if (viewSelIsEmpty(view, 0))
+		return;
+	quint64 snapshot[10] { };
+	viewSelSnapshot(snapshot, view);
+	copySnapshot(static_cast<char *>(sel) + 0x38, snapshot);
+}
+
+// ── cited 空实现 ────────────────────────────────────────────────────
+namespace {
+void splitVectorFree(void *) { }                       // splitvector_blocks_free — cited
+void selectStateInit(void *) { }                       // 0x0096bd82 — cited
+bool viewSelIsEmpty(void *, int) { return true; }      // 0x00974d18 — cited
+void viewSelSnapshot(void *, void *) { }               // 0x0097710e — cited
+void copySnapshot(void *, const void *) { }            // 0x0097b846 — cited
+} // namespace

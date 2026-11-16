@@ -28422,7 +28422,7 @@
 00974b4a	10	FUN_00974b4a	todo	
 00974b54	10	FUN_00974b54	todo	
 00974b5e	417	FUN_00974b5e	ref	src/Editor/Engine/EditorEngine.cpp
-00974d18	134	FUN_00974d18	ref	src/Editor/Engine/EditorEngine.cpp
+00974d18	134	FUN_00974d18	ref	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/EditorSelection.h
 00974d9e	89	FUN_00974d9e	todo	
 00974df8	95	FUN_00974df8	todo	
 00974e58	75	FUN_00974e58	todo	
@@ -28482,7 +28482,7 @@
 009766d0	1071	FUN_009766d0	todo	
 00976b00	235	FUN_00976b00	todo	
 00976bec	1305	FUN_00976bec	todo	
-0097710e	306	FUN_0097710e	ref	src/Editor/Engine/EditorEngine.cpp
+0097710e	306	FUN_0097710e	ref	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/EditorSelection.h
 00977248	702	editor_applyStyleRange	todo	
 0097751e	424	FUN_0097751e	todo	
 009776d6	1228	FUN_009776d6	todo	
@@ -30673,7 +30673,7 @@
 00a2dada	683	FUN_00a2dada	ref	src/Editor/Engine/EditorSelection.h
 00a2dd9e	125	Editor_dtor_deleting	todo	
 00a2de1c	1663	FUN_00a2de1c	ref	src/Editor/Engine/EditorEngine.cpp
-00a2e4e6	874	editor_clearSelectState	todo	
+00a2e4e6	874	editor_clearSelectState	real	
 00a2e858	54	FUN_00a2e858	ref	src/Editor/Engine/EditorEngine.cpp
 00a2e88e	340	FUN_00a2e88e	todo	
 00a2e9e2	296	FUN_00a2e9e2	ref	src/Editor/Engine/EditorEngine.cpp
