@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 994 | 2.57% | 441498 | 5.76% |
+| 真实现 | 996 | 2.57% | 442767 | 5.77% |
 | 半成品 | 30 | 0.08% | 13050 | 0.17% |
-| 引用档 | 2136 | 5.51% | 774275 | 10.09% |
-| 未触及(真工作) | 20575 | 53.10% | 5441939 | 70.94% |
+| 引用档 | 2140 | 5.52% | 774799 | 10.10% |
+| 未触及(真工作) | 20569 | 53.08% | 5440146 | 70.91% |
 | 异常清理块(非函数) | 13943 | 35.98% | 778317 | 10.15% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -247,6 +247,10 @@
 | `src/Widgets/Dialogs/MsgBoxFace.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Dialogs/MsgBoxFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/OneKeyDialogBuild.h` | 1 | 0 | 2 |
+| `src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp` | 1 | 0 | 5 |
+| `src/Widgets/Dialogs/OneKeyDuplicateCmd.h` | 1 | 0 | 5 |
+| `src/Widgets/Dialogs/OneKeyOpenNameDialog.cpp` | 1 | 0 | 6 |
+| `src/Widgets/Dialogs/OneKeyOpenNameDialog.h` | 1 | 0 | 6 |
 | `src/Widgets/Dialogs/OneKeySessionTree.cpp` | 1 | 0 | 9 |
 | `src/Widgets/Dialogs/TableItemDialogFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/TableItemDialogFace.h` | 1 | 0 | 0 |
