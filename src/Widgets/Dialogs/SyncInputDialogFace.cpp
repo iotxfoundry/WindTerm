@@ -68,3 +68,12 @@ QList<QObject *> SyncInputDialogFace::collectSessions()
 	}
 	return out;
 }
+
+// ───────── 收口(2026-11-16):析构 + sizeof ─────────
+// dtor 0x00908f04(86B)真身:唯一字段 **+0x68 QString** → QDialog 析构。
+// deleting 0x00908df0(92B)真身:operator_delete(_, **0x70**)。
+// metaObject 0x00908d90 / metacast 0x00908da8 / metacall 0x00908dea(5B,纯转发)。
+//
+// ⚠ 尺寸与字段的自洽校验:0x68 + 8 = **0x70** = sizeof ⇒ 确实只有这一个字段。
+//   本类 ctor 里那批控件指针(+0x48/+0x58/+0x60)都是 QObject 子对象,
+//   走父子链释放,不占 dtor。

@@ -36,3 +36,10 @@ void InsertFileDialogFace::applyLabels(const QString &a, const QString &b)
 	if (auto *w = qobject_cast<QLabel *>(m_f68))
 		w->setText(b);                                 // @+0x68 setText
 }
+
+// ───────── 收口(2026-11-16):析构 + sizeof ─────────
+// dtor 0x0072f424(86B)真身:唯一字段 **+0x30 QString** → QDialog 析构。
+//   (ctor 注释里 +0x40..+0x68 的控件都是 QObject 子对象,由父子链释放,
+//    不在 dtor 里出现 —— 这正是"字段数 ≠ dtor 释放次数"的典型。)
+// deleting 0x0072f480(23B)真身:operator_delete(_, **0x78**)。
+// metaObject 0x00905c9a / metacast 0x00905cb2 / metacall 0x00905cf4(5B,纯转发)。
