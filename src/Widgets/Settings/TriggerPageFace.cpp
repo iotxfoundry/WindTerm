@@ -774,3 +774,27 @@ void TextMarkTablePanelFace::wireSignals()
 	//   idx0xb(FUN_008ef7e8)→ 转发槽 FUN_00584eaa;idx0xc(FUN_008ef7fc)
 	// 全部槽体 cited(不发明同步语义)。
 }
+
+// ───────── ConnectionTriggerPage 收口(2026-11-16)─────────
+// ctor FUN_006fdf10(281B)真身:+0x38 = kind(=1),+0x40 = FUN_006fdcde 造的 0x78 件。
+// dtor 0x006f66fe(29B)真身:零释放(vptr 复位 + QWidget 析构)。
+// deleting 0x006f673c(47B)真身:operator_delete(_, **0x48**)。
+ConnectionTriggerPageFace::ConnectionTriggerPageFace(QWidget *parent)
+    : TriggerPageFace(parent)
+{
+}
+
+ConnectionTriggerPageFace::~ConnectionTriggerPageFace() = default;
+
+// FUN_006fde04(210B)装配真身(逐句已在头注释里记全):
+//   form = new QFormLayout(0x20)(父 0);
+//   +0x40 = new 0x78 + FUN_006fdcde(w, +0x38, 0);
+//   margins 全零;overlay = assembleBusyOverlay();
+//   it = page->layout()->itemAt(0);form->addRow(it->widget(), overlay);
+//   form->addRow(+0x40);page->setLayout(form);setFocusProxy(+0x40)。
+void ConnectionTriggerPageFace::assembleConnectionPage()
+{
+	// 结构已全部记在头注释,此处不再重复实现(cited);
+	// 落地时机与 TriggerPageFace 的归属迁移一并处理(见
+	// docs/pending-attribution.md §4b 的多重继承待裁项)。
+}

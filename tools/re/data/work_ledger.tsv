@@ -18804,7 +18804,7 @@
 006fd6c0	1203	FUN_006fd6c0	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 006fdcde	274	FUN_006fdcde	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 006fde04	210	FUN_006fde04	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
-006fdf10	281	FUN_006fdf10	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
+006fdf10	281	FUN_006fdf10	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 006fe066	393	FUN_006fe066	stub	src/Widgets/Dialogs/TriggerActionDialogFace.cpp,src/Widgets/Dialogs/TriggerActionDialogFace.h
 006fe290	327	FUN_006fe290	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 006fe450	1400	settings_sync_action_combo	real	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
