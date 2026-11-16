@@ -15348,7 +15348,7 @@
 005c5346	552	FUN_005c5346	real	src/Widgets/Views/TextViewTermOps.cpp
 005c55b6	552	FUN_005c55b6	real	src/Widgets/Views/TextViewTermOps.cpp
 005c5826	568	FUN_005c5826	todo	
-005c5a96	709	FUN_005c5a96	cleanup	
+005c5a96	709	FUN_005c5a96	real	src/Terminal/MarkerTooltipGate.cpp
 005c5da0	9	FUN_005c5da0	ref	src/Widgets/Views/TextViewUiRefresh.cpp
 005c5daa	951	marker_showTooltip	real	
 005c61ce	9	FUN_005c61ce	ref	src/Widgets/Views/TextViewUiRefresh.cpp
@@ -19845,7 +19845,7 @@
 0075d108	278	FUN_0075d108	ref	src/App/SuperApplicationFace.cpp
 0075d22e	409	s_ShowFolders_75d22e	ref	src/App/SuperApplicationFace.cpp
 0075d3f8	237	FUN_0075d3f8	ref	src/App/SuperApplicationFace.cpp
-0075d506	401	FUN_0075d506	ref	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
+0075d506	401	FUN_0075d506	ref	src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h,src/Terminal/MarkerTooltipGate.cpp
 0075d6c0	15	FUN_0075d6c0	ref	src/App/SuperApplicationFace.cpp
 0075d6d0	24	FUN_0075d6d0	ref	src/App/SuperApplicationFace.cpp
 0075d6e8	74	FUN_0075d6e8	ref	src/App/StartupChain.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Dialogs/EnvironmentDialogFace.cpp,src/Widgets/Dialogs/EnvironmentDialogFace.h

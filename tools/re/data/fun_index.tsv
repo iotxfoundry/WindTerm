@@ -1234,6 +1234,7 @@
 005c5444	src/Widgets/Views/TextViewTermOps.cpp
 005c55b6	src/Widgets/Views/TextViewTermOps.cpp
 005c56b4	src/Widgets/Views/TextViewTermOps.cpp
+005c5a96	src/Terminal/MarkerTooltipGate.cpp
 005c5da0	src/Widgets/Views/TextViewUiRefresh.cpp
 005c61ce	src/Widgets/Views/TextViewUiRefresh.cpp
 005c6448	src/Widgets/Views/TextView.h
@@ -3317,6 +3318,7 @@
 0075d3f8	src/App/SuperApplicationFace.cpp
 0075d506	src/App/SuperApplicationFace.cpp
 0075d506	src/App/SuperApplicationFace.h
+0075d506	src/Terminal/MarkerTooltipGate.cpp
 0075d6c0	src/App/SuperApplicationFace.cpp
 0075d6d0	src/App/SuperApplicationFace.cpp
 0075d6e8	src/App/StartupChain.cpp
