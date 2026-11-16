@@ -1292,7 +1292,10 @@
 005c6842	src/Widgets/Views/TextView.h
 005c6d16	src/Widgets/Views/TextViewCore.cpp
 005c6fae	src/Widgets/Views/TextView.h
+005c7154	src/Widgets/Views/TextViewAboutToCopy.cpp
 005c7154	src/Widgets/Views/TextViewCore.cpp
+005c71ec	src/Widgets/Views/TextViewAboutToCopy.cpp
+005c722b	src/Widgets/Views/TextViewAboutToCopy.cpp
 005c7ecc	src/Widgets/Bars/MessageBarLookup.cpp
 005c7f85	src/Widgets/Bars/MessageBarLookup.cpp
 005c7f9e	src/Widgets/Bars/MessageBarLookup.cpp
@@ -6835,6 +6838,7 @@
 008f2d9c	src/Widgets/Views/TextViewUiRefresh.cpp
 008f2dd8	src/Widgets/Views/TextViewUiRefresh.cpp
 008f2dec	src/Widgets/Views/TextViewUiRefresh.cpp
+008f2ea0	src/Widgets/Views/TextViewAboutToCopy.cpp
 008f3010	src/Widgets/Views/TextViewUiRefresh.cpp
 008f391e	src/Widgets/Views/TextViewCore.cpp
 008f3954	src/Widgets/Views/TextViewConfig.cpp

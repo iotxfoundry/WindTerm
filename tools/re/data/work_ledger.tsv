@@ -15353,7 +15353,7 @@
 005c5daa	951	marker_showTooltip	real	
 005c61ce	9	FUN_005c61ce	ref	src/Widgets/Views/TextViewUiRefresh.cpp
 005c61d8	471	FUN_005c61d8	real	src/Widgets/Views/TextViewBufSub.cpp
-005c63d8	103	FUN_005c63d8	ref	src/Widgets/Views/TextViewBufSub.cpp
+005c63d8	103	FUN_005c63d8	real	src/Widgets/Views/TextViewBufSub.cpp
 005c6448	737	variant_convertRegistered2	ref	src/Widgets/Views/TextView.h
 005c6752	218	FUN_005c6752	ref	src/Widgets/Views/TextView.h
 005c6834	14	FUN_005c6834	ref	src/Widgets/Views/TextView.h
@@ -15363,7 +15363,7 @@
 005c6d16	445	s_TextView_5c6d16	ref	src/Widgets/Views/TextViewCore.cpp
 005c6ee6	200	FUN_005c6ee6	todo	
 005c6fae	408	FUN_005c6fae	ref	src/Widgets/Views/TextView.h
-005c7154	273	FUN_005c7154	ref	src/Widgets/Views/TextViewCore.cpp
+005c7154	273	FUN_005c7154	real	src/Widgets/Views/TextViewAboutToCopy.cpp,src/Widgets/Views/TextViewCore.cpp
 005c728e	2878	format_message_html	real	
 005c7e84	411	FUN_005c7e84	real	
 005c8030	35	FUN_005c8030	ref	src/Widgets/Views/TextViewSave.cpp
@@ -25474,7 +25474,7 @@
 008f2e64	19	FUN_008f2e64	todo	
 008f2e78	19	FUN_008f2e78	todo	
 008f2e8c	19	FUN_008f2e8c	todo	
-008f2ea0	52	FUN_008f2ea0	todo	
+008f2ea0	52	FUN_008f2ea0	ref	src/Widgets/Views/TextViewAboutToCopy.cpp
 008f2ed4	42	FUN_008f2ed4	todo	
 008f2efe	42	FUN_008f2efe	todo	
 008f2f28	42	FUN_008f2f28	todo	
