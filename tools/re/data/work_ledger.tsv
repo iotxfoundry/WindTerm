@@ -15461,8 +15461,8 @@
 005cc6f0	217	FUN_005cc6f0	ref	src/Widgets/Views/TextEdit.h
 005cc7f6	133	FUN_005cc7f6	ref	src/Widgets/Views/TextEdit.h
 005cc884	185	s_TextEdit_5cc884	todo	
-005cc94e	8699	FUN_005cc94e	todo	
-005cebe6	7738	FUN_005cebe6	todo	
+005cc94e	8699	FUN_005cc94e	real	
+005cebe6	7738	FUN_005cebe6	real	
 005d0a4e	7738	FUN_005d0a4e	todo	
 005d28b6	8699	FUN_005d28b6	todo	
 005d4b56	242	ScintillaEditWatcher_vt6	qtplumb	

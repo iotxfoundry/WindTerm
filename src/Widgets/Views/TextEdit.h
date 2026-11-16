@@ -297,6 +297,10 @@ public:
 		applyFlagImpl(on);   // FUN_005beeac
 	}
 
+	// --- 真逻辑体(lane 0x005c 真身;体在 TextEditLineOps.cpp)---------
+	void removeDuplicateLines(int caseFlag);  // 0x005cc94e → 0x758a
+	void shuffleLines();                      // 0x005cebe6 → 0x758a
+
 	// thin-wrapper delegates
 	void sendText(const QByteArray &data);       // FUN_005cb75a
 	void toggleState(int which);                 // FUN_005cc4a0

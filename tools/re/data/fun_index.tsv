@@ -1305,6 +1305,11 @@
 005cc61e	src/Widgets/Views/TextViewIndentEmit.cpp
 005cc6f0	src/Widgets/Views/TextEdit.h
 005cc7f6	src/Widgets/Views/TextEdit.h
+005cc9d6	src/Widgets/Views/TextEditLineOps.cpp
+005cc9fc	src/Widgets/Views/TextEditLineOps.cpp
+005cca1e	src/Widgets/Views/TextEditLineOps.cpp
+005ce32e	src/Widgets/Views/TextEditLineOps.cpp
+005d02e9	src/Widgets/Views/TextEditLineOps.cpp
 005d6878	src/Widgets/Dialogs/TriggerDialogFace.cpp
 005d688e	src/Sessions/Core/SessionManager.cpp
 005d688e	src/Sessions/Core/SessionManager.h
