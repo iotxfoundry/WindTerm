@@ -4142,6 +4142,7 @@
 007c85dc	src/Sessions/Bridges/TcpBridge.h
 007c85dc	src/Sessions/Bridges/TelnetBridge.cpp
 007c85dc	src/Sessions/Bridges/TelnetBridge.h
+007c85dc	src/Sessions/Core/SshDisconnectClassify.h
 007c9e90	src/Sessions/Commanders/SuperCommander.cpp
 007c9e90	src/Terminal/Screen.cpp
 007cabf8	src/Widgets/Views/TerminalWidget.cpp
@@ -6742,6 +6743,7 @@
 00911eb6	src/Sessions/Bridges/TcpBridge.cpp
 00911eb6	src/Sessions/Bridges/TcpBridge.h
 00911eb6	src/Sessions/Bridges/TelnetBridge.cpp
+00911eb6	src/Sessions/Core/SshDisconnectClassify.h
 00911ef2	src/Sessions/Bridges/SuperBridge.h
 00911ef2	src/Sessions/Bridges/TcpBridge.cpp
 00911ef2	src/Sessions/Bridges/TcpBridge.h

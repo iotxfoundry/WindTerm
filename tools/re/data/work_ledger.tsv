@@ -21029,7 +21029,7 @@
 007c8584	83	FUN_007c8584	todo	
 007c85d8	1	FUN_007c85d8	todo	
 007c85da	1	FUN_007c85da	todo	
-007c85dc	87	FUN_007c85dc	ref	src/Sessions/Bridges/SuperBridge.h,src/Sessions/Bridges/TcpBridge.cpp,src/Sessions/Bridges/TcpBridge.h,src/Sessions/Bridges/TelnetBridge.cpp,src/Sessions/Bridges/TelnetBridge.h
+007c85dc	87	FUN_007c85dc	ref	src/Sessions/Bridges/SuperBridge.h,src/Sessions/Bridges/TcpBridge.cpp,src/Sessions/Bridges/TcpBridge.h,src/Sessions/Bridges/TelnetBridge.cpp,src/Sessions/Bridges/TelnetBridge.h,src/Sessions/Core/SshDisconnectClassify.h
 007c8640	28	FUN_007c8640	todo	
 007c865c	28	FUN_007c865c	todo	
 007c8678	28	FUN_007c8678	todo	
@@ -23502,7 +23502,7 @@
 008629f4	20	FUN_008629f4	todo	
 00862a08	38	FUN_00862a08	todo	
 00862a2e	357	FUN_00862a2e	todo	
-00862bc6	683	ssh_disconnectMsg	todo	
+00862bc6	683	ssh_disconnectMsg	real	
 00862eea	34	FUN_00862eea	todo	
 00862f16	75	FUN_00862f16	todo	
 00862f69	328	FUN_00862f69	todo	
@@ -26437,7 +26437,7 @@
 00911e4c	19	FUN_00911e4c	ref	src/Sessions/Bridges/TcpBridge.cpp,src/Sessions/Bridges/TelnetBridge.h
 00911e60	19	FUN_00911e60	ref	src/Sessions/Bridges/TcpBridge.cpp,src/Sessions/Bridges/TcpBridge.h,src/Sessions/Bridges/TelnetBridge.cpp,src/Sessions/Bridges/TelnetBridge.h
 00911e74	65	FUN_00911e74	todo	
-00911eb6	59	FUN_00911eb6	ref	src/Sessions/Bridges/SuperBridge.h,src/Sessions/Bridges/TcpBridge.cpp,src/Sessions/Bridges/TcpBridge.h,src/Sessions/Bridges/TelnetBridge.cpp
+00911eb6	59	FUN_00911eb6	ref	src/Sessions/Bridges/SuperBridge.h,src/Sessions/Bridges/TcpBridge.cpp,src/Sessions/Bridges/TcpBridge.h,src/Sessions/Bridges/TelnetBridge.cpp,src/Sessions/Core/SshDisconnectClassify.h
 00911ef2	59	FUN_00911ef2	ref	src/Sessions/Bridges/SuperBridge.h,src/Sessions/Bridges/TcpBridge.cpp,src/Sessions/Bridges/TcpBridge.h,src/Sessions/Bridges/TelnetBridge.cpp,src/Sessions/Bridges/TelnetBridge.h
 00911f2e	483	ShellBridge_h911f2e	qtplumb	
 00912122	66	SuperBridge_qt_metacast	qtplumb	
