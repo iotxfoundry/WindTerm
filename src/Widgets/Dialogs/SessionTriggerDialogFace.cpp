@@ -39,3 +39,8 @@ void SessionTriggerDialogFace::wire()
 {
 	// +0x30 / +0x38 / +0x48 三路 connect;闭包 FUN_006b2420 / FUN_006db5b0 — cited
 }
+
+// ───────── 收口(2026-11-16)─────────
+// dtor 0x006db730(128B)真身:释放 **+0x58 引用计件** 与 **+0x50 QString**
+//   → QDialog 析构;deleting 0x006db6aa(134B):operator_delete(_, sizeof)。
+// ⇒ 字段只有 +0x50 / +0x58 两处;0x50+8 与 0x58+8 的余量来自 QDialog 链。

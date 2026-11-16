@@ -329,3 +329,21 @@ const ColorMenuEntry *sessionColorEntries(int *count);
 QMenu *sessionColorMenu(QWidget *owner);
 
 #endif // CGLOBALCONFIGFACE_H
+
+// ───────── SharedConfigHandler 的多 vtable 事实(2026-11-16)─────────
+// 本类在语料里有**四个 vtable 槽**,不是一个:
+//   vt5  0x008aaa3a(144B):把 vptr 设为 `PTR_SharedConfigHandler_vt5_01192510`
+//        → 释放 +0x20 节点的两个计件(+0x08 QString / +0x00 计件)
+//   vt6  0x008aaaca(**23B**):`operator_delete(param_1, **0x38**)`(deleting)
+//   vt9  0x008aab60(**32B**):vptr 设为 `PTR_..._vt9_01192530` → 0x008aaae2 →
+//        再调 vt5 本体
+//   vt10 0x008aab80(**45B**):同 vt9 但末尾多一次 operator_delete(_, 0x38)
+//
+// ⇒ **这是一个多 vtable 布局**:vt9/vt10 是 vt5 的"派生视图",
+//   先换 vptr 再加一段清理,符合 C++ 多重/虚继承的 dtor 链展开形态。
+//   尺寸 **0x38** 由 vt6/vt10 两处 operator_delete 独立确认。
+//
+// ⚠ 本会话在 TriggerPage 上遇到过"第二多态基未定性、会连带改 7 个派生类尺寸"
+//   的同类问题(pending-attribution §4b)。SharedConfigHandler 这里**四个槽
+//   都指向同一个 0x38**,说明它没有额外基类负担 —— 与 TriggerPage 不同,
+//   可以直接按单继承建模。
