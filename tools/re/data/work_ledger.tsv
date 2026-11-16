@@ -13490,7 +13490,7 @@
 0053b6fd	41	FUN_0053b6fd	todo	
 0053b726	167	qmap_node_list_destruct_strstr	todo	
 0053b7ce	7250	qmap_freetree_2strings	todo	
-0053d420	239	FUN_0053d420	todo	
+0053d420	239	FUN_0053d420	ref	src/Windows/Kit/BarPaneTitleRegistry.cpp
 0053d510	45	FUN_0053d510	todo	
 0053d53e	88	FUN_0053d53e	todo	
 0053d596	291	FUN_0053d596	ref	src/Widgets/Dialogs/RunToolDialogFace.cpp,src/Widgets/Dialogs/RunToolDialogFace.h
@@ -14600,10 +14600,10 @@
 0059d077	15	FUN_0059d077	todo	
 0059d086	14	FUN_0059d086	todo	
 0059d0a0	29	qlist_unref_dispose3	todo	
-0059d0c0	302	FUN_0059d0c0	todo	
+0059d0c0	302	FUN_0059d0c0	ref	src/Editor/Config/KitRecentHistory.cpp
 0059ebe0	130	FUN_0059ebe0	todo	
 0059ecda	6468	qmap_detach_copy_nodes	ref	src/Widgets/Views/TextView.h
-005a0620	173	FUN_005a0620	ref	src/Editor/Engine/MacroPositions.h,src/Sessions/Core/AutoRunTimer.h
+005a0620	173	FUN_005a0620	ref	src/Editor/Config/KitRecentHistory.cpp,src/Editor/Engine/MacroPositions.h,src/Sessions/Core/AutoRunTimer.h
 005a074f	285	FUN_005a074f	todo	
 005a0880	121	FUN_005a0880	todo	
 005a08fa	173	PopupWidget_dtor	todo	
@@ -15527,7 +15527,7 @@
 005d7c1e	9	FUN_005d7c1e	ref	src/App/StateStore.h
 005d7c28	191	FUN_005d7c28	todo	
 005d7cf8	174	FUN_005d7cf8	ref	src/Actions/ActionRegistryFace.cpp,src/Actions/ActionRegistryFace.h,src/App/StartupChain.cpp,src/Editor/Config/CTerminalConfig.cpp,src/Editor/Engine/KeymapEngine.cpp,src/Editor/Engine/KeymapEngine.h
-005d7dae	438	cfg_ensureProfileDir	ref	src/App/StartupChain.cpp,src/App/StateStore.cpp,src/Editor/Engine/KeymapEngine.cpp,src/Editor/Engine/KeymapEngine.h,src/Sessions/Core/SuperSessionPrivate.cpp
+005d7dae	438	cfg_ensureProfileDir	ref	src/App/StartupChain.cpp,src/App/StateStore.cpp,src/Editor/Config/KitRecentHistory.cpp,src/Editor/Engine/KeymapEngine.cpp,src/Editor/Engine/KeymapEngine.h,src/Sessions/Core/SuperSessionPrivate.cpp
 005d7f8e	782	s_wind_config_5d7f8e	ref	src/Editor/Config/CTerminalConfig.cpp
 005d82ce	590	s_wind_variables_5d82ce	todo	
 005d8546	451	s_profile_config_5d8546	todo	
@@ -22483,7 +22483,7 @@
 0081baba	159	FUN_0081baba	todo	
 0081bb60	248	FUN_0081bb60	todo	
 0081bd50	97	FUN_0081bd50	todo	
-0081be10	76	FUN_0081be10	todo	
+0081be10	76	FUN_0081be10	ref	src/Editor/Config/KitRecentHistory.cpp
 0081bebe	155	FUN_0081bebe	cleanup	
 0081bf5a	160	FUN_0081bf5a	cleanup	
 0081bffa	163	FUN_0081bffa	todo	
@@ -22953,7 +22953,7 @@
 00838df2	316	FUN_00838df2	todo	
 00838f2e	2996	TerminalViewConfig_metaObject	qtplumb	
 00839ae2	3009	TerminalViewConfig_qt_metacast	qtplumb	
-0083a6a3	285	FUN_0083a6a3	todo	
+0083a6a3	285	FUN_0083a6a3	ref	src/Widgets/Panes/PaneVariantCast.cpp
 0083a7e0	42	FUN_0083a7e0	todo	
 0083a80a	42	FUN_0083a80a	todo	
 0083a834	42	FUN_0083a834	todo	
@@ -24192,14 +24192,14 @@
 0089f516	2234	s_tabbar_selectionBehaviorOnRemove_89f516	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 0089ff5a	121	FUN_0089ff5a	ref	src/Sessions/Core/WorkspaceLoader.cpp
 0089ffd4	532	FUN_0089ffd4	todo	
-008a01f0	1149	FUN_008a01f0	todo	
+008a01f0	1149	FUN_008a01f0	real	src/Widgets/Panes/PaneVariantCast.cpp
 008a067e	798	FUN_008a067e	ref	src/Sessions/Core/WorkspaceLoader.h
 008a09ac	263	FUN_008a09ac	todo	
-008a0ac6	685	qmetatype_register	todo	
-008a0d7c	898	FUN_008a0d7c	todo	
-008a1106	12455	King::registerBarsAndPanes	todo	
-008a426d	1	FUN_008a426d	todo	
-008a426e	15	FUN_008a426e	todo	
+008a0ac6	685	qmetatype_register	real	src/Widgets/Panes/PaneVariantCast.cpp
+008a0d7c	898	FUN_008a0d7c	real	
+008a1106	12455	King::registerBarsAndPanes	real	
+008a426d	1	FUN_008a426d	stub	src/Widgets/Panes/PaneVariantCast.cpp
+008a426e	15	FUN_008a426e	ref	src/Widgets/Panes/PaneVariantCast.cpp
 008a427d	1	FUN_008a427d	todo	
 008a427e	15	FUN_008a427e	todo	
 008a428d	1	FUN_008a428d	todo	
@@ -24214,20 +24214,20 @@
 008a42ce	15	FUN_008a42ce	todo	
 008a42e0	111	FUN_008a42e0	todo	
 008a434f	285	FUN_008a434f	todo	
-008a447f	285	FUN_008a447f	todo	
-008a45af	285	FUN_008a45af	todo	
-008a46df	285	FUN_008a46df	todo	
-008a480f	285	FUN_008a480f	todo	
-008a493f	285	FUN_008a493f	todo	
-008a4a6f	285	FUN_008a4a6f	todo	
-008a4b9f	285	FUN_008a4b9f	todo	
-008a4ccf	285	FUN_008a4ccf	todo	
-008a4dff	285	FUN_008a4dff	todo	
-008a4f30	390	FUN_008a4f30	todo	
-008a50d0	390	FUN_008a50d0	todo	
-008a5270	390	FUN_008a5270	todo	
-008a5410	390	FUN_008a5410	todo	
-008a55b0	390	FUN_008a55b0	todo	
+008a447f	285	FUN_008a447f	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a45af	285	FUN_008a45af	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a46df	285	FUN_008a46df	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a480f	285	FUN_008a480f	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a493f	285	FUN_008a493f	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a4a6f	285	FUN_008a4a6f	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a4b9f	285	FUN_008a4b9f	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a4ccf	285	FUN_008a4ccf	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a4dff	285	FUN_008a4dff	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a4f30	390	FUN_008a4f30	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a50d0	390	FUN_008a50d0	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a5270	390	FUN_008a5270	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a5410	390	FUN_008a5410	ref	src/Widgets/Panes/PaneVariantCast.cpp
+008a55b0	390	FUN_008a55b0	ref	src/Widgets/Panes/PaneVariantCast.cpp
 008a5750	1	CGlobalConfig_vt14	qtplumb	
 008a5752	124	FUN_008a5752	todo	
 008a57ce	8	FUN_008a57ce	todo	
@@ -24235,24 +24235,24 @@
 008a57e0	1	FUN_008a57e0	todo	
 008a57e2	21	FUN_008a57e2	todo	
 008a57f8	17	FUN_008a57f8	todo	
-008a580a	12	FUN_008a580a	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
+008a580a	12	FUN_008a580a	real	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
 008a5816	202	FUN_008a5816	todo	
 008a58f0	390	FUN_008a58f0	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
-008a5a8e	489	FUN_008a5a8e	todo	
+008a5a8e	489	FUN_008a5a8e	real	src/Editor/Config/KitRecentHistory.cpp
 008a5c98	387	FUN_008a5c98	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
 008a5e36	5037	qlist_mapnodes_dispose	todo	
 008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Windows/Kit/KitWindowFactory.cpp
 008a7406	8355	cglobalconfig_destructor_full	todo	
 008a94aa	572	CKitConfig_dtor_deleting	real	
 008a971e	646	FUN_008a971e	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
-008a99de	800	FUN_008a99de	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.h
+008a99de	800	FUN_008a99de	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/KitRecentHistory.cpp,src/Windows/Kit/KitWindowFactory.h
 008a9d3c	1489	s_FilterEdit_8a9d3c	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
-008aa39e	800	FUN_008aa39e	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.h
-008aa6fc	363	FUN_008aa6fc	ref	src/Editor/Config/CGlobalConfigFace.h
+008aa39e	800	FUN_008aa39e	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/KitRecentHistory.cpp,src/Windows/Kit/KitWindowFactory.h
+008aa6fc	363	FUN_008aa6fc	real	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/KitRecentHistory.cpp
 008aa890	5	thunk_FUN_008aa6fc	todo	
 008aa896	78	FUN_008aa896	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
-008aa8e4	265	FUN_008aa8e4	todo	
-008aaa0e	5	thunk_FUN_008aa8e4	todo	
+008aa8e4	265	FUN_008aa8e4	real	src/Editor/Config/KitRecentHistory.cpp
+008aaa0e	5	thunk_FUN_008aa8e4	ref	src/Editor/Config/KitRecentHistory.cpp
 008aaa14	26	FUN_008aaa14	todo	
 008aaa2e	1	FUN_008aaa2e	todo	
 008aaa30	10	FUN_008aaa30	todo	
@@ -24268,25 +24268,25 @@
 008acafc	105	FUN_008acafc	todo	
 008acb70	301	FUN_008acb70	ref	src/Editor/Config/CGlobalConfigFace.h
 008accc8	324	FUN_008accc8	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
-008ace30	33	FUN_008ace30	todo	
+008ace30	33	FUN_008ace30	real	src/Editor/Config/KitRecentHistory.cpp
 008ace52	5	FUN_008ace52	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
 008ace58	11	FUN_008ace58	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
-008ace64	13	FUN_008ace64	todo	
+008ace64	13	FUN_008ace64	real	src/Editor/Config/KitRecentHistory.cpp
 008ace72	11	FUN_008ace72	ref	src/Editor/Config/CGlobalConfigFace.h
-008ace7d	50	FUN_008ace7d	todo	
-008aceaf	107	FUN_008aceaf	todo	
+008ace7d	50	FUN_008ace7d	ref	src/Editor/Config/KitRecentHistory.cpp
+008aceaf	107	FUN_008aceaf	real	src/Editor/Config/KitRecentHistory.cpp
 008acf1a	8808	FUN_008acf1a	todo	
 008af182	9	FUN_008af182	todo	
-008af18c	846	linklist_removeUrl	todo	
-008af500	767	FUN_008af500	todo	
-008af846	492	FUN_008af846	todo	
-008afa3a	51	FUN_008afa3a	todo	
-008afa6d	63	FUN_008afa6d	todo	
-008afaac	160	FUN_008afaac	todo	
+008af18c	846	linklist_removeUrl	real	
+008af500	767	FUN_008af500	real	
+008af846	492	FUN_008af846	real	src/Editor/Config/KitRecentHistory.cpp
+008afa3a	51	FUN_008afa3a	ref	src/Editor/Config/KitRecentHistory.cpp
+008afa6d	63	FUN_008afa6d	real	src/Editor/Config/KitRecentHistory.cpp
+008afaac	160	FUN_008afaac	ref	src/Editor/Config/KitRecentHistory.cpp
 008afb4c	49	FUN_008afb4c	todo	
 008afb80	94	FUN_008afb80	todo	
-008afc10	114	FUN_008afc10	todo	
-008afce0	250	FUN_008afce0	todo	
+008afc10	114	FUN_008afc10	ref	src/Editor/Config/KitRecentHistory.cpp
+008afce0	250	FUN_008afce0	ref	src/Editor/Config/KitRecentHistory.cpp
 008afe34	1021	FUN_008afe34	todo	
 008b0240	634	FUN_008b0240	todo	
 008b0530	7767	FUN_008b0530	todo	
@@ -24575,7 +24575,7 @@
 008ca170	10	FUN_008ca170	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008ca17a	110	FUN_008ca17a	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008ca1e8	86	FUN_008ca1e8	todo	
-008ca23e	114	FUN_008ca23e	todo	
+008ca23e	114	FUN_008ca23e	ref	src/Widgets/Panes/PaneVariantCast.cpp
 008ca2b8	67	FUN_008ca2b8	todo	
 008ca2fc	54	FUN_008ca2fc	todo	
 008ca332	164	FUN_008ca332	todo	

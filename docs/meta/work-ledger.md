@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 981 | 2.53% | 432865 | 5.64% |
-| 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2108 | 5.44% | 764434 | 9.96% |
-| 未触及(真工作) | 20617 | 53.21% | 5460458 | 71.18% |
+| 真实现 | 996 | 2.57% | 451502 | 5.89% |
+| 半成品 | 30 | 0.08% | 13006 | 0.17% |
+| 引用档 | 2132 | 5.50% | 770235 | 10.04% |
+| 未触及(真工作) | 20577 | 53.10% | 5436019 | 70.86% |
 | 异常清理块(非函数) | 13943 | 35.98% | 778317 | 10.15% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -69,10 +69,10 @@
 | `src/Sessions/Transfers/XYModem.cpp` | 17 | 0 | 0 |
 | `src/Windows/Kit/KitBar.cpp` | 17 | 0 | 13 |
 | `src/Windows/Kit/KitDockFace.cpp` | 17 | 0 | 18 |
+| `src/Editor/Config/CGlobalConfigFace.h` | 16 | 0 | 24 |
 | `src/Windows/Kit/KitWindowFactory.cpp` | 16 | 0 | 5 |
 | `src/Windows/Mux/MuxPaneView.h` | 16 | 0 | 14 |
 | `src/Actions/ActionFactory.cpp` | 15 | 0 | 3 |
-| `src/Editor/Config/CGlobalConfigFace.h` | 15 | 0 | 25 |
 | `src/App/StartupChain.h` | 14 | 0 | 17 |
 | `src/Editor/Engine/SuperKeymap.h` | 14 | 0 | 22 |
 | `src/Editor/Config/CGlobalConfigFace.cpp` | 13 | 0 | 15 |
@@ -104,6 +104,7 @@
 | `src/Widgets/Controls/SplitterGroup.h` | 9 | 0 | 13 |
 | `src/Windows/Kit/KitBar.h` | 9 | 0 | 8 |
 | `src/App/JsEngine.cpp` | 8 | 0 | 2 |
+| `src/Editor/Config/KitRecentHistory.cpp` | 8 | 0 | 12 |
 | `src/Editor/Engine/KeymapEngine.cpp` | 8 | 0 | 7 |
 | `src/Sessions/Bridges/TelnetBridge.cpp` | 8 | 0 | 12 |
 | `src/Sessions/Core/SuperSessionPrivate.cpp` | 8 | 0 | 45 |
@@ -173,6 +174,7 @@
 | `src/Widgets/Dialogs/TextMarkDialogFace.cpp` | 3 | 0 | 6 |
 | `src/Widgets/Dialogs/TriggerActionDialogFace.cpp` | 2 | 1 | 1 |
 | `src/Widgets/Dialogs/TriggerActionDialogFace.h` | 2 | 1 | 1 |
+| `src/Widgets/Panes/PaneVariantCast.cpp` | 2 | 1 | 17 |
 | `src/Widgets/Settings/SettingsFace.h` | 3 | 0 | 0 |
 | `src/Editor/Engine/ENodes.h` | 2 | 0 | 51 |
 | `src/Editor/Engine/MatchEngine.cpp` | 2 | 0 | 15 |
@@ -211,6 +213,8 @@
 | `src/Windows/Kit/MainWindowFace.cpp` | 2 | 0 | 7 |
 | `src/Windows/Mux/MuxPane.cpp` | 2 | 0 | 0 |
 | `src/Windows/Mux/MuxPaneJs.h` | 2 | 0 | 0 |
+| `src/Editor/Config/CKitConfigFace.cpp` | 1 | 0 | 2 |
+| `src/Editor/Config/CKitConfigFace.h` | 1 | 0 | 2 |
 | `src/Editor/Engine/OnigSearch.cpp` | 1 | 0 | 6 |
 | `src/Editor/Engine/OnigSearch.h` | 1 | 0 | 3 |
 | `src/Sessions/Bridges/SshBridge.cpp` | 1 | 0 | 9 |
@@ -265,7 +269,6 @@
 | `00b64410` | `FUN_00b64410` | 16807 |
 | `00b75a50` | `FUN_00b75a50` | 15761 |
 | `00b6a690` | `FUN_00b6a690` | 13667 |
-| `008a1106` | `King::registerBarsAndPanes` | 12455 |
 | `0057196a` | `s_transfer_localFileSystem_57196a` | 12007 |
 | `00535d00` | `s_terminal_ansiBrightMagenta_535d00` | 11834 |
 | `00adaac0` | `FUN_00adaac0` | 11459 |
@@ -309,6 +312,7 @@
 | `00549240` | `s_session_protocol_549240` | 7347 |
 | `008b5f04` | `FUN_008b5f04` | 7331 |
 | `008aad30` | `FUN_008aad30` | 7325 |
+| `0053b7ce` | `qmap_freetree_2strings` | 7250 |
 
 ## 5. RTTI 类清单（380 个：已建 252 / 未建 128）
 
@@ -332,8 +336,8 @@
 | `ButtonBar` | `src/Widgets/Bars/ButtonBarFace.h` | 0 | 0 |
 | `ButtonBarPanel` | `src/Widgets/Bars/ButtonBarPanelFace.h` | 0 | 0 |
 | `CEditorConfig` | `src/Editor/Config/CEditorConfigFace.h` | 0 | 0 |
-| `CGlobalConfig` | `src/Editor/Config/CGlobalConfigFace.h` | 15 | 0 |
-| `CKitConfig` | `src/Editor/Config/CKitConfigFace.h` | 0 | 0 |
+| `CGlobalConfig` | `src/Editor/Config/CGlobalConfigFace.h` | 16 | 0 |
+| `CKitConfig` | `src/Editor/Config/CKitConfigFace.h` | 1 | 0 |
 | `CTerminalConfig` | `src/Editor/Config/CTerminalConfig.h` | 3 | 0 |
 | `CaptureGroupsButton` | `src/Widgets/Settings/TriggerPageFace.h` | 38 | 0 |
 | `CategoryPage` | `src/Widgets/Settings/CategoryPageFace.h` | 0 | 0 |
@@ -480,7 +484,7 @@
 | `SftpFileSystemItem` | `src/Widgets/Views/SftpFileSystemItemFace.h` | 0 | 0 |
 | `SftpFolder` | `src/Sessions/Transfers/SftpFolderFace.h` | 0 | 0 |
 | `SftpTransfer` | `src/Sessions/Transfers/SftpTransferFace.h` | 0 | 0 |
-| `SharedConfigHandler` | `src/Editor/Config/CGlobalConfigFace.h` | 15 | 0 |
+| `SharedConfigHandler` | `src/Editor/Config/CGlobalConfigFace.h` | 16 | 0 |
 | `ShellBridge` | `src/Sessions/Bridges/ShellBridge.h` | 0 | 0 |
 | `ShellCommander` | `src/Sessions/Commanders/ShellCommander.h` | 0 | 0 |
 | `ShellExecutor` | `src/Sessions/Core/ShellExecutorFace.h` | 0 | 0 |
