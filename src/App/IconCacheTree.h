@@ -65,6 +65,9 @@ void splitHalf(void *oldNode, void *freshNode, unsigned kind);
 // (同尺寸、同局部布局、同调用序)。此处以**转发**承接,不重复一份实现。
 void splitHalf2(void *oldNode, void *freshNode, unsigned kind);
 
+// 0x0093a402(959B):B 树删除的节点合并(容量 15 那棵树)。
+void mergeChild(void *parent, void *node, void *sibling);
+
 // 0x007597be(998B):按名字查;未命中则插入(B 树,满了先分裂)。
 QIcon *lookupOrInsertName(void *cacheRoot, const QString &name);
 
@@ -109,3 +112,40 @@ QIcon lookupBestSize(void *themeRoot, int wantedSize);
 //     (不碰 0x1B0 子表),待单独定。
 //   0x005dea40(906B)`iconlist_splitHalf`:icon **列表**(非树)的对半切,同一思想不同容器。
 //   0x007572ac(769B)`King::iconFactory`:按名字造图标,是这棵树的**上层入口**。
+
+// ═══ 第三轮:节点合并(0x0093a402 959B)+ **容量是模板参数** 的更正 ═══
+//
+// ## ⚠ 更正:子指针数组的位置 = `0x10 + 容量×0x10`
+//   本函数实测:`+0x100` 是子指针数组 ⇒ 容量 = (0x100 − 0x10)/0x10 = **15 项**;
+//   而 `lookupEntry5` 的子表在 `+0x1B0` ⇒ 容量 = **26 项**。
+//   两者**不是同一棵树**:容量是**模板参数**,子表紧随条目数组之后。
+//   ⇒ 统一公式:**条目 0x10 步进,子表紧接其后**(0x10 + cap*0x10)。
+//     装配期按容量反推子表偏移,别硬编码 0x1B0。
+//
+// ## 0x0093a402(959B)`iconTree_removeChild` = **B 树删除的节点合并**
+//   实参 `(parent, node, sibling)`,`node->+0x01` = 它在父里的**子序号**。
+//   ① 在 `node` 的 `count+1` 槽**置零**(键指针清零、值置 `shared_null`)——
+//      给"上移下来的分隔键"腾一个位置;
+//   ② 该槽与**父的子指针 `[nodeIdx+1]`** 互换(所以分隔键落到 node 尾部);
+//   ③ 把 `sibling` 的**条目**(从槽 1 起)逐个 swap 到 node 尾部之后,
+//      值的引用计数手工收尾;
+//   ④ **若 node 是叶**:再把 `sibling` 的**子指针**搬过来(0..count 共 count+1 个),
+//      每个子节点同时更新 `parent = node` 与 `+0x01 = 新序号`,源槽置零;
+//   ⑤ `node->count += sibling->count + 1`;`sibling->count = 0`;
+//   ⑥ 父若非叶:子指针从 `nodeIdx+1` 起**整体左移一格**;
+//      `父->count -= 1`;条目从 `nodeIdx+1` 起**左移一格**(swap 循环);
+//   ⑦ 最后把父里那个**末尾空条目**的值引用计数减一。
+//   ⇒ 这是**标准 B 树删除的合并腿**:两个兄弟 + 父中分隔键 → 合成一个节点。
+//
+// ⇒ 四条可复用结论:
+//   1. **条目与子表紧邻**,容量决定偏移 —— 别再假定单一容量。
+//   2. **子节点同时维护"父指针"和"子序号"两个字段**(`+0x08` / `+0x01`),
+//      任何搬移都要同步改 —— 漏改 `+0x01` 会让后续删除定位到错槽。
+//   3. **搬条目用 swap**(键是引用计数串),搬子指针用**裸指针赋值 + 源槽置零**。
+//   4. 合并后**父的 count 减 1**,但 node 的 count 加的是 `sibling->count + 1`
+//      (+1 是那个上移的分隔键)—— 这个 +1 容易漏。
+//
+// ## 同族剩余(已定位)
+//   `iconlist_splitHalf`(906):icon **列表**的对半切(另一容器);
+//   `lookupEntry3`(903)/`lookupEntry6`(996):**另一套结构**(不碰本文件两种子表偏移),
+//   待单独定。三者都需先认容器再落,不宜与 B 树混写。

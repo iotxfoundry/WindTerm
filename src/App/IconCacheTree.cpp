@@ -186,3 +186,98 @@ void IconCacheTree::splitHalf(void *oldNode, void *freshNode, unsigned kind)
 	}
 	// ④ childIndex < parentCount 时再把子指针右移一格(cited)
 }
+
+// 出处:0x0093a402(959B)真身 = iconTree_removeChild(B 树删除的节点合并)。
+// 该树容量 15(子表在 +0x100);条目 0x10 步进。见头注第 3 轮。
+void IconCacheTree::mergeChild(void *parentP, void *nodeP, void *siblingP)
+{
+	auto *const parent = static_cast<char *>(parentP);
+	auto *const node = static_cast<char *>(nodeP);
+	auto *const sibling = static_cast<char *>(siblingP);
+
+	auto slotAt = [](char *n, unsigned cap, unsigned i) {
+		return reinterpret_cast<PtrSlot *>(n + 0x10 + static_cast<long>(i) * 0x10);
+	};
+	auto children = [](char *n, unsigned cap) {
+		return reinterpret_cast<char **>(n + 0x10 + static_cast<long>(cap) * 0x10);
+	};
+
+	const unsigned cap = 15;                 // 本实例容量(实测)
+	const unsigned nCount = static_cast<unsigned char>(node[3]);
+	const unsigned sCount = static_cast<unsigned char>(sibling[3]);
+	const unsigned nodeIdx = static_cast<unsigned char>(node[1]); // 在父里的子序号
+
+	// ① node 的 count+1 槽置零
+	{
+		PtrSlot *const s = slotAt(node, cap, nCount + 1);
+		s->key = nullptr;
+		s->value = nullptr;
+	}
+	// ② 与父的子指针 [nodeIdx+1] 互换
+	{
+		char **const parChildren = children(parent, cap);
+		auto *const a = reinterpret_cast<void **>(slotAt(node, cap, nCount + 1));
+		void *const t = *a;
+		*a = parChildren[nodeIdx + 1];
+		parChildren[nodeIdx + 1] = t;
+	}
+	// ③ 搬 sibling 的条目(从槽 1 起)
+	for (unsigned i = 0; i < sCount; ++i) {
+		PtrSlot *const dst = slotAt(node, cap, nCount + 1 + i + 1);
+		PtrSlot *const src = slotAt(sibling, cap, i + 1);
+		void *const tk = dst->key;
+		dst->key = src->key;
+		src->key = tk;
+		void *const tv = dst->value;
+		dst->value = src->value;
+		src->value = tv;
+	}
+	// ④ node 是叶 → 搬 sibling 的子指针(0..sCount 共 sCount+1 个)
+	if (node[0] == '\0') {
+		char **const nch = children(node, cap);
+		char **const sch = children(sibling, cap);
+		for (unsigned i = 0; i <= sCount; ++i) {
+			char *const child = sch[i];
+			if (child == nullptr)
+				continue;
+			const unsigned dstIdx = nCount + 1 + i;
+			nch[dstIdx] = child;
+			*reinterpret_cast<char **>(child + 0x08) = node; // 父指针
+			child[1] = static_cast<char>(dstIdx);            // 子序号
+			sch[i] = nullptr;                                 // 源槽置零
+		}
+	}
+	// ⑤ 计数
+	node[3] = static_cast<char>(sCount + 1 + nCount);
+	sibling[3] = 0;
+
+	// ⑥ 父:子指针左移 + 条目左移 + 计数减一
+	auto *const grand = *reinterpret_cast<char **>(parent + 0x08);
+	if (grand != nullptr && grand[0] == '\0') { // 父非叶
+		char **const gch = children(grand, cap);
+		const unsigned gCount = static_cast<unsigned char>(grand[3]);
+		for (unsigned i = nodeIdx + 1; i < gCount; ++i) {
+			gch[i] = gch[i + 1];
+			if (gch[i] != nullptr)
+				gch[i][1] = static_cast<char>(i);
+		}
+		auto *const last = slotAt(grand, cap, gCount);
+		last->key = nullptr;
+		last->value = nullptr;
+		grand[3] = static_cast<char>(gCount - 1);
+	}
+	if (nodeIdx < static_cast<unsigned char>(grand ? grand[3] : 0)) {
+		PtrSlot *const from = slotAt(parent, cap, nodeIdx + 1);
+		for (unsigned i = nodeIdx + 1; i < static_cast<unsigned char>(parent[3]); ++i) {
+			PtrSlot *const cur = slotAt(parent, cap, i);
+			PtrSlot *const nxt = slotAt(parent, cap, i + 1);
+			void *const tk = cur->key;
+			cur->key = nxt->key;
+			nxt->key = tk;
+			void *const tv = cur->value;
+			cur->value = nxt->value;
+			nxt->value = tv;
+		}
+		(void)from;
+	}
+}
