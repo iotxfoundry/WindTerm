@@ -185,3 +185,15 @@ void TelnetCommander::initialBurst()
 		}
 	}
 }
+
+// ───────── 收口(2026-11-16)─────────
+// QMetaObject 0x011a8e20:methods=2 signals=0,superdata=SuperCommander
+//   ⇒ 2 条自有记录(无信号,应为主/槽),metacall 93B 转发。
+// dtor 0x00917e7e(54B)真身:**释放 +0x128(param_1[0x25])一块**
+//   → SuperCommander 链析构。
+// deleting 0x00917f30(67B)真身:operator_delete(_, **0x140**)。
+// 分发 0x00917da8(53B)。
+//
+// ⚠ 与 ShellCommander **不同**:ShellCommander 是零字段(0x128 全来自基类),
+//   本类多一块 **+0x128** 并到 0x140 ⇒ 多了 0x18 字节字段。
+//   同族四兄弟里只有本类加字段 —— 别按族类推。
