@@ -2020,6 +2020,8 @@
 00694de0	src/Actions/ToolBarBuilder.cpp
 00694de0	src/Actions/ToolBarBuilder.h
 00695796	src/Widgets/Views/FindRowByData.h
+00696cb2	src/Widgets/Settings/QuickCommandOptions.h
+0069766e	src/Widgets/Settings/QuickCommandOptions.h
 00698fb2	src/Widgets/Dialogs/TriggerDialogFace.cpp
 00698fb2	src/Widgets/Dialogs/TriggerDialogFace.h
 00698ffc	src/Widgets/Dialogs/TriggerDialogFace.cpp
@@ -6117,6 +6119,8 @@
 008d5bf4	src/App/StateStore.h
 008d5bf4	src/Windows/Kit/KitWindowFace.h
 008d5c6f	src/Windows/Kit/KitWindowAssemblyFace.cpp
+008d5e70	src/Widgets/Settings/QuickCommandOptions.h
+008d5ee0	src/Widgets/Settings/QuickCommandOptions.h
 008d5fbc	src/Windows/Kit/KitWindowAssemblyFace.cpp
 008d60a0	src/Windows/Kit/KitWindowFace.h
 008d75b4	src/Sessions/Core/WorkspaceLoader.h
@@ -6692,6 +6696,7 @@
 008fd3fc	src/App/StartupChain.cpp
 008fd3fc	src/Windows/Kit/MainWindowFace.cpp
 008fd3fc	src/Windows/Kit/MainWindowFace.h
+008fd456	src/Widgets/Settings/QuickCommandOptions.h
 008fd850	src/App/JsEngine.h
 008fda76	src/Sessions/Bridges/ProxyCommandSocket.h
 008fda8e	src/Sessions/Bridges/ProxyCommandSocket.h

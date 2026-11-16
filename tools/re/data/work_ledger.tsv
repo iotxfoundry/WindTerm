@@ -17850,7 +17850,7 @@
 00696a2e	559	FUN_00696a2e	todo	
 00696c86	21	FUN_00696c86	todo	
 00696c9c	21	FUN_00696c9c	todo	
-00696cb2	21	FUN_00696cb2	todo	
+00696cb2	21	FUN_00696cb2	ref	src/Widgets/Settings/QuickCommandOptions.h
 00696cc8	186	FUN_00696cc8	todo	
 00696d92	21	FUN_00696d92	todo	
 00696da8	21	FUN_00696da8	todo	
@@ -17868,7 +17868,7 @@
 0069762c	21	FUN_0069762c	todo	
 00697642	21	FUN_00697642	todo	
 00697658	21	FUN_00697658	todo	
-0069766e	1384	FUN_0069766e	cleanup	
+0069766e	1384	FUN_0069766e	ref	src/Widgets/Settings/QuickCommandOptions.h
 00697bfe	601	FUN_00697bfe	todo	
 00697e68	484	FUN_00697e68	todo	
 0069806e	1886	s_OutputPane_69806e	todo	
@@ -24688,7 +24688,7 @@
 008d106a	164	FUN_008d106a	todo	
 008d110e	226	FUN_008d110e	todo	
 008d1208	574	FUN_008d1208	todo	
-008d1476	903	quickcmd_parseOptions	todo	
+008d1476	903	quickcmd_parseOptions	real	
 008d1835	945	s_tabbar_selectionBehaviorOnRemove_8d1835	todo	
 008d1ca5	945	s_tabbar_textElideMode_8d1ca5	todo	
 008d2115	401	s_ViewGroup_8d2115	todo	
@@ -24718,8 +24718,8 @@
 008d5c6f	238	FUN_008d5c6f	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
 008d5d80	118	FUN_008d5d80	todo	
 008d5e00	110	FUN_008d5e00	todo	
-008d5e70	112	FUN_008d5e70	todo	
-008d5ee0	108	FUN_008d5ee0	todo	
+008d5e70	112	FUN_008d5e70	ref	src/Widgets/Settings/QuickCommandOptions.h
+008d5ee0	108	FUN_008d5ee0	ref	src/Widgets/Settings/QuickCommandOptions.h
 008d5f50	70	FUN_008d5f50	todo	
 008d5f96	38	FUN_008d5f96	todo	
 008d5fbc	200	FUN_008d5fbc	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
@@ -25920,7 +25920,7 @@
 008fd3d0	44	FUN_008fd3d0	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Windows/Kit/MainWindowFace.cpp,src/Windows/Kit/MainWindowFace.h
 008fd3fc	47	FUN_008fd3fc	ref	src/App/StartupChain.cpp,src/Windows/Kit/MainWindowFace.cpp,src/Windows/Kit/MainWindowFace.h
 008fd42c	42	FUN_008fd42c	todo	
-008fd456	47	FUN_008fd456	todo	
+008fd456	47	FUN_008fd456	ref	src/Widgets/Settings/QuickCommandOptions.h
 008fd486	102	Tools_h8fd486	qtplumb	
 008fd4ec	132	ToolRunner_h8fd4ec	qtplumb	
 008fd570	104	Tools_qt_metacast	qtplumb	
