@@ -25,6 +25,16 @@ static void parseMarks(SchemeResourceHost *ctx, const QString &file);    // cfg_
 static void parseOutline(SchemeResourceHost *ctx, const QString &file);  // 0x009de1ce(3759B)
 static void parsePairs(SchemeResourceHost *ctx, const QString &file);    // 0x009d7e6e(797B)
 static void parseTools(SchemeResourceHost *ctx, const QString &file);    // 0x009d0860(19B)
+static void parseIndentScheme(SchemeResourceHost *ctx, const QString &file); // syntax_parseScheme 0x009d3436(1732B)
+static void parseSnippets(SchemeResourceHost *ctx, const QString &file);     // 0x009d1a4a
+
+// 两个装载入口共用的主干:`dir.absolutePath() + '/' + dir.dirName()`
+// ⇒ "<dir>/<name>",后接 ".ext" 即 "<dir>/<name>.<ext>"。
+static QString schemeBasePath(const QString &dirPath)
+{
+	const QDir dir(dirPath);
+	return dir.absolutePath() + QLatin1Char('/') + dir.dirName();
+}
 
 // 0x0080a4de(1055B)真身。逐句与四条结构性结论见头注。
 bool loadSchemeResources(SchemeResourceHost *ctx)
@@ -36,8 +46,7 @@ bool loadSchemeResources(SchemeResourceHost *ctx)
 
 	const QDir dir(QString::fromUtf8(ctx->path.c_str()));
 	// base = 目录绝对路径 + '/' + 目录名 ⇒ "<dir>/<name>" 主干
-	const QString base =
-	    dir.absolutePath() + QLatin1Char('/') + dir.dirName();
+	const QString base = schemeBasePath(QString::fromUtf8(ctx->path.c_str()));
 
 	// ① 唯一通配装载:filters 语料为 0xffffffff(全位)
 	const QStringList lexers = dir.entryList(
@@ -59,6 +68,37 @@ bool loadSchemeResources(SchemeResourceHost *ctx)
 	return true;
 }
 
+// 0x005dfc2c(2122B)真身:编辑器侧装载入口。顺序与清单见头注。
+bool loadLexerResources(SchemeResourceHost *ctx)
+{
+	std::lock_guard<std::mutex> guard(schemeLoadMutex());
+
+	if (ctx == nullptr || ctx->loaded) // 与另一入口**共用**同一 +0x51 门
+		return false;
+
+	const QDir dir(QString::fromUtf8(ctx->path.c_str()));
+	const QString base = schemeBasePath(QString::fromUtf8(ctx->path.c_str()));
+
+	// ① *.lexer 通配(filters = 0xffffffff,与另一入口同值)
+	const QStringList lexers = dir.entryList(
+	    QStringList() << QStringLiteral("*.lexer"), QDir::Filters(0xffffffff));
+	for (const QString &f : lexers)
+		loadLexerFile(ctx, dir.absoluteFilePath(f));
+
+	// ②~⑨ 八条后缀,顺序固定
+	parseComplete(ctx, base + QStringLiteral(".complete"));
+	parseRegion(ctx, base + QStringLiteral(".fold"));
+	parseIndentScheme(ctx, base + QStringLiteral(".indent")); // 本入口独有
+	parseMarks(ctx, base + QStringLiteral(".mark"));
+	parseOutline(ctx, base + QStringLiteral(".outline"));
+	parsePairs(ctx, base + QStringLiteral(".pair"));
+	parseSnippets(ctx, base + QStringLiteral(".snippet")); // 本入口独有
+	parseTools(ctx, base + QStringLiteral(".tools"));
+
+	ctx->loaded = true; // 失败也置位 ⇒ 不重试
+	return true;
+}
+
 // ── cited 空实现 ────────────────────────────────────────────────────
 static void loadLexerFile(SchemeResourceHost *, const QString &) { }  // 0x009d61d6 — cited
 static void parseImport(SchemeResourceHost *, const QString &) { }    // 0x009d4f56 — cited
@@ -69,3 +109,5 @@ static void parseMarks(SchemeResourceHost *, const QString &) { }     // 0x009d1
 static void parseOutline(SchemeResourceHost *, const QString &) { }   // 0x009de1ce — cited
 static void parsePairs(SchemeResourceHost *, const QString &) { }     // 0x009d7e6e — cited
 static void parseTools(SchemeResourceHost *, const QString &) { }     // 0x009d0860 — cited
+static void parseIndentScheme(SchemeResourceHost *, const QString &) { } // 0x009d3436 — cited
+static void parseSnippets(SchemeResourceHost *, const QString &) { }     // 0x009d1a4a — cited

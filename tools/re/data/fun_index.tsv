@@ -1230,6 +1230,7 @@
 005eb4fc	src/Windows/Kit/KitWindowFactory.h
 005eb64e	src/Windows/Kit/KitWindowFactory.h
 005eda26	src/Sessions/Tunnels/ForwardingHandlerFace.cpp
+005f0652	src/Sessions/Transports/X11Display.h
 005f2480	src/Sessions/Tunnels/ForwardingHandlerFace.cpp
 005f5bc0	src/Sessions/Core/SessionLoggerOp.h
 005f5bc0	src/Sessions/Core/SuperSessionPrivate.cpp
@@ -7451,6 +7452,7 @@
 009cff96	src/Editor/Engine/EditorEngine.cpp
 009d0860	src/Editor/Config/SchemeResources.h
 009d092c	src/Editor/Config/CGlobalConfigFace.h
+009d1a4a	src/Editor/Config/SchemeResources.h
 009d43ee	src/Editor/Config/SchemeResources.h
 009d534e	src/Editor/Config/SchemeResources.h
 009d61d6	src/Editor/Config/SchemeResources.h

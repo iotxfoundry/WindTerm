@@ -15600,7 +15600,7 @@
 005dfaae	317	CEditorConfig_vt7	real	
 005dfbec	23	CEditorConfig_vt8	ref	src/Editor/Config/CGlobalConfigFace.h
 005dfc04	40	FUN_005dfc04	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
-005dfc2c	2122	lexer_scanDir	todo	
+005dfc2c	2122	lexer_scanDir	real	
 005e050e	614	FUN_005e050e	todo	
 005e0784	3693	s_text_useTabPosition_5e0784	todo	
 005e1732	472	CEditorConfig_h5e1732	real	
@@ -15807,11 +15807,11 @@
 005f0472	84	FUN_005f0472	todo	
 005f04c6	200	FUN_005f04c6	todo	
 005f0596	172	FUN_005f0596	todo	
-005f0652	663	FUN_005f0652	todo	
-005f08ea	116	FUN_005f08ea	todo	
+005f0652	663	FUN_005f0652	ref	src/Sessions/Transports/X11Display.h
+005f08ea	116	FUN_005f08ea	real	
 005f0966	239	FUN_005f0966	todo	
-005f0a68	152	FUN_005f0a68	todo	
-005f0b16	1941	x11_parseDisplay	todo	
+005f0a68	152	FUN_005f0a68	real	
+005f0b16	1941	x11_parseDisplay	real	
 005f136e	155	FUN_005f136e	todo	
 005f141a	468	FUN_005f141a	todo	
 005f1601	252	FUN_005f1601	todo	
@@ -19080,7 +19080,7 @@
 007245b2	1582	s_session_description_7245b2	todo	
 00724c76	1532	s_session_description_724c76	todo	
 0072532a	2422	s_session_description_72532a	todo	
-00725d66	1777	sessionpage_title	todo	
+00725d66	1777	sessionpage_title	real	
 00726480	2270	s_process_workingDirectory_726480	todo	
 00726e63	47	FUN_00726e63	todo	
 00726e92	87	FUN_00726e92	todo	
@@ -29395,7 +29395,7 @@
 009d15c6	105	FUN_009d15c6	todo	
 009d1630	54	strrep_retain	todo	
 009d1666	891	cfg_parseMarksSchema	todo	
-009d1a4a	1328	FUN_009d1a4a	todo	
+009d1a4a	1328	FUN_009d1a4a	ref	src/Editor/Config/SchemeResources.h
 009d1ff6	2223	scheme_keywords	todo	
 009d2926	484	FUN_009d2926	todo	
 009d2b46	2007	syntax_parseMasks	todo	
