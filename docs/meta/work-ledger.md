@@ -21,8 +21,8 @@
 |---|---:|---:|---:|---:|
 | 真实现 | 1001 | 2.58% | 460294 | 6.00% |
 | 半成品 | 32 | 0.08% | 13015 | 0.17% |
-| 引用档 | 2133 | 5.50% | 774907 | 10.10% |
-| 未触及(真工作) | 20571 | 53.09% | 5422580 | 70.69% |
+| 引用档 | 2141 | 5.53% | 792556 | 10.33% |
+| 未触及(真工作) | 20563 | 53.07% | 5404931 | 70.46% |
 | 异常清理块(非函数) | 13942 | 35.98% | 778292 | 10.15% |
 | Qt 元数据桩(非逆向对象) | 1069 | 2.76% | 222347 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -82,6 +82,7 @@
 | `src/Widgets/Views/LockScreenFace.cpp` | 10 | 3 | 16 |
 | `src/Windows/Kit/KitDockFace.h` | 13 | 0 | 10 |
 | `src/App/SuperApplicationFace.cpp` | 12 | 0 | 29 |
+| `src/Editor/Config/KitRecentHistory.cpp` | 12 | 0 | 21 |
 | `src/Sessions/Bridges/ProxyCommandSocket.h` | 12 | 0 | 12 |
 | `src/Widgets/Views/LockScreenFace.h` | 9 | 3 | 5 |
 | `src/Windows/Kit/KitWindowFactory.h` | 12 | 0 | 23 |
@@ -104,7 +105,6 @@
 | `src/Widgets/Controls/SplitterGroup.h` | 9 | 0 | 13 |
 | `src/Windows/Kit/KitBar.h` | 9 | 0 | 8 |
 | `src/App/JsEngine.cpp` | 8 | 0 | 2 |
-| `src/Editor/Config/KitRecentHistory.cpp` | 8 | 0 | 12 |
 | `src/Editor/Engine/KeymapEngine.cpp` | 8 | 0 | 7 |
 | `src/Sessions/Bridges/TelnetBridge.cpp` | 8 | 0 | 12 |
 | `src/Sessions/Core/SuperSessionPrivate.cpp` | 8 | 0 | 45 |
@@ -114,6 +114,7 @@
 | `src/Actions/ActionFactory.h` | 7 | 0 | 2 |
 | `src/Actions/SlipButtonFace.cpp` | 7 | 0 | 7 |
 | `src/Actions/SlipButtonFace.h` | 7 | 0 | 2 |
+| `src/Editor/Config/TerminalConfigSignalFace.cpp` | 5 | 2 | 4 |
 | `src/Sessions/Core/SuperSessionPrivate.h` | 7 | 0 | 35 |
 | `src/Widgets/Controls/CompleterFace.h` | 5 | 2 | 0 |
 | `src/Windows/Mux/MuxPane.h` | 7 | 0 | 1 |
@@ -143,6 +144,7 @@
 | `src/Widgets/Dialogs/SessionDialogFace.h` | 4 | 0 | 4 |
 | `src/Widgets/Dialogs/SyncInputDialogFace.cpp` | 3 | 1 | 2 |
 | `src/Widgets/Dialogs/SyncInputDialogFace.h` | 3 | 1 | 2 |
+| `src/Widgets/Panes/PaneVariantCast.cpp` | 3 | 1 | 17 |
 | `src/Widgets/Panes/ViewBase.h` | 4 | 0 | 25 |
 | `src/Widgets/Settings/SettingsFace.cpp` | 4 | 0 | 6 |
 | `src/Windows/Kit/MainWindowFace.h` | 4 | 0 | 13 |
@@ -175,9 +177,8 @@
 | `src/Widgets/Dialogs/TextMarkDialogFace.cpp` | 3 | 0 | 6 |
 | `src/Widgets/Dialogs/TriggerActionDialogFace.cpp` | 2 | 1 | 1 |
 | `src/Widgets/Dialogs/TriggerActionDialogFace.h` | 2 | 1 | 1 |
-| `src/Widgets/Panes/PaneVariantCast.cpp` | 2 | 1 | 17 |
 | `src/Widgets/Settings/SettingsFace.h` | 3 | 0 | 0 |
-| `src/Editor/Config/TerminalConfigSignalFace.cpp` | 2 | 0 | 4 |
+| `src/Editor/Config/CTerminalConfigDtor.cpp` | 2 | 0 | 3 |
 | `src/Editor/Engine/ENodes.h` | 2 | 0 | 51 |
 | `src/Editor/Engine/MatchEngine.cpp` | 2 | 0 | 15 |
 | `src/Sessions/Transfers/XModem.cpp` | 2 | 0 | 1 |
@@ -217,7 +218,6 @@
 | `src/Windows/Mux/MuxPaneJs.h` | 2 | 0 | 0 |
 | `src/Editor/Config/CKitConfigFace.cpp` | 1 | 0 | 2 |
 | `src/Editor/Config/CKitConfigFace.h` | 1 | 0 | 2 |
-| `src/Editor/Config/CTerminalConfigDtor.cpp` | 1 | 0 | 3 |
 | `src/Editor/Engine/OnigSearch.cpp` | 1 | 0 | 6 |
 | `src/Editor/Engine/OnigSearch.h` | 1 | 0 | 3 |
 | `src/Sessions/Bridges/SshBridge.cpp` | 1 | 0 | 9 |
@@ -260,6 +260,7 @@
 | `src/Widgets/Views/ItemDecoratorScript.h` | 1 | 0 | 1 |
 | `src/Widgets/Views/TerminalView.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Views/TextView.h` | 1 | 0 | 17 |
+| `src/Windows/Kit/BarPaneTitleRegistry.cpp` | 1 | 0 | 1 |
 | `src/Windows/Mux/MuxPaneJs.cpp` | 1 | 0 | 0 |
 
 ## 4. 未触及池（按体积降序前 50，下一批候选）
@@ -285,7 +286,6 @@
 | `005ffd00` | `FUN_005ffd00` | 9218 |
 | `00bbbbd0` | `FUN_00bbbbd0` | 9093 |
 | `00bbe010` | `FUN_00bbe010` | 9053 |
-| `008acf1a` | `FUN_008acf1a` | 8808 |
 | `00636f96` | `qmap_insert_string_string` | 8808 |
 | `00598cc8` | `FUN_00598cc8` | 8808 |
 | `00bdb7d0` | `FUN_00bdb7d0` | 8732 |
@@ -313,9 +313,10 @@
 | `00ac0120` | `kitty_csi_dispatch` | 7395 |
 | `00549240` | `s_session_protocol_549240` | 7347 |
 | `008b5f04` | `FUN_008b5f04` | 7331 |
-| `008aad30` | `FUN_008aad30` | 7325 |
 | `0053b7ce` | `qmap_freetree_2strings` | 7250 |
 | `0066eab8` | `FUN_0066eab8` | 7245 |
+| `00670706` | `FUN_00670706` | 7176 |
+| `00900ed0` | `MediaCenter_dtor` | 7140 |
 
 ## 5. RTTI 类清单（380 个：已建 252 / 未建 128）
 

@@ -1,7 +1,7 @@
 // CTerminalConfigDtor.cpp — CTerminalConfig 单例 dtor 真身
 // (带 0x008a0000 段:0x008a7406)。
 //
-// 出处:0x008a7406(8355B)cglobalconfig_destructor_full 真身
+// 出处:FUN_008a7406(8355B)cglobalconfig_destructor_full 真身
 // (0027.c:61394 全读)。~90% 体 = QMap 树/QString 引用计的内联展开;
 // 结构序(asm 0x008a7406-0x008a9470):
 //   S1 *this = &PTR_CGlobalConfig_vt14_01192550(@008a7408);
@@ -45,7 +45,7 @@ struct Slots {
 	void *sharedConfig = nullptr;  // +0xa0(this[0x14];0x18 子对象)
 };
 
-// 出处:0x008a7406(8355B)— 真身(结构序 S1-S5 如头注;树/链展开
+// 出处:FUN_008a7406(8355B)— 真身(结构序 S1-S5 如头注;树/链展开
 // 逐段消费面已由真身件承接:clearChildren = FUN_008aaae2(已落
 // CGlobalConfigFace.cpp)、list_nodes_destroy = 0x008aac90(登记
 // CGlobalConfigFace.cpp:518)、qlist_mapnodes_dispose = 0x008a5e36

@@ -1,7 +1,7 @@
 // PaneVariantCast.cpp — KitPane → QVariant 装载面(带 0x008a0000 段)。
 //
-// 出处:0x008a01f0(1149B)paneAsVariant 真身;0x008a0d7c(898B)
-// variantAsPane 真身;0x008a0ac6(685B)qmetatype_register(view 面);
+// 出处:FUN_008a01f0(1149B)paneAsVariant 真身;FUN_008a0d7c(898B)
+// variantAsPane 真身;FUN_008a0ac6(685B)qmetatype_register(view 面);
 // 0x008a426d(1B)/008a426e(15B)元类型 dtor/c ctor 对 ×6(0027.c 全读)。
 //
 // paneAsVariant(0x008a01f0)语料序:
@@ -108,7 +108,7 @@ QVariant paneAsVariant(void *pane)
 	return out; // 全 miss → 空 QVariant @008a0388
 }
 
-// 出处:0x008a0d7c(898B)— 真身。variantAsPane:QVariant 里的
+// 出处:FUN_008a0d7c(898B)— 真身。variantAsPane:QVariant 里的
 // Pane 指针元类型 → QMetaObject::cast 链逐类试探 → void* 或 0。
 void *variantAsPane(const QVariant &v)
 {

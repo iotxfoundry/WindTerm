@@ -1,6 +1,6 @@
 // BarPaneTitleRegistry.cpp — King::registerBarsAndPanes 真身(带 0x008a0000 段)。
 //
-// 出处:0x008a1106(12455B)King::registerBarsAndPanes — 真身。
+// 出处:FUN_008a1106(12455B)King::registerBarsAndPanes — 真身。
 // 语料 12455B 中 ~90% 为 QMap 树操作/QString 引用计的内联展开(0027.c:57345
 // 全读);业务语义 = 静态表「条名 → tr 标题」一次建表 + 按名查值。
 //
@@ -35,7 +35,7 @@
 #include <QObject>
 #include <QString>
 
-// 出处:0x008a1106(12455B)— 真身。建表序 = 语料 local_138 对数组声明序
+// 出处:FUN_008a1106(12455B)— 真身。建表序 = 语料 local_138 对数组声明序
 // (AppletBar→ShellPane;0027.c:57366-57320 逐对 fromAscii+tr 实读),
 // 表项键值即注册名(KitBar ctor 传 "KitBar" @008b3269)。
 QString kingBarPaneTitle(const QString &rawName)

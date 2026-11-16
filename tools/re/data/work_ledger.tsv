@@ -24196,8 +24196,8 @@
 008a067e	798	FUN_008a067e	ref	src/Sessions/Core/WorkspaceLoader.h
 008a09ac	263	FUN_008a09ac	todo	
 008a0ac6	685	qmetatype_register	real	src/Widgets/Panes/PaneVariantCast.cpp
-008a0d7c	898	FUN_008a0d7c	real	
-008a1106	12455	King::registerBarsAndPanes	real	
+008a0d7c	898	FUN_008a0d7c	real	src/Widgets/Panes/PaneVariantCast.cpp
+008a1106	12455	King::registerBarsAndPanes	real	src/Windows/Kit/BarPaneTitleRegistry.cpp
 008a426d	1	FUN_008a426d	stub	src/Widgets/Panes/PaneVariantCast.cpp
 008a426e	15	FUN_008a426e	ref	src/Widgets/Panes/PaneVariantCast.cpp
 008a427d	1	FUN_008a427d	todo	
@@ -24229,21 +24229,21 @@
 008a5410	390	FUN_008a5410	ref	src/Widgets/Panes/PaneVariantCast.cpp
 008a55b0	390	FUN_008a55b0	ref	src/Widgets/Panes/PaneVariantCast.cpp
 008a5750	1	CGlobalConfig_vt14	qtplumb	
-008a5752	124	FUN_008a5752	todo	
-008a57ce	8	FUN_008a57ce	stub	
-008a57d6	9	CTerminalConfig_h8a57d6	real	
-008a57e0	1	FUN_008a57e0	stub	
-008a57e2	21	FUN_008a57e2	real	
-008a57f8	17	FUN_008a57f8	real	
-008a580a	12	FUN_008a580a	real	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
-008a5816	202	FUN_008a5816	todo	
+008a5752	124	FUN_008a5752	ref	src/Editor/Config/RecentListAccessors.h
+008a57ce	8	FUN_008a57ce	stub	src/Editor/Config/TerminalConfigSignalFace.cpp
+008a57d6	9	CTerminalConfig_h8a57d6	real	src/Editor/Config/TerminalConfigSignalFace.cpp
+008a57e0	1	FUN_008a57e0	stub	src/Editor/Config/TerminalConfigSignalFace.cpp
+008a57e2	21	FUN_008a57e2	real	src/Editor/Config/TerminalConfigSignalFace.cpp
+008a57f8	17	FUN_008a57f8	real	src/Editor/Config/TerminalConfigSignalFace.cpp
+008a580a	12	FUN_008a580a	real	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h,src/Editor/Config/KitRecentHistory.cpp
+008a5816	202	FUN_008a5816	ref	src/Editor/Config/KitRecentHistory.cpp
 008a58f0	390	FUN_008a58f0	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/ConfigProfilePaths.cpp
 008a5a8e	489	FUN_008a5a8e	real	src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp
 008a5c98	387	FUN_008a5c98	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp
 008a5e36	5037	qlist_mapnodes_dispose	ref	src/Editor/Config/CTerminalConfigDtor.cpp
 008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Editor/Config/CTerminalConfigDtor.cpp,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/RecentListAccessors.h,src/Editor/Config/TerminalConfigSignalFace.cpp,src/Windows/Kit/KitWindowFactory.cpp
-008a7406	8355	cglobalconfig_destructor_full	real	
-008a94aa	572	CKitConfig_dtor_deleting	real	
+008a7406	8355	cglobalconfig_destructor_full	real	src/Editor/Config/CTerminalConfigDtor.cpp
+008a94aa	572	CKitConfig_dtor_deleting	real	src/Editor/Config/KitRecentHistory.cpp
 008a971e	646	FUN_008a971e	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008a99de	800	FUN_008a99de	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp,src/Windows/Kit/KitWindowFactory.h
 008a9d3c	1489	s_FilterEdit_8a9d3c	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
@@ -24253,7 +24253,7 @@
 008aa896	78	FUN_008aa896	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFace.h,src/Windows/Kit/KitWindowFactory.cpp,src/Windows/Kit/KitWindowFactory.h
 008aa8e4	265	FUN_008aa8e4	real	src/Editor/Config/ConfigProfilePaths.cpp,src/Editor/Config/KitRecentHistory.cpp
 008aaa0e	5	thunk_FUN_008aa8e4	ref	src/Editor/Config/KitRecentHistory.cpp
-008aaa14	26	FUN_008aaa14	todo	
+008aaa14	26	FUN_008aaa14	ref	src/Editor/Config/KitRecentHistory.cpp
 008aaa2e	1	FUN_008aaa2e	todo	
 008aaa30	10	FUN_008aaa30	todo	
 008aaa3a	144	SharedConfigHandler_vt5	qtplumb	
@@ -24263,31 +24263,31 @@
 008aab80	45	SharedConfigHandler_vt10	qtplumb	
 008aabae	187	FUN_008aabae	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008aac90	156	CGlobalConfig_list_nodes_destroy	todo	
-008aad30	7325	FUN_008aad30	todo	
+008aad30	7325	FUN_008aad30	ref	src/Editor/Config/KitRecentHistory.cpp
 008ac9d0	299	FUN_008ac9d0	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008acafc	105	FUN_008acafc	todo	
 008acb70	301	FUN_008acb70	ref	src/Editor/Config/CGlobalConfigFace.h
 008accc8	324	FUN_008accc8	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008ace30	33	FUN_008ace30	real	src/Editor/Config/KitRecentHistory.cpp
-008ace52	5	FUN_008ace52	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h,src/Editor/Config/RecentListAccessors.h
-008ace58	11	FUN_008ace58	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h,src/Editor/Config/RecentListAccessors.h
+008ace52	5	FUN_008ace52	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h,src/Editor/Config/KitRecentHistory.cpp,src/Editor/Config/RecentListAccessors.h
+008ace58	11	FUN_008ace58	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h,src/Editor/Config/KitRecentHistory.cpp,src/Editor/Config/RecentListAccessors.h
 008ace64	13	FUN_008ace64	real	src/Editor/Config/KitRecentHistory.cpp
 008ace72	11	FUN_008ace72	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/RecentListAccessors.h
 008ace7d	50	FUN_008ace7d	ref	src/Editor/Config/KitRecentHistory.cpp
 008aceaf	107	FUN_008aceaf	real	src/Editor/Config/KitRecentHistory.cpp
-008acf1a	8808	FUN_008acf1a	todo	
+008acf1a	8808	FUN_008acf1a	ref	src/Editor/Config/KitRecentHistory.cpp
 008af182	9	FUN_008af182	todo	
-008af18c	846	linklist_removeUrl	real	
-008af500	767	FUN_008af500	real	
+008af18c	846	linklist_removeUrl	real	src/Editor/Config/KitRecentHistory.cpp
+008af500	767	FUN_008af500	real	src/Editor/Config/KitRecentHistory.cpp
 008af846	492	FUN_008af846	real	src/Editor/Config/KitRecentHistory.cpp
 008afa3a	51	FUN_008afa3a	ref	src/Editor/Config/KitRecentHistory.cpp
 008afa6d	63	FUN_008afa6d	real	src/Editor/Config/KitRecentHistory.cpp
 008afaac	160	FUN_008afaac	ref	src/Editor/Config/KitRecentHistory.cpp
-008afb4c	49	FUN_008afb4c	todo	
-008afb80	94	FUN_008afb80	todo	
+008afb4c	49	FUN_008afb4c	ref	src/Editor/Config/KitRecentHistory.cpp
+008afb80	94	FUN_008afb80	ref	src/Editor/Config/KitRecentHistory.cpp
 008afc10	114	FUN_008afc10	ref	src/Editor/Config/KitRecentHistory.cpp
 008afce0	250	FUN_008afce0	ref	src/Editor/Config/KitRecentHistory.cpp
-008afe34	1021	FUN_008afe34	todo	
+008afe34	1021	FUN_008afe34	ref	src/Editor/Config/KitRecentHistory.cpp
 008b0240	634	FUN_008b0240	todo	
 008b0530	7767	FUN_008b0530	todo	
 008b23b0	2863	FUN_008b23b0	todo	

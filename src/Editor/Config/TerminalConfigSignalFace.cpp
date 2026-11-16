@@ -29,13 +29,13 @@ namespace TerminalConfigSignalFace {
 // 承载替:语料 this+8/+0xa0 槽在 CTerminalConfig 真单例(不改他车道
 // 文件);本 face 以文件级静态承载同一语义,接线归主控批。
 
-// 出处:0x008a57ce(8B)— flagInverted 真身。
+// 出处:FUN_008a57ce(8B)— flagInverted 真身。
 bool flagInverted(bool flag)
 {
 	return !flag; // *(byte*)(this+8) ^ 1 @008a57d2
 }
 
-// 出处:0x008a57d6(9B,CTerminalConfig_h8a57d6)— flagTake 真身:
+// 出处:FUN_008a57d6(9B,CTerminalConfig_h8a57d6)— flagTake 真身:
 // 读旧值 + 写 1(单参 = this+8 槽指针面)。
 bool flagTake(bool &flag)
 {
@@ -44,10 +44,10 @@ bool flagTake(bool &flag)
 	return old;
 }
 
-// 出处:0x008a57e0(1B)— 空体真身(裸 ret)。
+// 出处:FUN_008a57e0(1B)— 空体真身(裸 ret)。
 void noOp() {}
 
-// 出处:0x008a57e2(21B)— signalEmit 真身:this+0xa0 → FUN_00a85f62
+// 出处:FUN_008a57e2(21B)— signalEmit 真身:this+0xa0 → FUN_00a85f62
 // (385B,0035.c:2595 发射腿;实参透传)。承载替 = QVariant 载荷面。
 QVariant signalEmit(const QVariant &payload)
 {
@@ -56,7 +56,7 @@ QVariant signalEmit(const QVariant &payload)
 	return payload;
 }
 
-// 出处:0x008a57f8(17B)— configSet 真身:this+0xa0 →
+// 出处:FUN_008a57f8(17B)— configSet 真身:this+0xa0 →
 // variantmap_set(map,key,value,1)(00a86184 1528B QMap 写面,
 // 0035.c:2715;触发旗 = 1 @008a57fe)。
 void configSet(QVariantMap &map, const QVariant &key, const QVariant &value)

@@ -18,26 +18,26 @@
 //   读魔数门 0x008afa6d:int != -0x461819ff → 直返(树保持空)。
 //
 // "recent" 键消费族(CTerminalConfig 侧):
-//   0x008a94aa("recent" 列表加载,CKitConfig_dtor_deleting 错名 —
-//     CKitConfigFace.h 头注判例):node = findNode("recent") →
-//     size = listCount(node)(0x008ace58 = end-begin @QListData)→
-//     逐 i:listData(node)(0x008ace52 = +0x10)+ detach 腿
+// 出处:0x008a94aa("recent" 列表加载,CKitConfig_dtor_deleting 错名 —
+//     CKitConfigFace.h 头注判例):FUN_008a580a findNode("recent") →
+//     FUN_008ace58 listCount(node)(end-begin @QListData)→
+//     逐 i:FUN_008ace52 listData(node)+ detach 腿
 //     (FUN_005a0620 @008a96af,1<ref 门)→ 元素 = *(begin+i) →
 //     map["url"](QMap 树降 operator< 门 @008a95d1-964)→ 缺省空
 //     QVariant(local_58/50 初值 = 0/0x80000000)→ toString → append。
-//   0x008a580a:findNode = this+0x98 → FUN_008af846(树查;cap<0 =
+//   FUN_008a580a:findNode = this+0x98 → FUN_008af846(树查;cap<0 =
 //     不改上限)。
-//   0x008af500(767B)addRecent:trim(trimmed_helper @008af50x)→ 空
+//   FUN_008af500(767B)addRecent:trim(trimmed_helper @008af50x)→ 空
 //     早退(@008af55e size==0 门)→ linklist_removeUrl(去重)→
 //     上限门(0x008af5cx:int@+0x38 <= size → 不插)→ toUtf8 →
 //     QVariant(BA)→ map 插 "url"(qmap_detach_copy @008af794)→
 //     QList 头插(QListData::prepend @008af7af / 满 FUN_0059d0c0
 //     @008af712 — 元素 new(8) 装 QMap 树浅拷 @008af7bd)。
-//   0x008af18c(846B)removeUrl:trim + toUtf8 → 遍历 QList:
+//   FUN_008af18c(846B)removeUrl:trim + toUtf8 → 遍历 QList:
 //     元素 QMap["url"]::toByteArray() 同长 memcmp(@008af33x-34x)→
 //     命中:QMap 树消偿(qmap_freetree_variant_nodes)+ delete(8)+
 //     QListData::erase(@008af46x)。
-//   0x008a5816(202B)removeRecent(CTerminalConfig_qt_metacall 调用点
+//   FUN_008a5816(202B)removeRecent(CTerminalConfig_qt_metacall 调用点
 //     0025.c:49307):findNode("recent",-1)→ removeUrl(传 QString)。
 //   上限 0x008ace64(13B):负 → 0x7fffffff;写 int@+0x38。
 //   CTerminalConfig_qt_metacall 里读腿后 capTo(node,999)
@@ -49,12 +49,12 @@
 //     "%1%2" 拼序,selfName toLower @008a5b3x)+ QFile open(ReadOnly)
 //     → QDataStream → FUN_008afa6d(读魔数+树)→ findNode("recent")
 //     → capTo(999)。
-//   写 0x008aa8e4(265B;thunk 008aaa0e)→ open(WriteOnly)→
+//   写 FUN_008aa8e4(265B;thunk 008aaa0e)→ open(WriteOnly)→
 //     FUN_008aceaf(写魔数+树)。
 //   路径腿 FUN_008a5a8e(489B):vt+8 selfName → toLower →
 //     QtPrivate::argToQString("%1%2",2 args)→ cfg_ensureProfileDir
 //     (DAT_011c1240 guard,005d7dae 判例)。
-//   触发 0x008aaa14(26B;vt+0x18 槽体 = thunk_FUN_008aa8e4 直调腿
+//   触发 FUN_008aaa14(26B;vt+0x18 槽体 = thunk_FUN_008aa8e4 直调腿
 //     vcall @008aaa1x — ensureLoaded 四路 AND 的 vt+0x18 臂)。
 //   挂读 0x008aa896(78B)= vt+0x18 vcall & thunk_FUN_008aa6fc &
 //     FUN_008a99de & FUN_008aa39e 四路 AND(ensureLoaded 真身,
@@ -62,19 +62,19 @@
 //     证据源 — 不改已落文件,登记于本文件头注)。
 //
 // 树消偿族(条目 Entry 内层):
-//   0x008aad30(7325B)/0x008acf1a(8808B)= QList<QMap<QString,QVariant>*>
+//   FUN_008aad30(7325B)/FUN_008acf1a(8808B)= QList<QMap<QString,QVariant>*>
 //   树深消偿(qt_byte_array_unref 键 + QVariant 值 + 5 层展开递归 +
 //   freeTree/freeData @008ac9xx 区;0027.c 全读)— C++ 递归析构同相。
 //   0x008aac90(156B)list_nodes_destroy:children 树节点表消偿。
 //   0x008aaae2(126B)clearChildren(已落 CGlobalConfigFace.cpp)。
-//   0x008afe34(1021B)QMap detach(写时复制整树拷,节点 0x40,
+//   FUN_008afe34(1021B)QMap detach(写时复制整树拷,节点 0x40,
 //   FUN_008afce0 递归节点拷腿 @008afc10 新建节点腔)。
-//   0x008afb80(94B)QList<..> 共享拷(ref++ / detach 深拷段
+//   FUN_008afb80(94B)QList<..> 共享拷(ref++ / detach 深拷段
 //   FUN_0081be10 @008afbd2)。
 //   0x008afc10(114B)createNode 腔:new 节点(0x40)+ key BA ref++ +
 //   QVariant 拷 + QList 拷 + int 拷。
-//   0x008afb4c(49B)QList 清腔(shared_null 换写 + dispose)。
-//   0x008ace30(33B)Entry 默认构(QVariant 空 + QList shared_null +
+//   FUN_008afb4c(49B)QList 清腔(shared_null 换写 + dispose)。
+//   FUN_008ace30(33B)Entry 默认构(QVariant 空 + QList shared_null +
 //   int 0x7fffffff)。
 //
 // 注(铁律:不改已落文件):CGlobalConfigFace.cpp ensureLoaded 的
@@ -101,7 +101,7 @@ namespace {
 constexpr int kMagic = -0x461819ff; // 0xb9e7e601 负字面(汇编 esi 实读)
 
 // RecentEntry — CGlobalConfig +0x98 树节点值(0x40)语料布局。
-// 出处:0x008afc10(114B)/0x008af846(492B)/0x008ace30(33B)实读。
+// 出处:FUN_008afc10(114B)/FUN_008af846(492B)/FUN_008ace30(33B)实读。
 struct RecentEntry
 {
 	QVariant value;                                  // +0x00
@@ -132,7 +132,7 @@ void capTo(RecentEntry &e, int max)
 	e.cap = max < 0 ? 0x7fffffff : max; // @008ace6x 负值腿
 }
 
-// 出处:0x008af18c(846B)— removeUrl:trim→toUtf8→遍历条目表,
+// 出处:FUN_008af18c(846B)— removeUrl:trim→toUtf8→遍历条目表,
 // 元素 map["url"]::toByteArray() 同长 memcmp 命中 → 树消偿 + delete
 // + QListData::erase(@008af46x)。QList 移除同相承载。
 void removeUrl(RecentEntry &e, const QString &rawUrl)
@@ -152,7 +152,7 @@ void removeUrl(RecentEntry &e, const QString &rawUrl)
 	}
 }
 
-// 出处:0x008af500(767B)— addRecent:trim→空早退→removeUrl 去重→
+// 出处:FUN_008af500(767B)— addRecent:trim→空早退→removeUrl 去重→
 // 上限门(cap <= size 不插,@008af5cx)→ "url" map 头插。
 void addRecent(RecentEntry &e, const QString &rawUrl, const QVariant &payload)
 {
@@ -183,14 +183,14 @@ QStringList loadRecentKits(RecentEntry &e)
 	return out;
 }
 
-// 出处:0x008ace30(33B)— defaultEntry:QVariant 空 + QList
+// 出处:FUN_008ace30(33B)— defaultEntry:QVariant 空 + QList
 // shared_null + cap 0x7fffffff。
 RecentEntry defaultEntry()
 {
 	return RecentEntry{}; // cap 缺省 0x7fffffff @008ace30
 }
 
-// 出处:0x008aceaf(107B)— writeHistory:<< 魔数 → << size(begin..end)
+// 出处:FUN_008aceaf(107B)— writeHistory:<< 魔数 → << size(begin..end)
 // → 逐节点 << key(QByteArray)→ FUN_008ace7d(QVariant + QList + int)。
 // 树遍历 = previousNode 中序(008acebx 区);QHash 承载(键序差:语料
 // QMap 升序 — 读侧不依赖序,序列游标同相)。
@@ -220,7 +220,7 @@ QDataStream &writeHistory(QDataStream &s, const QHash<QByteArray, RecentEntry> &
 	return s;
 }
 
-// 出处:0x008afa6d(63B)+ 0x008afa3a(51B)— readHistory 对称:
+// 出处:FUN_008afa6d(63B)+ FUN_008afa3a(51B)— readHistory 对称:
 // >> 魔数门(不配直返 @008afa7x)→ 逐条 >> key + 条目。
 QDataStream &readHistory(QDataStream &s, QHash<QByteArray, RecentEntry> &map)
 {
@@ -270,7 +270,7 @@ QString reopenHistoryPath(const QString &selfNameLower, const char *tail)
 
 namespace KitRecentHistory {
 
-// 出处:0x008aa6fc(363B)— vt+0x28 槽真身读腿。
+// 出处:FUN_008aa6fc(363B)— vt+0x28 槽真身读腿。
 bool loadReopenHistory()
 {
 	const QString path = reopenHistoryPath(
@@ -280,13 +280,12 @@ bool loadReopenHistory()
 		return false;                                   // uVar1=0 腿
 	QDataStream ds(&f);
 	readHistory(ds, s_recentMap);                       // FUN_008afa6d
-	// findNode("recent")+capTo(999)@008aa7bc-8x(0025.c:49204-05 对偶)
 	RecentEntry &e = recentEntryRef(QByteArrayLiteral("recent"), -1);
 	capTo(e, 999);                                      // @008ace64
 	return true;
 }
 
-// 出处:0x008aa8e4(265B)— vt+0x28 槽真身写腿。
+// 出处:FUN_008aa8e4(265B)— vt+0x28 槽真身写腿。
 bool saveReopenHistory()
 {
 	const QString path = reopenHistoryPath(
@@ -305,24 +304,24 @@ RecentEntry &recentNode(const QByteArray &key, int cap)
 	return recentEntryRef(key, cap);
 }
 
-// 出处:0x008af500(767B)addRecent / 0x008af18c(846B)removeUrl /
-// 0x008a5816(202B)removeRecent / 0x008a94aa(572B)loadRecentKits /
-// 0x008ace64(13B)capTo — 转发面(键 "recent" 字面 @008a94f1)。
+// 出处:FUN_008af500(767B)addRecent / FUN_008af18c(846B)removeUrl /
+// FUN_008a5816(202B)removeRecent / FUN_008a94aa(572B)loadRecentKits /
+// FUN_008ace64(13B)capTo — 转发面(键 "recent" 字面 @008a94f1)。
 void addRecentUrl(const QString &url, const QVariant &payload)
 {
-	addRecent(recentEntryRef(QByteArrayLiteral("recent"), -1), url, payload);
+	addRecent(recentEntryRef(QByteArrayLiteral("recent"), -1), url, payload); // FUN_008af500
 }
 void removeRecentUrl(const QString &url)
 {
-	removeUrl(recentEntryRef(QByteArrayLiteral("recent"), -1), url);
+	removeUrl(recentEntryRef(QByteArrayLiteral("recent"), -1), url); // FUN_008af18c
 }
 QStringList loadRecentKits()
 {
-	return loadRecentKits(recentEntryRef(QByteArrayLiteral("recent"), -1));
+	return loadRecentKits(recentEntryRef(QByteArrayLiteral("recent"), -1)); // FUN_008a94aa
 }
 void capRecent(int max)
 {
-	capTo(recentEntryRef(QByteArrayLiteral("recent"), -1), max);
+	capTo(recentEntryRef(QByteArrayLiteral("recent"), -1), max); // FUN_008ace64
 }
 
 } // namespace KitRecentHistory
