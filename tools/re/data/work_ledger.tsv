@@ -15220,7 +15220,7 @@
 005be1c2	276	s_text_zoomFactor_5be1c2	cleanup	
 005be2ee	9	FUN_005be2ee	todo	
 005be2f8	112	FUN_005be2f8	todo	
-005be37e	112	FUN_005be37e	todo	
+005be37e	112	FUN_005be37e	ref	src/Widgets/Settings/DependentWidgets.h
 005be404	109	FUN_005be404	todo	
 005be47a	251	FUN_005be47a	todo	
 005be592	104	FUN_005be592	todo	
@@ -19353,7 +19353,7 @@
 00735f35	260	FUN_00735f35	todo	
 0073604a	1783	sender_targets	todo	
 007367fd	928	s_TabSettings_7367fd	todo	
-00736bfe	862	settings_enableDependentWidgets	todo	
+00736bfe	862	settings_enableDependentWidgets	real	
 00736f9e	344	FUN_00736f9e	todo	
 00737106	178	FUN_00737106	todo	
 007371c0	75	FUN_007371c0	todo	
