@@ -8,7 +8,7 @@
 
 | 目录 | 文件 | 行数 | 类 | 唯一地址 | cited 标记 |
 |---|---:|---:|---:|---:|---:|
-| `Actions` | 22 | 1789 | 16 | 156 | 18 |
+| `Actions` | 32 | 2202 | 16 | 188 | 29 |
 | `App` | 20 | 3329 | 9 | 327 | 75 |
 | `Editor/Config` | 27 | 3556 | 20 | 289 | 68 |
 | `Editor/Engine` | 35 | 12579 | 61 | 1274 | 463 |
@@ -26,16 +26,16 @@
 | `Terminal` | 18 | 6596 | 15 | 335 | 80 |
 | `Utility` | 43 | 2706 | 26 | 5 | 14 |
 | `Widgets` | 6 | 741 | 3 | 4 | 0 |
-| `Widgets/Bars` | 40 | 1813 | 18 | 68 | 22 |
-| `Widgets/Controls` | 100 | 5228 | 67 | 437 | 79 |
+| `Widgets/Bars` | 56 | 2554 | 18 | 146 | 49 |
+| `Widgets/Controls` | 108 | 5780 | 67 | 513 | 84 |
 | `Widgets/Dialogs` | 87 | 4747 | 53 | 408 | 109 |
 | `Widgets/Palette` | 4 | 182 | 1 | 1 | 0 |
 | `Widgets/Panes` | 25 | 1319 | 18 | 128 | 21 |
-| `Widgets/Settings` | 26 | 3378 | 27 | 350 | 109 |
-| `Widgets/Views` | 50 | 3775 | 24 | 128 | 60 |
+| `Widgets/Settings` | 28 | 3565 | 27 | 372 | 119 |
+| `Widgets/Views` | 52 | 3886 | 24 | 132 | 60 |
 | `Windows/Kit` | 13 | 2766 | 11 | 431 | 43 |
 | `Windows/Mux` | 12 | 2947 | 9 | 635 | 27 |
-| **合计** | **666** | **71350** | **460** | **5451** | **1291** |
+| **合计** | **704** | **73354** | **460** | **5649** | **1344** |
 
 ## 2. 被引用最多的地址（多为共享腿，不要重复实现）
 
@@ -47,15 +47,15 @@
 | `FUN_00809d78` | 9 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Editor/Config/CTerminalConfig.cpp<br>src/Editor/Config/CTerminalConfig.h |
 | `FUN_007664a2` | 9 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Windows/Kit/KitBar.cpp |
 | `FUN_006926c2` | 9 | src/Actions/ToolBarBuilder.cpp<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Widgets/Bars/KingMenuBar.h |
+| `FUN_0090e084` | 8 | src/App/ApplicationTheme.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h<br>src/Widgets/Bars/BarFaces.cpp |
 | `FUN_008d2f7e` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp |
 | `FUN_0076b9ec` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.h<br>src/Editor/Engine/KeymapEngine.cpp |
 | `FUN_0064b102` | 8 | src/App/JsEngine.cpp<br>src/App/JsEngine.h<br>src/App/StartupChain.cpp<br>src/Windows/Mux/MuxPane.cpp |
 | `FUN_0058dac2` | 8 | src/Widgets/Bars/BreadCrumbFace.cpp<br>src/Widgets/Bars/BreadCrumbFace.h<br>src/Widgets/Controls/SearchEditFace.cpp<br>src/Widgets/Controls/SearchEditFace.h |
 | `FUN_00b422d0` | 7 | src/Editor/Engine/CodecMemo.cpp<br>src/Editor/Engine/CodecMemo.h<br>src/Editor/Engine/EditorEngine.cpp<br>src/Editor/Engine/MatchEngine.cpp |
 | `FUN_008c9ee4` | 7 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Windows/Kit/KitWindowAssemblyFace.cpp<br>src/Windows/Kit/KitWindowAssemblyFace.h |
+| `FUN_008bca9e` | 7 | src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h<br>src/Widgets/Bars/QuickUuidRun.cpp<br>src/Windows/Kit/KitWindowAssemblyFace.cpp |
 | `FUN_008062b6` | 7 | src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h |
-| `FUN_0076663e` | 7 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.h<br>src/Windows/Kit/KitWindowFactory.cpp |
-| `FUN_007662e6` | 7 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/Sessions/Core/WorkspaceLoader.h<br>src/Windows/Kit/KitWindowFactory.cpp |
 
 ## 3. 疑似重复实现（同一地址在 2+ 个 .cpp 带实现标记）
 

@@ -13403,7 +13403,7 @@
 00531674	124	FUN_00531674	todo	
 005316f0	134	FUN_005316f0	todo	
 0053177e	59	FUN_0053177e	todo	
-005317ba	70	FUN_005317ba	todo	
+005317ba	70	FUN_005317ba	ref	src/Widgets/Settings/EditPanelBehavior.cpp
 00531800	79	FUN_00531800	todo	
 00531850	72	FUN_00531850	todo	
 00531898	73	FUN_00531898	todo	
@@ -13424,13 +13424,13 @@
 005338b8	180	FUN_005338b8	todo	
 0053397c	81	FUN_0053397c	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 005339d6	9	FUN_005339d6	todo	
-005339e0	9	FUN_005339e0	todo	
+005339e0	9	FUN_005339e0	real	
 005339ea	9	FUN_005339ea	todo	
 005339f4	12	FUN_005339f4	todo	
 00533a00	12	FUN_00533a00	todo	
 00533a0c	9	FUN_00533a0c	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 00533a16	177	FUN_00533a16	todo	
-00533ac8	136	FUN_00533ac8	todo	
+00533ac8	136	FUN_00533ac8	ref	src/Widgets/Settings/EditPanelBehavior.cpp
 00533b50	199	FUN_00533b50	todo	
 00533c18	130	TriggerActionEditPanel_vt6	real	
 00533ca0	108	FUN_00533ca0	todo	
@@ -13989,82 +13989,82 @@
 00561990	102	FUN_00561990	ref	src/Widgets/Views/LockScreenFace.cpp
 00561a00	108	FUN_00561a00	ref	src/Widgets/Dialogs/MasterPasswordDialogFace.cpp,src/Widgets/Views/LockScreenFace.cpp
 00561a70	104	FUN_00561a70	ref	src/Widgets/Views/LockScreenFace.cpp
-00561af0	430	FUN_00561af0	todo	
-00561c9e	129	FUN_00561c9e	stub	src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
+00561af0	430	FUN_00561af0	real	
+00561c9e	129	FUN_00561c9e	real	src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
 00561d28	226	FUN_00561d28	ref	src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
 00561e30	424	FUN_00561e30	todo	
-0056200c	840	FUN_0056200c	todo	
-0056237e	501	FUN_0056237e	todo	
-00562596	507	FUN_00562596	todo	
-005627b6	134	FUN_005627b6	todo	
-0056283c	115	FUN_0056283c	todo	
+0056200c	840	FUN_0056200c	real	
+0056237e	501	FUN_0056237e	real	
+00562596	507	FUN_00562596	real	
+005627b6	134	FUN_005627b6	real	
+0056283c	115	FUN_0056283c	real	
 005628c0	93	FUN_005628c0	todo	
 00562930	102	FUN_00562930	todo	
 005629a0	98	FUN_005629a0	todo	
-00562a02	46	FUN_00562a02	todo	
+00562a02	46	FUN_00562a02	ref	src/Widgets/Settings/EditPanelBehavior.cpp
 00562a30	425	FUN_00562a30	todo	
-00562be2	314	FUN_00562be2	todo	
-00562d1c	94	FUN_00562d1c	todo	
+00562be2	314	FUN_00562be2	ref	src/Widgets/Settings/EditPanelBehavior.cpp
+00562d1c	94	FUN_00562d1c	real	
 00562d7a	1	FUN_00562d7a	todo	
 00562d7c	20	FUN_00562d7c	todo	
-00562d90	108	FUN_00562d90	todo	
+00562d90	108	FUN_00562d90	ref	src/Widgets/Settings/EditPanelBehavior.cpp
 00562e00	124	FUN_00562e00	todo	
 00562e7c	98	FUN_00562e7c	todo	
-00562ede	194	FUN_00562ede	todo	
-00562fa8	376	FUN_00562fa8	todo	
-00563135	83	FUN_00563135	todo	
-00563188	83	FUN_00563188	todo	
-005631dc	63	FUN_005631dc	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
-0056321c	63	FUN_0056321c	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
-0056325c	1268	s_king__visible_56325c	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
+00562ede	194	FUN_00562ede	real	
+00562fa8	376	FUN_00562fa8	real	
+00563135	83	FUN_00563135	real	
+00563188	83	FUN_00563188	real	
+005631dc	63	FUN_005631dc	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
+0056321c	63	FUN_0056321c	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
+0056325c	1268	s_king__visible_56325c	stub	src/Widgets/Settings/EditPanelBehavior.h,src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 0056376e	90	FUN_0056376e	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
-005637d0	1488	editor_lines_dedup	todo	
+005637d0	1488	editor_lines_dedup	real	
 00563df0	102	FUN_00563df0	todo	
 00563e60	41	FUN_00563e60	todo	
-00563e90	271	FUN_00563e90	todo	
-00563f9f	524	s_king__invisible_563f9f	todo	
-005641d2	280	FUN_005641d2	todo	
-005642ea	431	s_king__invisible_5642ea	todo	
-005644ce	34	FUN_005644ce	todo	
+00563e90	271	FUN_00563e90	real	
+00563f9f	524	s_king__invisible_563f9f	real	
+005641d2	280	FUN_005641d2	real	src/Widgets/Controls/SafeEditBehavior.cpp
+005642ea	431	s_king__invisible_5642ea	real	src/Widgets/Controls/SafeEditBehavior.cpp
+005644ce	34	FUN_005644ce	real	src/Widgets/Controls/SafeEditBehavior.cpp
 005644f0	277	FUN_005644f0	todo	
-00564616	88	FUN_00564616	todo	
-00564676	56	FUN_00564676	todo	
-005646ae	148	FUN_005646ae	ref	src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
-00564750	461	FUN_00564750	todo	
-00564936	336	FUN_00564936	todo	
+00564616	88	FUN_00564616	real	src/Widgets/Controls/SafeEditBehavior.cpp
+00564676	56	FUN_00564676	real	
+005646ae	148	FUN_005646ae	real	src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
+00564750	461	FUN_00564750	real	
+00564936	336	FUN_00564936	real	
 00564a86	927	action_createShortcut	todo	
-00564e6e	390	s_king__matchWholeWord_564e6e	todo	
-0056500e	14	FUN_0056500e	todo	
-0056501c	19	FUN_0056501c	todo	
-00565030	890	s_text_matchWholeWord_565030	todo	
-0056540a	905	s_text_matchWholeWord_56540a	todo	
+00564e6e	390	s_king__matchWholeWord_564e6e	real	src/Widgets/Controls/SearchEditMatch.h
+0056500e	14	FUN_0056500e	real	src/Widgets/Controls/SearchEditMatch.cpp
+0056501c	19	FUN_0056501c	real	src/Widgets/Controls/SearchEditMatch.cpp
+00565030	890	s_text_matchWholeWord_565030	real	src/Widgets/Controls/SearchEditMatch.h
+0056540a	905	s_text_matchWholeWord_56540a	real	src/Widgets/Controls/SearchEditMatch.h
 005657f6	61	FUN_005657f6	todo	
 00565840	102	FUN_00565840	todo	
-005658b0	50	FUN_005658b0	todo	
+005658b0	50	FUN_005658b0	real	
 005658e2	55	FUN_005658e2	todo	
-00565919	65	FUN_00565919	todo	
-0056595a	121	FUN_0056595a	todo	
+00565919	65	FUN_00565919	real	
+0056595a	121	FUN_0056595a	real	
 005659d4	513	overlay_makeBusyWidget	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
 00565c0e	202	SlipButton_dtor	ref	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
 00565cd8	9	FUN_00565cd8	todo	
 00565ce2	23	SlipButton_dtor_deleting	todo	
 00565cf9	6	FUN_00565cf9	todo	
-00565d00	146	FUN_00565d00	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
+00565d00	146	FUN_00565d00	real	src/Actions/SlipButtonAnimation.cpp,src/Actions/SlipButtonAnimation.h,src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
 00565da6	25	FUN_00565da6	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
 00565dc0	359	FUN_00565dc0	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
 00565f28	18	FUN_00565f28	todo	
 00565f3a	42	FUN_00565f3a	ref	src/Actions/SlipButtonFace.cpp
 00565f64	350	SlipButton_vt14	real	src/Actions/SlipButtonFace.cpp,src/Actions/SlipButtonFace.h
 005660d6	5	SlipButton_vt15	ref	src/Actions/SlipButtonFace.cpp
-005660dc	443	FUN_005660dc	todo	
-005662a0	386	FUN_005662a0	todo	
-0056642a	84	FUN_0056642a	ref	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
-0056647e	543	FUN_0056647e	ref	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
-005666c6	92	FUN_005666c6	todo	
-0056672a	179	FUN_0056672a	ref	src/App/IconFactory.h,src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h,src/Widgets/Settings/TriggerPageFace.cpp
-005667de	58	FUN_005667de	todo	
-00566818	81	FUN_00566818	todo	
-0056686a	722	FUN_0056686a	todo	
+005660dc	443	FUN_005660dc	real	src/Actions/SlipButtonAnimation.cpp,src/Actions/SlipButtonToggle.cpp
+005662a0	386	FUN_005662a0	real	src/Actions/SlipButtonBusy.cpp,src/Actions/SlipButtonBusy.h
+0056642a	84	FUN_0056642a	real	src/Actions/SlipButtonBusy.h,src/Actions/SlipButtonBusyText.cpp,src/Actions/SlipButtonBusyText.h,src/Actions/SlipButtonToggle.cpp,src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
+0056647e	543	FUN_0056647e	real	src/Actions/SlipButtonBusyText.h,src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
+005666c6	92	FUN_005666c6	real	src/Actions/SlipButtonBusyText.h
+0056672a	179	FUN_0056672a	real	src/Actions/SlipButtonAnimation.cpp,src/Actions/SlipButtonToggle.h,src/App/IconFactory.h,src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h,src/Widgets/Settings/TriggerPageFace.cpp
+005667de	58	FUN_005667de	real	src/Actions/SlipButtonToggle.h
+00566818	81	FUN_00566818	real	src/Actions/SlipButtonAnimation.cpp,src/Actions/SlipButtonAnimation.h,src/Actions/SlipButtonToggle.h
+0056686a	722	FUN_0056686a	real	src/Actions/SlipButtonPaint.h
 00566b60	272	s_TableWidget_566b60	todo	
 00566c80	202	FUN_00566c80	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 00566d4a	35	FUN_00566d4a	todo	
@@ -14079,7 +14079,7 @@
 00567342	68	FUN_00567342	todo	
 00567386	577	FUN_00567386	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 005675e8	69	FUN_005675e8	real	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
-00567636	1600	s_text_pattern_567636	todo	
+00567636	1600	s_text_pattern_567636	real	src/Widgets/Bars/PatternTableFill.h
 00567d6a	115	FUN_00567d6a	todo	
 00567ded	161	FUN_00567ded	todo	
 00567e96	371	FUN_00567e96	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
@@ -14093,38 +14093,38 @@
 00569fb4	119	FUN_00569fb4	todo	
 0056a02c	124	FUN_0056a02c	todo	
 0056a0a8	98	FUN_0056a0a8	todo	
-0056a10a	1451	s_king__close_56a10a	todo	
-0056a70a	528	s_quick_label_56a70a	todo	
-0056a942	1282	s_quick_label_56a942	todo	
-0056ae95	606	s_quick_label_56ae95	todo	
-0056b11d	3102	s_quick_label_56b11d	todo	
-0056be56	3738	s_quick_group_56be56	todo	
-0056ce72	570	FUN_0056ce72	todo	
-0056d0ac	1831	s_king__monoLogo_56d0ac	todo	
-0056d890	1318	s_quick_uuid_56d890	todo	
-0056de16	90	FUN_0056de16	todo	
+0056a10a	1451	s_king__close_56a10a	real	src/Widgets/Bars/QuickGroupAction.h
+0056a70a	528	s_quick_label_56a70a	real	src/Widgets/Bars/QuickLabelHeap.h
+0056a942	1282	s_quick_label_56a942	real	src/Widgets/Bars/QuickLabelHeap.h
+0056ae95	606	s_quick_label_56ae95	ref	src/Widgets/Bars/QuickLabelHeap.h
+0056b11d	3102	s_quick_label_56b11d	ref	src/Widgets/Bars/QuickLabelHeap.h
+0056be56	3738	s_quick_group_56be56	real	src/Widgets/Bars/QuickBarRefresh.cpp,src/Widgets/Bars/QuickBarRefresh.h,src/Widgets/Bars/QuickGroupAction.h
+0056ce72	570	FUN_0056ce72	real	src/Widgets/Bars/QuickBarWire.h
+0056d0ac	1831	s_king__monoLogo_56d0ac	real	src/Widgets/Bars/MonoLogoButtons.h
+0056d890	1318	s_quick_uuid_56d890	real	src/Widgets/Bars/QuickGroupAction.cpp,src/Widgets/Bars/QuickGroupAction.h,src/Widgets/Bars/QuickUuidRun.h
+0056de16	90	FUN_0056de16	real	
 0056de70	168	s_quickbar_showCommandsInOrder_56de70	todo	
 0056df30	171	s_quickbar_showGroupTitle_56df30	todo	
-0056dff6	171	s_quickbar_showMultipleGroups_56dff6	todo	
-0056e0be	69	FUN_0056e0be	todo	
-0056e104	257	FUN_0056e104	todo	
-0056e22d	64	FUN_0056e22d	todo	
+0056dff6	171	s_quickbar_showMultipleGroups_56dff6	ref	src/Widgets/Bars/QuickBarRefresh.cpp
+0056e0be	69	FUN_0056e0be	real	src/Widgets/Bars/QuickBarWire.h
+0056e104	257	FUN_0056e104	real	src/Widgets/Controls/CollapseAnimation.cpp
+0056e22d	64	FUN_0056e22d	real	
 0056e26e	402	FUN_0056e26e	real	src/App/StateStore.cpp,src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h,src/Windows/Kit/KitWindowFace.h
-0056e420	288	FUN_0056e420	todo	
-0056e540	1291	s_ActionButton_56e540	ref	src/Widgets/Bars/ActionToolBarFace.cpp,src/Widgets/Bars/ActionToolBarFace.h
-0056ea86	1325	s_quickbar_showCommandsInOrder_56ea86	cleanup	
-0056efde	265	FUN_0056efde	todo	
-0056f0ef	128	FUN_0056f0ef	todo	
+0056e420	288	FUN_0056e420	ref	src/Widgets/Bars/QuickBarRefresh.cpp,src/Widgets/Bars/QuickBarRefresh.h
+0056e540	1291	s_ActionButton_56e540	ref	src/Widgets/Bars/ActionToolBarFace.cpp,src/Widgets/Bars/ActionToolBarFace.h,src/Widgets/Bars/QuickBarRefresh.cpp,src/Widgets/Bars/QuickBarRefresh.h
+0056ea86	1325	s_quickbar_showCommandsInOrder_56ea86	ref	src/Widgets/Bars/QuickBarWire.cpp,src/Widgets/Bars/QuickBarWire.h
+0056efde	265	FUN_0056efde	real	src/Widgets/Bars/QuickDialogSlots.cpp
+0056f0ef	128	FUN_0056f0ef	real	
 0056f178	5	thunk_FUN_0056efde	todo	
 0056f17d	92	FUN_0056f17d	todo	
 0056f1d9	128	FUN_0056f1d9	todo	
-0056f262	500	FUN_0056f262	todo	
-0056f476	335	FUN_0056f476	todo	
-0056f5c5	646	FUN_0056f5c5	todo	
-0056f866	3951	s_king__config_56f866	ref	src/App/StateStore.cpp,src/Windows/Kit/KitWindowFace.h
-005708ad	8	FUN_005708ad	todo	
-005708b5	179	FUN_005708b5	todo	
-00570970	164	FUN_00570970	todo	
+0056f262	500	FUN_0056f262	real	src/Widgets/Bars/QuickBarRefresh.cpp,src/Widgets/Bars/QuickBarRefresh.h
+0056f476	335	FUN_0056f476	real	src/Widgets/Bars/QuickBarRefresh.cpp,src/Widgets/Bars/QuickBarRefresh.h
+0056f5c5	646	FUN_0056f5c5	real	
+0056f866	3951	s_king__config_56f866	real	src/App/StateStore.cpp,src/Widgets/Bars/QuickBarRefresh.h,src/Widgets/Bars/QuickDialogSlots.cpp,src/Widgets/Bars/QuickDialogSlots.h,src/Windows/Kit/KitWindowFace.h
+005708ad	8	FUN_005708ad	real	
+005708b5	179	FUN_005708b5	real	
+00570970	164	FUN_00570970	real	
 00570a24	92	FUN_00570a24	todo	
 00570a80	72	FUN_00570a80	real	src/App/StateStore.cpp,src/Windows/Kit/KitWindowFace.h
 00570ac8	8	FUN_00570ac8	todo	
@@ -14485,13 +14485,13 @@
 0058d3f0	111	FUN_0058d3f0	todo	
 0058d460	124	FUN_0058d460	todo	
 0058d4dc	134	FUN_0058d4dc	real	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
-0058d562	106	FUN_0058d562	todo	
-0058d5dc	60	FUN_0058d5dc	todo	
+0058d562	106	FUN_0058d562	ref	src/Widgets/Controls/BrowseEditParts.cpp
+0058d5dc	60	FUN_0058d5dc	ref	src/Widgets/Controls/BrowseEditParts.cpp
 0058d620	24	FUN_0058d620	todo	
 0058d638	105	SideSeparator_vt14	real	
 0058d6aa	124	FUN_0058d6aa	todo	
-0058d736	165	boxlayout_insertRtlAware	todo	
-0058d7dc	51	FUN_0058d7dc	todo	
+0058d736	165	boxlayout_insertRtlAware	real	
+0058d7dc	51	FUN_0058d7dc	real	src/Widgets/Controls/BrowseEditParts.cpp,src/Widgets/Controls/BrowseEditParts.h
 0058d818	296	FUN_0058d818	real	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
 0058d940	47	FUN_0058d940	real	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h,src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 0058d970	82	FUN_0058d970	real	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
@@ -14845,7 +14845,7 @@
 005b3110	111	FUN_005b3110	todo	
 005b3180	87	FilterEditAction_vt14	real	
 005b31f0	155	FUN_005b31f0	ref	src/Widgets/Controls/SwitchButtonFace.cpp
-005b329c	283	FUN_005b329c	todo	
+005b329c	283	FUN_005b329c	ref	src/Widgets/Controls/SearchEditMatch.cpp
 005b33e0	270	SwitchButton_vt5	real	src/Widgets/Controls/SwitchButtonFace.cpp,src/Widgets/Controls/SwitchButtonFace.h
 005b3510	1	FUN_005b3510	todo	
 005b3511	28	FUN_005b3511	todo	
@@ -15225,9 +15225,9 @@
 005be47a	251	FUN_005be47a	todo	
 005be592	104	FUN_005be592	todo	
 005be60a	108	FUN_005be60a	todo	
-005be68c	104	FUN_005be68c	todo	
+005be68c	104	FUN_005be68c	ref	src/Widgets/Bars/QuickUuidRun.cpp,src/Widgets/Bars/QuickUuidRun.h
 005be704	105	FUN_005be704	todo	
-005be77e	108	FUN_005be77e	todo	
+005be77e	108	FUN_005be77e	ref	src/Widgets/Bars/QuickUuidRun.cpp,src/Widgets/Bars/QuickUuidRun.h
 005be7fa	105	FUN_005be7fa	todo	
 005be874	105	FUN_005be874	todo	
 005be8ee	105	FUN_005be8ee	todo	
@@ -16871,7 +16871,7 @@
 0064ab32	19	JsEngine_dtor	ref	src/App/JsEngine.cpp,src/App/JsEngine.h
 0064ab46	23	JsEngine_dtor_deleting	ref	src/App/JsEngine.cpp
 0064ab5e	76	FUN_0064ab5e	real	src/Actions/ActionFactory.cpp,src/App/JsEngine.cpp,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp
-0064abb2	809	FUN_0064abb2	real	src/App/JsEngine.cpp,src/App/JsEngine.h
+0064abb2	809	FUN_0064abb2	real	src/App/JsEngine.cpp,src/App/JsEngine.h,src/Widgets/Settings/EditPanelBehavior.cpp
 0064af3c	348	FUN_0064af3c	real	src/App/JsEngine.cpp,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Windows/Mux/MuxPaneJs.cpp,src/Windows/Mux/MuxPaneJs.h
 0064b0be	18	FUN_0064b0be	real	src/Actions/ActionFactory.cpp,src/App/JsEngine.cpp,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp
 0064b0d0	41	FUN_0064b0d0	real	src/Actions/ActionFactory.cpp,src/App/JsEngine.cpp,src/App/JsEngine.h
@@ -18399,20 +18399,20 @@
 006cfe3b	85	FUN_006cfe3b	todo	
 006cfe98	1230	FUN_006cfe98	stub	src/Widgets/Dialogs/QuickDialogFace.cpp,src/Widgets/Dialogs/QuickDialogFace.h
 006d0366	145	FUN_006d0366	todo	
-006d0408	21	FUN_006d0408	todo	
+006d0408	21	FUN_006d0408	ref	src/Widgets/Bars/QuickDialogSlots.cpp,src/Widgets/Bars/QuickDialogSlots.h
 006d041d	488	s_quick_group_6d041d	todo	
 006d062e	874	s_king__monoLogo_6d062e	todo	
-006d09f6	141	FUN_006d09f6	todo	
+006d09f6	141	FUN_006d09f6	ref	src/Widgets/Bars/QuickUuidRun.cpp,src/Widgets/Bars/QuickUuidRun.h
 006d0a84	111	FUN_006d0a84	todo	
-006d0afc	18	FUN_006d0afc	todo	
+006d0afc	18	FUN_006d0afc	ref	src/Widgets/Bars/QuickDialogSlots.cpp,src/Widgets/Bars/QuickDialogSlots.h
 006d0b0e	670	FUN_006d0b0e	todo	
-006d0dee	468	s_quick_group_6d0dee	todo	
+006d0dee	468	s_quick_group_6d0dee	ref	src/Widgets/Bars/QuickDialogSlots.cpp,src/Widgets/Bars/QuickDialogSlots.h
 006d0fe2	1246	s_quick_group_6d0fe2	todo	
 006d1518	2651	s_quick_group_6d1518	todo	
 006d204e	1183	s_quick_label_6d204e	todo	
 006d2576	128	FUN_006d2576	ref	src/Widgets/Dialogs/QuickDialogFace.cpp
 006d25fe	3785	s_quickbar_showCommandsInOrder_6d25fe	todo	
-006d3630	125	FUN_006d3630	real	src/Widgets/Dialogs/QuickDialogFace.cpp,src/Widgets/Dialogs/QuickDialogFace.h
+006d3630	125	FUN_006d3630	real	src/Widgets/Bars/QuickDialogSlots.cpp,src/Widgets/Bars/QuickDialogSlots.h,src/Widgets/Dialogs/QuickDialogFace.cpp,src/Widgets/Dialogs/QuickDialogFace.h
 006d36be	52	FUN_006d36be	todo	
 006d36f2	166	FUN_006d36f2	todo	
 006d37b0	2394	s_quick_label_6d37b0	todo	
@@ -19858,7 +19858,7 @@
 0075d966	5	FUN_0075d966	todo	
 0075d96c	3	FUN_0075d96c	ref	src/Windows/Mux/MuxPaneView.cpp,src/Windows/Mux/MuxPaneView.h
 0075d970	20	FUN_0075d970	todo	
-0075d984	191	FUN_0075d984	todo	
+0075d984	191	FUN_0075d984	ref	src/Widgets/Controls/BrowseEditParts.cpp
 0075da66	20	FUN_0075da66	todo	
 0075da7a	8	FUN_0075da7a	todo	
 0075da82	237	FUN_0075da82	todo	
@@ -19981,7 +19981,7 @@
 00767374	125	FUN_00767374	todo	
 007673fa	98	FUN_007673fa	todo	
 0076745c	104	FUN_0076745c	real	src/Actions/ActionFactory.cpp,src/App/JsEngine.cpp,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Windows/Mux/MuxPane.h
-007674cc	38	FUN_007674cc	todo	
+007674cc	38	FUN_007674cc	ref	src/Widgets/Settings/EditPanelBehavior.cpp
 007674f2	28	FUN_007674f2	todo	
 0076750e	106	FUN_0076750e	todo	
 00767580	375	FUN_00767580	todo	
@@ -19993,7 +19993,7 @@
 00767aa8	142	FUN_00767aa8	todo	
 00767b36	9	FUN_00767b36	ref	src/App/IconFactory.h,src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitBar.cpp,src/Windows/Kit/KitBar.h
 00767b40	9	FUN_00767b40	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
-00767b4a	85	FUN_00767b4a	ref	src/App/StartupChain.cpp,src/App/StartupChain.h
+00767b4a	85	FUN_00767b4a	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/Widgets/Bars/QuickBarWire.cpp,src/Widgets/Bars/QuickBarWire.h
 00767ba0	27	FUN_00767ba0	ref	src/App/StartupChain.cpp,src/App/StartupChain.h
 00767bbb	143	FUN_00767bbb	todo	
 00767c4a	9	FUN_00767c4a	ref	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h
@@ -22189,9 +22189,9 @@
 0080642a	75	FUN_0080642a	todo	
 0080647e	75	FUN_0080647e	todo	
 008064d2	183	FUN_008064d2	todo	
-008065a2	104	FUN_008065a2	todo	
-00806612	222	s_quick_uuid_806612	todo	
-00806700	175	FUN_00806700	todo	
+008065a2	104	FUN_008065a2	ref	src/Widgets/Bars/QuickBarRefresh.cpp,src/Widgets/Bars/QuickBarRefresh.h,src/Widgets/Bars/QuickDialogSlots.cpp,src/Widgets/Bars/QuickDialogSlots.h,src/Widgets/Bars/QuickUuidRun.cpp,src/Widgets/Bars/QuickUuidRun.h
+00806612	222	s_quick_uuid_806612	ref	src/Widgets/Bars/QuickDialogSlots.cpp,src/Widgets/Bars/QuickDialogSlots.h
+00806700	175	FUN_00806700	ref	src/Widgets/Bars/QuickDialogSlots.cpp,src/Widgets/Bars/QuickDialogSlots.h
 008067c8	75	FUN_008067c8	todo	
 0080681c	148	FUN_0080681c	todo	
 008068c8	52	FUN_008068c8	todo	
@@ -23018,7 +23018,7 @@
 0083c4c8	58	FUN_0083c4c8	ref	src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
 0083c502	34	FUN_0083c502	todo	
 0083c524	20	FUN_0083c524	ref	src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
-0083c538	127	FUN_0083c538	todo	
+0083c538	127	FUN_0083c538	ref	src/Widgets/Bars/QuickUuidRun.cpp,src/Widgets/Bars/QuickUuidRun.h
 0083c5c8	29	FUN_0083c5c8	ref	src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
 0083c5e6	48	FUN_0083c5e6	ref	src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
 0083c616	35	FUN_0083c616	todo	
@@ -23081,7 +23081,7 @@
 0083de16	332	FUN_0083de16	ref	src/Widgets/Views/TerminalWidget.cpp
 0083df86	10	FUN_0083df86	ref	src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
 0083df90	685	s_TermView__write_83df90	todo	
-0083e286	315	FUN_0083e286	ref	src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
+0083e286	315	FUN_0083e286	ref	src/Widgets/Bars/QuickUuidRun.cpp,src/Widgets/Bars/QuickUuidRun.h,src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
 0083e3da	616	s_xmodem_uploadCommand_83e3da	todo	
 0083e66f	61	FUN_0083e66f	todo	
 0083e6ac	918	s_session_allowRemoteReadClipboard_83e6ac	todo	
@@ -23180,7 +23180,7 @@
 00842a58	419	FUN_00842a58	todo	
 00842c05	12	FUN_00842c05	todo	
 00842c11	275	FUN_00842c11	todo	
-00842d34	447	FUN_00842d34	ref	src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
+00842d34	447	FUN_00842d34	ref	src/Widgets/Bars/QuickUuidRun.cpp,src/Widgets/Bars/QuickUuidRun.h,src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
 00842f16	297	FUN_00842f16	todo	
 00843050	789	s_terminal_altScreen_pasteDialog_843050	ref	src/Widgets/Views/TerminalWidget.cpp,src/Widgets/Views/TerminalWidget.h
 008433a5	95	FUN_008433a5	todo	
@@ -24405,7 +24405,7 @@
 008bc328	259	FUN_008bc328	ref	src/Sessions/Core/WorkspaceLoader.cpp
 008bc44e	845	FUN_008bc44e	todo	
 008bc7ac	687	FUN_008bc7ac	todo	
-008bca9e	193	FUN_008bca9e	real	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h
+008bca9e	193	FUN_008bca9e	real	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Bars/QuickUuidRun.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h
 008bcb5f	72	FUN_008bcb5f	real	src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h
 008bcba8	1289	s_PropertyPopup_8bcba8	todo	
 008bd116	476	FUN_008bd116	todo	
@@ -24590,7 +24590,7 @@
 008ca604	69	FUN_008ca604	todo	
 008ca652	111	FUN_008ca652	todo	
 008ca6c2	8	FUN_008ca6c2	todo	
-008ca6ca	170	FUN_008ca6ca	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
+008ca6ca	170	FUN_008ca6ca	real	src/Widgets/Bars/QuickUuidRun.cpp,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008ca77c	114	FUN_008ca77c	todo	
 008ca7ee	114	FUN_008ca7ee	todo	
 008ca868	14	FUN_008ca868	todo	
@@ -24598,7 +24598,7 @@
 008ca908	71	FUN_008ca908	todo	
 008ca950	528	s_RenamedTitle_8ca950	todo	
 008cab96	80	FUN_008cab96	todo	
-008cabee	49	FUN_008cabee	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
+008cabee	49	FUN_008cabee	real	src/Widgets/Bars/QuickUuidRun.cpp,src/Widgets/Bars/QuickUuidRun.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008cac20	28	FUN_008cac20	todo	
 008cac3c	16	FUN_008cac3c	todo	
 008cac4c	75	FUN_008cac4c	todo	
@@ -24754,7 +24754,7 @@
 008d8699	625	FUN_008d8699	todo	
 008d8922	3412	FUN_008d8922	todo	
 008d972e	53	FUN_008d972e	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h,src/Windows/Kit/KitWindowAssemblyFace.cpp
-008d9764	33	FUN_008d9764	ref	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
+008d9764	33	FUN_008d9764	ref	src/Widgets/Bars/QuickUuidRun.cpp,src/Widgets/Bars/QuickUuidRun.h,src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008d9786	301	FUN_008d9786	todo	
 008d98d0	783	FUN_008d98d0	todo	
 008d9be0	838	s_tabbar_doubleClickAction_8d9be0	todo	
@@ -25234,11 +25234,11 @@
 008ef838	42	FUN_008ef838	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
 008ef862	55	FUN_008ef862	todo	
 008ef89a	55	FUN_008ef89a	todo	
-008ef8d2	55	FUN_008ef8d2	todo	
+008ef8d2	55	FUN_008ef8d2	ref	src/Widgets/Settings/EditPanelBehavior.cpp
 008ef90a	55	FUN_008ef90a	todo	
 008ef942	55	FUN_008ef942	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
-008ef97a	55	FUN_008ef97a	todo	
-008ef9b2	55	FUN_008ef9b2	todo	
+008ef97a	55	FUN_008ef97a	ref	src/Widgets/Settings/EditPanelBehavior.cpp
+008ef9b2	55	FUN_008ef9b2	ref	src/Widgets/Settings/EditPanelBehavior.cpp
 008ef9ea	740	ButtonBarPanel_h8ef9ea	qtplumb	
 008efcce	66	ButtonBarPanel_qt_metacast	qtplumb	
 008efd10	93	ButtonBarPanel_qt_metacall	qtplumb	
@@ -25358,8 +25358,8 @@
 008f0f46	88	PlainTextEdit_dtor	real	
 008f0fa0	24	TriggerActionEditPanel_metaObject	qtplumb	
 008f0fb8	66	TriggerActionEditPanel_qt_metacast	qtplumb	
-008f0ffa	39	FUN_008f0ffa	ref	src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
-008f1022	55	FUN_008f1022	todo	
+008f0ffa	39	FUN_008f0ffa	ref	src/Widgets/Settings/EditPanelBehavior.cpp,src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h
+008f1022	55	FUN_008f1022	ref	src/Widgets/Settings/EditPanelBehavior.cpp
 008f105a	104	TriggerActionEditPanel_h8f105a	qtplumb	
 008f10c2	93	TriggerActionEditPanel_qt_metacall	qtplumb	
 008f1120	1	FUN_008f1120	todo	
@@ -25372,7 +25372,7 @@
 008f121b	63	FUN_008f121b	todo	
 008f1260	24	SearchEdit_vt0	qtplumb	
 008f1278	66	LineEdit_dtor	todo	
-008f12ba	52	FUN_008f12ba	todo	
+008f12ba	52	FUN_008f12ba	ref	src/Widgets/Controls/SafeEditBehavior.cpp
 008f12ee	94	LineEdit_dtor_deleting	todo	
 008f134c	59	FUN_008f134c	todo	
 008f1388	89	FUN_008f1388	todo	
@@ -26343,7 +26343,7 @@
 0090e000	24	SuperApplication_metaObject	qtplumb	
 0090e018	52	FUN_0090e018	ref	src/App/StartupChain.cpp,src/App/StartupChain.h,src/App/SuperApplicationFace.cpp,src/Windows/Kit/MainWindowFace.cpp,src/Windows/Kit/MainWindowFace.h
 0090e04c	55	FUN_0090e04c	todo	
-0090e084	47	FUN_0090e084	ref	src/App/ApplicationTheme.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h,src/Windows/Kit/KitWindowAssemblyFace.cpp
+0090e084	47	FUN_0090e084	ref	src/App/ApplicationTheme.cpp,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Bars/BarFaces.cpp,src/Widgets/Bars/BarFaces.h,src/Widgets/Bars/QuickBarWire.cpp,src/Widgets/Bars/QuickBarWire.h,src/Windows/Kit/KitWindowAssemblyFace.cpp
 0090e0b4	1425	SuperApplication_h90e0b4	qtplumb	
 0090e64e	66	SuperApplication_qt_metacast	qtplumb	
 0090e690	93	SuperApplication_qt_metacall	qtplumb	
@@ -31441,7 +31441,7 @@
 00a83e46	13	FUN_00a83e46	todo	
 00a83e54	34	FUN_00a83e54	todo	
 00a83e76	127	FUN_00a83e76	todo	
-00a83ef6	126	FUN_00a83ef6	todo	
+00a83ef6	126	FUN_00a83ef6	ref	src/Widgets/Settings/EditPanelBehavior.cpp
 00a83f74	336	FUN_00a83f74	todo	
 00a840c4	34	FUN_00a840c4	todo	
 00a840e6	21	FUN_00a840e6	todo	
@@ -31455,8 +31455,8 @@
 00a8430c	105	FUN_00a8430c	todo	
 00a84376	276	FUN_00a84376	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h
 00a84492	114	FUN_00a84492	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h
-00a8450a	47	FUN_00a8450a	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h,src/Editor/Engine/MatchEngine.h
-00a8453a	381	FUN_00a8453a	todo	
+00a8450a	47	FUN_00a8450a	ref	src/Editor/Engine/CodecMemo.cpp,src/Editor/Engine/CodecMemo.h,src/Editor/Engine/MatchEngine.h,src/Widgets/Settings/EditPanelBehavior.cpp
+00a8453a	381	FUN_00a8453a	real	src/Widgets/Controls/SafeEditBehavior.cpp
 00a846d0	57	FUN_00a846d0	todo	
 00a8470a	54	FUN_00a8470a	todo	
 00a84740	385	FUN_00a84740	todo	
