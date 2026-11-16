@@ -241,6 +241,7 @@
 0055cf8c	src/Widgets/Controls/HoverButtonFace.h
 0055cfe6	src/Widgets/Controls/HoverButtonFace.cpp
 0055cfe6	src/Widgets/Controls/HoverButtonFace.h
+0055e130	src/Widgets/Dialogs/SftpUidGidForm.h
 0055e356	src/Widgets/Dialogs/SyncInputDialogFace.cpp
 0055e356	src/Widgets/Dialogs/SyncInputDialogFace.h
 0055e356	src/Widgets/Dialogs/TriggerDialogFace.cpp
@@ -485,6 +486,7 @@
 0058dac2	src/Widgets/Settings/TriggerPageFace.cpp
 0058dac2	src/Widgets/Settings/TriggerPageFace.h
 0058dac2	src/Widgets/Views/LockScreenFace.cpp
+0058dac2	src/Widgets/Views/SshAuthPage.h
 0058dad4	src/Widgets/Bars/BreadCrumbFace.cpp
 0058dad4	src/Widgets/Bars/BreadCrumbFace.h
 0058dad4	src/Widgets/Controls/CompleterButtonFace.cpp
@@ -952,6 +954,7 @@
 005abeb4	src/Widgets/Controls/TabGroup.cpp
 005abf12	src/Widgets/Controls/TabGroup.cpp
 005abf12	src/Widgets/Controls/TabGroup.h
+005abf12	src/Widgets/Views/SshAuthPage.h
 005abf12	src/Windows/Mux/MuxPaneGroup.cpp
 005abf12	src/Windows/Mux/MuxWindow.cpp
 005abf1b	src/Widgets/Controls/TabGroup.cpp
@@ -2247,6 +2250,7 @@
 006d3630	src/Widgets/Dialogs/QuickDialogFace.cpp
 006d3630	src/Widgets/Dialogs/QuickDialogFace.h
 006d42c5	src/Widgets/Dialogs/QuickDialogFace.cpp
+006d5cf4	src/Widgets/Dialogs/SftpUidGidForm.h
 006d5eec	src/Widgets/Dialogs/RemoteFileDialogFace.cpp
 006d5eec	src/Widgets/Dialogs/RemoteFileDialogFace.h
 006d6bf2	src/Widgets/Dialogs/RemoteFileDialogFace.cpp

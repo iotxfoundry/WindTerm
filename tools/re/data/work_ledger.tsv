@@ -13937,7 +13937,7 @@
 0055da35	83	FUN_0055da35	todo	
 0055da88	1443	s_IconPopup_55da88	todo	
 0055e07d	165	FUN_0055e07d	todo	
-0055e130	102	FUN_0055e130	todo	
+0055e130	102	FUN_0055e130	ref	src/Widgets/Dialogs/SftpUidGidForm.h
 0055e196	68	FUN_0055e196	todo	
 0055e1da	261	FUN_0055e1da	todo	
 0055e2e0	110	FUN_0055e2e0	todo	
@@ -14497,7 +14497,7 @@
 0058d970	82	FUN_0058d970	real	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
 0058d9c2	34	filterline_setText	todo	
 0058d9e4	205	FUN_0058d9e4	todo	
-0058dac2	18	FUN_0058dac2	real	src/Widgets/Bars/BreadCrumbFace.cpp,src/Widgets/Bars/BreadCrumbFace.h,src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h,src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h,src/Widgets/Views/LockScreenFace.cpp
+0058dac2	18	FUN_0058dac2	real	src/Widgets/Bars/BreadCrumbFace.cpp,src/Widgets/Bars/BreadCrumbFace.h,src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h,src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h,src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/SshAuthPage.h
 0058dad4	819	s_CompleterButton_58dad4	ref	src/Widgets/Bars/BreadCrumbFace.cpp,src/Widgets/Bars/BreadCrumbFace.h,src/Widgets/Controls/CompleterButtonFace.cpp,src/Widgets/Controls/CompleterButtonFace.h
 0058de3c	22	FUN_0058de3c	todo	
 0058de52	236	FUN_0058de52	ref	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
@@ -14545,7 +14545,7 @@
 005914ca	4946	s_terminal_loginWizard_defaultAuthType_5914ca	todo	
 005929fe	27	FUN_005929fe	todo	
 00592a1a	1017	FUN_00592a1a	todo	
-00592e5a	2082	ssh_authForm	todo	
+00592e5a	2082	ssh_authForm	real	
 0059373a	175	LoginWizard_dtor	todo	
 005937e9	9	FUN_005937e9	todo	
 005937f2	23	LoginWizard_dtor_deleting	todo	
@@ -14787,7 +14787,7 @@
 005abce4	301	FUN_005abce4	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
 005abe12	9	FUN_005abe12	ref	src/Widgets/Controls/TabGroup.cpp
 005abe1c	237	FUN_005abe1c	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
-005abf12	22	FUN_005abf12	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxWindow.cpp
+005abf12	22	FUN_005abf12	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Widgets/Views/SshAuthPage.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxWindow.cpp
 005abf28	167	FUN_005abf28	todo	
 005abfd8	901	TabGroup_vt6	qtplumb	
 005ac36e	9	FUN_005ac36e	todo	
@@ -18440,11 +18440,11 @@
 006d5c96	38	FUN_006d5c96	todo	
 006d5cbc	38	FUN_006d5cbc	todo	
 006d5ce2	17	FUN_006d5ce2	todo	
-006d5cf4	221	FUN_006d5cf4	todo	
+006d5cf4	221	FUN_006d5cf4	ref	src/Widgets/Dialogs/SftpUidGidForm.h
 006d5de9	248	FUN_006d5de9	todo	
 006d5eea	1	FUN_006d5eea	todo	
 006d5eec	616	FUN_006d5eec	real	src/Widgets/Dialogs/RemoteFileDialogFace.cpp,src/Widgets/Dialogs/RemoteFileDialogFace.h
-006d615c	2190	sftp_uidgidForm	todo	
+006d615c	2190	sftp_uidgidForm	real	
 006d6a7a	359	FUN_006d6a7a	todo	
 006d6bf2	7811	FUN_006d6bf2	real	src/Widgets/Dialogs/RemoteFileDialogFace.cpp,src/Widgets/Dialogs/RemoteFileDialogFace.h
 006d8cfe	247	FUN_006d8cfe	real	src/Widgets/Dialogs/RemoteFileDialogFace.cpp,src/Widgets/Dialogs/RemoteFileDialogFace.h
