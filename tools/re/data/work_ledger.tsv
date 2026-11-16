@@ -19784,7 +19784,7 @@
 00758eb0	792	FUN_00758eb0	todo	
 007591c8	838	FUN_007591c8	todo	
 0075950e	687	FUN_0075950e	todo	
-007597be	998	iconCache_lookupEntry5	todo	
+007597be	998	iconCache_lookupEntry5	real	
 00759ba4	578	FUN_00759ba4	todo	
 00759de6	625	FUN_00759de6	todo	
 0075a058	653	FUN_0075a058	todo	
@@ -27430,7 +27430,7 @@
 0093d5a0	199	FUN_0093d5a0	ref	src/Editor/Engine/ENodes.h
 0093d668	263	FUN_0093d668	todo	
 0093d786	451	FUN_0093d786	todo	
-0093d960	120	FUN_0093d960	ref	src/App/IconCacheTree.h
+0093d960	120	FUN_0093d960	todo	
 0093d9e0	799	iconCache_removeEntry	real	
 0093dd00	524	FUN_0093dd00	todo	
 0093df0c	687	FUN_0093df0c	todo	
