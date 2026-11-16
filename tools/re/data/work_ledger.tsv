@@ -13955,7 +13955,7 @@
 0055ede2	456	FUN_0055ede2	todo	
 0055efaa	34	FUN_0055efaa	todo	
 0055efcc	28	FUN_0055efcc	todo	
-0055efe8	327	FUN_0055efe8	ref	src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h
+0055efe8	327	FUN_0055efe8	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h
 0055f130	244	FUN_0055f130	todo	
 0055f224	22	FUN_0055f224	ref	src/Widgets/Dialogs/TriggerDialogFace.cpp
 0055f23a	203	FUN_0055f23a	ref	src/Widgets/Controls/ListWidgetFace.cpp
@@ -16914,8 +16914,8 @@
 006508bb	74	FUN_006508bb	todo	
 00650916	9	FUN_00650916	todo	
 00650920	131	s_king__oneKeyAccount_650920	todo	
-006509b6	17	FUN_006509b6	ref	src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h
-006509c8	59	FUN_006509c8	ref	src/Widgets/Dialogs/OneKeyDialogPages.h,src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h
+006509b6	17	FUN_006509b6	ref	src/Widgets/Dialogs/OneKeyContext.cpp,src/Widgets/Dialogs/OneKeyContext.h,src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h
+006509c8	59	FUN_006509c8	ref	src/Widgets/Dialogs/OneKeyContext.cpp,src/Widgets/Dialogs/OneKeyContext.h,src/Widgets/Dialogs/OneKeyDialogPages.h,src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h
 00650a04	112	FUN_00650a04	todo	
 00650a84	65	FUN_00650a84	ref	src/Widgets/Dialogs/OneKeyDialogPages.h
 00650ac6	80	FUN_00650ac6	todo	
@@ -18211,7 +18211,7 @@
 006bdbc6	29	FUN_006bdbc6	real	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h
 006bdbe4	249	FUN_006bdbe4	ref	src/Widgets/Dialogs/NameDialogFace.h
 006bdced	65	FUN_006bdced	ref	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h
-006bdd30	50	FUN_006bdd30	todo	
+006bdd30	50	FUN_006bdd30	ref	src/Widgets/Dialogs/OneKeyDeleteRow.h
 006bdd62	102	FUN_006bdd62	ref	src/Widgets/Dialogs/ExpectDialogFace.cpp,src/Widgets/Dialogs/ExpectDialogFace.h
 006bddd0	66	FUN_006bddd0	todo	
 006bde12	80	FUN_006bde12	ref	src/Widgets/Dialogs/OneKeyDialogPages.cpp,src/Widgets/Dialogs/OneKeyDialogPages.h
@@ -18226,7 +18226,7 @@
 006be86e	137	FUN_006be86e	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006be908	573	s_text_pattern_6be908	ref	src/Widgets/Dialogs/ExpectDialogRows.h
 006bebad	412	FUN_006bebad	todo	
-006bed62	85	FUN_006bed62	todo	
+006bed62	85	FUN_006bed62	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h
 006bedc0	342	FUN_006bedc0	todo	
 006bef36	45	FUN_006bef36	stub	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogPages.cpp
 006bef64	139	FUN_006bef64	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
@@ -18240,27 +18240,27 @@
 006bfb8c	984	expectDialog_collectRows	ref	src/Widgets/Dialogs/ExpectDialogFace.cpp
 006c0006	167	FUN_006c0006	real	
 006c00ce	2230	dialog_buttonsConnect	todo	
-006c0994	593	FUN_006c0994	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
+006c0994	593	FUN_006c0994	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h
 006c0c3e	1512	s_session_oneKey_6c0c3e	todo	
 006c1276	90	FUN_006c1276	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
 006c12d0	507	FUN_006c12d0	real	src/Widgets/Dialogs/OneKeyDialogPages.cpp,src/Widgets/Dialogs/OneKeyDialogPages.h
 006c1506	209	FUN_006c1506	real	
 006c15d7	166	FUN_006c15d7	todo	
-006c168e	704	FUN_006c168e	todo	
+006c168e	704	FUN_006c168e	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h
 006c1996	225	FUN_006c1996	todo	
 006c1a87	147	FUN_006c1a87	todo	
 006c1b1a	927	listwidget_appendDupSuffix	todo	
-006c1eea	590	FUN_006c1eea	todo	
+006c1eea	590	FUN_006c1eea	real	
 006c2170	1736	FUN_006c2170	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h
 006c2878	1185	s_king__oneKeySSH_6c2878	real	
 006c2dc6	1547	s_session_oneKey_6c2dc6	real	src/Widgets/Dialogs/OneKeySessionTree.h
 006c348e	729	s_session__windows_6c348e	todo	
 006c37b0	997	expectDialog_saveRows	real	
-006c3c0e	653	FUN_006c3c0e	todo	
-006c3eb6	1223	s_terminal_expect_username_6c3eb6	todo	
+006c3c0e	653	FUN_006c3c0e	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h
+006c3eb6	1223	s_terminal_expect_username_6c3eb6	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h
 006c441a	372	FUN_006c441a	todo	
 006c458e	53	FUN_006c458e	todo	
-006c45c4	429	FUN_006c45c4	todo	
+006c45c4	429	FUN_006c45c4	real	
 006c4792	642	FUN_006c4792	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006c4a56	227	FUN_006c4a56	todo	
 006c4b51	1038	view_handleRowAction	todo	
