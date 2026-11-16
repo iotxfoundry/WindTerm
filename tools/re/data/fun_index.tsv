@@ -2039,6 +2039,7 @@
 0069b57e	src/Widgets/Settings/TriggerPageFace.h
 0069c3c8	src/Widgets/Dialogs/TriggerDialogFace.cpp
 0069c3c8	src/Widgets/Dialogs/TriggerDialogFace.h
+0069c3c8	src/Widgets/Settings/TriggerCommandConfig.h
 0069d59e	src/Widgets/Dialogs/TriggerDialogFace.cpp
 0069d59e	src/Widgets/Dialogs/TriggerDialogFace.h
 0069e842	src/Widgets/Dialogs/SessionLogDialog.h
@@ -8102,6 +8103,7 @@
 00aef800	src/Editor/Config/SyntaxScheme.h
 00aef8c0	src/Editor/Config/ProfileLoader.cpp
 00af06e0	src/Editor/Config/SyntaxScheme.h
+00af06e0	src/Widgets/Settings/TriggerCommandConfig.h
 00af34a0	src/Editor/Config/CTerminalConfig.cpp
 00af34a0	src/Editor/Config/ProfileLoader.cpp
 00af3a20	src/Editor/Config/CGlobalConfigFace.cpp

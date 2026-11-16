@@ -17936,8 +17936,8 @@
 0069bf76	242	FUN_0069bf76	todo	
 0069c080	490	s_LinePromptCondition_69c080	todo	
 0069c272	304	FUN_0069c272	todo	
-0069c3c8	697	FUN_0069c3c8	ref	src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h
-0069c6b6	1480	config_parse_command_list	todo	
+0069c3c8	697	FUN_0069c3c8	real	src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h,src/Widgets/Settings/TriggerCommandConfig.h
+0069c6b6	1480	config_parse_command_list	real	
 0069cd4e	277	FUN_0069cd4e	todo	
 0069ce7e	233	FUN_0069ce7e	todo	
 0069cf68	717	showCriticalMsg	todo	
@@ -32061,7 +32061,7 @@
 00af04a0	63	FUN_00af04a0	todo	
 00af04e0	60	json_value_assign_stdstring	todo	
 00af0520	413	FUN_00af0520	todo	
-00af06e0	454	FUN_00af06e0	ref	src/Editor/Config/SyntaxScheme.h
+00af06e0	454	FUN_00af06e0	ref	src/Editor/Config/SyntaxScheme.h,src/Widgets/Settings/TriggerCommandConfig.h
 00af08e0	494	FUN_00af08e0	todo	
 00af0b10	502	FUN_00af0b10	todo	
 00af0d40	628	json_value_as_string	todo	

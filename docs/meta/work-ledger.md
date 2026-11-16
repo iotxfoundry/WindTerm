@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 927 | 2.39% | 389537 | 5.08% |
+| 真实现 | 929 | 2.40% | 391714 | 5.11% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2073 | 5.35% | 758757 | 9.89% |
-| 未触及(真工作) | 20702 | 53.43% | 5505726 | 71.77% |
+| 引用档 | 2072 | 5.35% | 758060 | 9.88% |
+| 未触及(真工作) | 20701 | 53.42% | 5504246 | 71.75% |
 | 异常清理块(非函数) | 13947 | 35.99% | 782054 | 10.19% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -46,9 +46,9 @@
 | `src/Windows/Kit/KitWindowAssemblyFace.cpp` | 42 | 0 | 48 |
 | `src/Widgets/Settings/TriggerPageFace.cpp` | 38 | 0 | 41 |
 | `src/Widgets/Settings/TriggerPageFace.h` | 38 | 0 | 40 |
-| `src/Widgets/Dialogs/TriggerDialogFace.h` | 34 | 0 | 25 |
+| `src/Widgets/Dialogs/TriggerDialogFace.h` | 35 | 0 | 24 |
+| `src/Widgets/Dialogs/TriggerDialogFace.cpp` | 34 | 0 | 33 |
 | `src/Windows/Mux/MuxWindow.cpp` | 34 | 0 | 48 |
-| `src/Widgets/Dialogs/TriggerDialogFace.cpp` | 33 | 0 | 34 |
 | `src/Editor/Engine/SuperKeymap.cpp` | 32 | 0 | 36 |
 | `src/Windows/Kit/KitWindowFace.h` | 32 | 0 | 24 |
 | `src/Windows/Mux/MuxPaneGroup.h` | 32 | 0 | 11 |
@@ -244,6 +244,7 @@
 | `src/Widgets/Panes/OutputPane.h` | 1 | 0 | 9 |
 | `src/Widgets/Settings/PasteSettingsPageFace.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Settings/PasteSettingsPageFace.h` | 1 | 0 | 1 |
+| `src/Widgets/Settings/TriggerCommandConfig.h` | 1 | 0 | 1 |
 | `src/Widgets/Splitter.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Splitter.h` | 1 | 0 | 0 |
 | `src/Widgets/Views/TerminalView.cpp` | 1 | 0 | 1 |
@@ -551,7 +552,7 @@
 | `TriggerActionWidget` | `src/Widgets/Settings/TriggerPageFace.h` | 38 | 0 |
 | `TriggerCenter` | `src/Widgets/Settings/TriggerCenterFace.h` | 0 | 0 |
 | `TriggerData` | `src/Widgets/Settings/TriggerDataFace.h` | 0 | 0 |
-| `TriggerDialog` | `src/Widgets/Dialogs/TriggerDialogFace.h` | 34 | 0 |
+| `TriggerDialog` | `src/Widgets/Dialogs/TriggerDialogFace.h` | 35 | 0 |
 | `TriggerPage` | `src/Widgets/Settings/TriggerPageFace.h` | 38 | 0 |
 | `TunnelCenter` | `src/Sessions/Tunnels/TunnelCenterFace.h` | 0 | 0 |
 | `TunnelDialog` | `src/Widgets/Dialogs/TunnelDialogFace.h` | 0 | 0 |
