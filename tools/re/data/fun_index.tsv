@@ -163,6 +163,7 @@
 00533a0c	src/Widgets/Settings/TriggerPageFace.h
 00534d80	src/Widgets/Views/LockScreenFace.cpp
 00534da0	src/Actions/FilterEditActionFace.cpp
+00534da0	src/Widgets/Dialogs/OneKeyPageEnable.cpp
 00534e62	src/Widgets/Controls/CheckListFace.cpp
 00534e62	src/Widgets/Controls/CheckListFace.h
 00534e62	src/Widgets/Controls/CloseButtonFace.h
@@ -342,6 +343,8 @@
 0056672a	src/App/IconFactory.h
 0056672a	src/Widgets/Dialogs/ExpectUsernameFill.cpp
 0056672a	src/Widgets/Dialogs/ExpectUsernameFill.h
+0056672a	src/Widgets/Dialogs/OneKeyPageEnable.cpp
+0056672a	src/Widgets/Dialogs/OneKeyPageEnable.h
 0056672a	src/Widgets/Settings/SettingsPageFace.cpp
 0056672a	src/Widgets/Settings/SettingsPageFace.h
 0056672a	src/Widgets/Settings/TriggerPageFace.cpp
@@ -1455,6 +1458,8 @@
 00651a4a	src/Widgets/Dialogs/ExpectFormSave.cpp
 00651a4a	src/Widgets/Dialogs/ExpectFormSave.h
 00651a4a	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
+00652c4a	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+00652c4a	src/Widgets/Dialogs/OneKeyMoveLeg.h
 00652c5a	src/Widgets/Dialogs/OneKeySessionTree.cpp
 00652c5a	src/Widgets/Dialogs/OneKeySessionTree.h
 00652c5a	src/Widgets/Dialogs/RowActionDispatcher.cpp
@@ -1465,8 +1470,12 @@
 00656802	src/Widgets/Dialogs/OneKeyConfirm.h
 006591e4	src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp
 006591e4	src/Widgets/Dialogs/OneKeyDuplicateCmd.h
+006593d6	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006593d6	src/Widgets/Dialogs/OneKeyMoveLeg.h
 00659460	src/Widgets/Dialogs/OneKeyDialogFace.cpp
 00659460	src/Widgets/Dialogs/OneKeyDialogFace.h
+00659460	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+00659460	src/Widgets/Dialogs/OneKeyMoveLeg.h
 0065b9da	src/Sessions/Bridges/ProxyCommandSocket.cpp
 0065ba3e	src/Sessions/Bridges/ProxyCommandSocket.cpp
 0065c11e	src/Sessions/Bridges/ProxyCommandSocket.cpp
@@ -2312,6 +2321,8 @@
 006be04b	src/Widgets/Views/OneKeyStandardItem.cpp
 006be061	src/Widgets/Views/OneKeyStandardItem.cpp
 006be720	src/Widgets/Dialogs/OneKeyDialogPages.cpp
+006be720	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006be720	src/Widgets/Dialogs/OneKeyMoveLeg.h
 006be86e	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006be908	src/Widgets/Dialogs/ExpectDialogRows.h
 006bed62	src/Widgets/Dialogs/OneKeyDeleteRow.cpp
@@ -2419,6 +2430,7 @@
 006c2a8c	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006c2c53	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006c2ce4	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
+006c2dc6	src/Widgets/Dialogs/OneKeyMoveLeg.h
 006c2dc6	src/Widgets/Dialogs/OneKeySessionTree.h
 006c2e13	src/Widgets/Dialogs/OneKeySessionTree.cpp
 006c2ee7	src/Widgets/Dialogs/OneKeySessionTree.cpp
@@ -2459,7 +2471,16 @@
 006c3c0e	src/Widgets/Dialogs/OneKeyDeleteRow.h
 006c3c0e	src/Widgets/Dialogs/OneKeyLockLeg.cpp
 006c3c0e	src/Widgets/Dialogs/OneKeyLockLeg.h
+006c3c0e	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006c3c0e	src/Widgets/Dialogs/OneKeyMoveLeg.h
 006c3c0e	src/Widgets/Dialogs/WindowsTableSync.h
+006c3c2e	src/Widgets/Dialogs/OneKeyPageEnable.cpp
+006c3cc1	src/Widgets/Dialogs/OneKeyPageEnable.cpp
+006c3cf0	src/Widgets/Dialogs/OneKeyPageEnable.cpp
+006c3d1e	src/Widgets/Dialogs/OneKeyPageEnable.cpp
+006c3da9	src/Widgets/Dialogs/OneKeyPageEnable.cpp
+006c3dc0	src/Widgets/Dialogs/OneKeyPageEnable.cpp
+006c3e6c	src/Widgets/Dialogs/OneKeyPageEnable.cpp
 006c3eb6	src/Widgets/Dialogs/ExpectUsernameFill.h
 006c3eb6	src/Widgets/Dialogs/OneKeyDeleteRow.cpp
 006c3eb6	src/Widgets/Dialogs/OneKeyDeleteRow.h
@@ -2478,6 +2499,16 @@
 006c4230	src/Widgets/Dialogs/ExpectUsernameFill.cpp
 006c434d	src/Widgets/Dialogs/ExpectUsernameFill.cpp
 006c43f9	src/Widgets/Dialogs/ExpectUsernameFill.cpp
+006c441a	src/Widgets/Dialogs/OneKeyMoveLeg.h
+006c441e	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006c4430	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006c4470	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006c4494	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006c44a4	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006c44cc	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006c4500	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006c45a4	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
+006c45b2	src/Widgets/Dialogs/OneKeyMoveLeg.cpp
 006c4645	src/Widgets/Dialogs/OneKeyDeleteRow.cpp
 006c465b	src/Widgets/Dialogs/OneKeyDeleteRow.cpp
 006c4681	src/Widgets/Dialogs/OneKeyDeleteRow.cpp
@@ -2524,6 +2555,7 @@
 006c547a	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006c548d	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006c5499	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
+006c55c0	src/Widgets/Dialogs/OneKeyMoveLeg.h
 006c571a	src/Widgets/Dialogs/OneKeyVariantEntry.cpp
 006c571a	src/Widgets/Dialogs/OneKeyVariantEntry.h
 006c571b	src/Widgets/Dialogs/OneKeyVariantEntry.cpp
