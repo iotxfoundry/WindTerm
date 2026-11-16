@@ -22221,7 +22221,7 @@
 0080a0e2	105	FUN_0080a0e2	todo	
 0080a14c	477	FUN_0080a14c	todo	
 0080a352	361	FUN_0080a352	todo	
-0080a4de	1055	cfg_loadAppletFiles	todo	
+0080a4de	1055	cfg_loadAppletFiles	real	
 0080a992	941	quickcmd_makeLabel	todo	
 0080ad9a	464	FUN_0080ad9a	todo	
 0080af9a	526	FUN_0080af9a	todo	
@@ -29381,7 +29381,7 @@
 009d0656	181	FUN_009d0656	todo	
 009d070c	298	FUN_009d070c	todo	
 009d0836	42	FUN_009d0836	todo	
-009d0860	19	FUN_009d0860	todo	
+009d0860	19	FUN_009d0860	ref	src/Editor/Config/SchemeResources.h
 009d0874	174	FUN_009d0874	todo	
 009d092a	1	FUN_009d092a	todo	
 009d092c	871	config_dtorFreeRegex	ref	src/Editor/Config/CGlobalConfigFace.h
@@ -29401,18 +29401,18 @@
 009d2b46	2007	syntax_parseMasks	todo	
 009d3436	1732	syntax_parseScheme	todo	
 009d3bde	1935	syntax_mergeInclude	todo	
-009d43ee	2636	FUN_009d43ee	todo	
+009d43ee	2636	FUN_009d43ee	ref	src/Editor/Config/SchemeResources.h
 009d4f56	941	cfg_parseImport	cleanup	
-009d534e	1411	FUN_009d534e	cleanup	
+009d534e	1411	FUN_009d534e	ref	src/Editor/Config/SchemeResources.h
 009d593e	540	FUN_009d593e	todo	
 009d5bac	1417	tmgrammar_parse_scope	todo	
-009d61d6	476	FUN_009d61d6	todo	
+009d61d6	476	FUN_009d61d6	ref	src/Editor/Config/SchemeResources.h
 009d63b2	2311	s_basic_string__substr_9d63b2	todo	
 009d6cea	356	FUN_009d6cea	todo	
 009d6e56	315	FUN_009d6e56	todo	
 009d6fa1	420	FUN_009d6fa1	todo	
 009d714e	3004	textmate_rule_parse	todo	
-009d7e6e	797	FUN_009d7e6e	todo	
+009d7e6e	797	FUN_009d7e6e	ref	src/Editor/Config/SchemeResources.h
 009d81ce	11756	FUN_009d81ce	cleanup	
 009db0c6	78	FUN_009db0c6	todo	
 009db11c	4073	s_prompt_line_9db11c	todo	
@@ -29420,7 +29420,7 @@
 009dc25c	2633	FUN_009dc25c	todo	
 009dcdd6	1572	syntax_parseRegion	todo	
 009dd4ca	3051	FUN_009dd4ca	todo	
-009de1ce	3759	FUN_009de1ce	todo	
+009de1ce	3759	FUN_009de1ce	ref	src/Editor/Config/SchemeResources.h
 009df15e	78	FUN_009df15e	todo	
 009df1b6	1151	FUN_009df1b6	todo	
 009df64e	53	find	todo	

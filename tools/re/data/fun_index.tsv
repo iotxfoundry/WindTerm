@@ -7449,7 +7449,13 @@
 009cfd0a	src/Editor/Engine/MarkersStore.h
 009cff30	src/Editor/Engine/EditorEngine.cpp
 009cff96	src/Editor/Engine/EditorEngine.cpp
+009d0860	src/Editor/Config/SchemeResources.h
 009d092c	src/Editor/Config/CGlobalConfigFace.h
+009d43ee	src/Editor/Config/SchemeResources.h
+009d534e	src/Editor/Config/SchemeResources.h
+009d61d6	src/Editor/Config/SchemeResources.h
+009d7e6e	src/Editor/Config/SchemeResources.h
+009de1ce	src/Editor/Config/SchemeResources.h
 009de20a	src/Editor/Engine/EditorContext.h
 009de20a	src/Editor/Engine/MarkersStore.h
 009e1af0	src/Editor/Engine/MarkersStore.h
