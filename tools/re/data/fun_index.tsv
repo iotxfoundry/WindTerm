@@ -2038,6 +2038,7 @@
 0069c3c8	src/Widgets/Dialogs/TriggerDialogFace.h
 0069d59e	src/Widgets/Dialogs/TriggerDialogFace.cpp
 0069d59e	src/Widgets/Dialogs/TriggerDialogFace.h
+0069e842	src/Widgets/Dialogs/SessionLogDialog.h
 0069e842	src/Widgets/Dialogs/TriggerDialogFace.cpp
 0069e842	src/Windows/Mux/MuxPaneGroup.cpp
 0069e8ac	src/Editor/Engine/MarkersStore.h
@@ -6912,6 +6913,8 @@
 00928a7a	src/Editor/Engine/EditorContext.h
 00929002	src/Editor/Engine/EditorEngine.cpp
 009290e8	src/Editor/Engine/EditorEngine.cpp
+009290e8	src/Editor/Engine/UndoRecordNative.h
+009290f8	src/Editor/Engine/UndoRecordNative.h
 00929336	src/Editor/Engine/EditorEngine.cpp
 00929a3a	src/Editor/Engine/MarkersStore.h
 00929bf8	src/Editor/Engine/ModTrack.h
@@ -6940,6 +6943,7 @@
 0092bb20	src/Editor/Engine/EditorContext.h
 0092bd78	src/Editor/Engine/EditorContext.h
 0092bd78	src/Editor/Engine/EditorEngine.cpp
+0092bd98	src/Editor/Engine/UndoRecordNative.h
 0092c0cc	src/Editor/Engine/EditorEngine.cpp
 0092c2b0	src/Editor/Engine/EditorEngine.cpp
 0092c482	src/Editor/Engine/EditorEngine.cpp
@@ -7403,6 +7407,7 @@
 009a7140	src/Editor/Engine/EditorEngine.cpp
 009af2b2	src/Editor/Engine/EditorEngine.cpp
 009af2d6	src/Editor/Engine/EditorEngine.cpp
+009b45a0	src/Editor/Engine/UndoRecordNative.h
 009b94f6	src/Terminal/TerminalColors.h
 009b9c0e	src/App/ApplicationTheme.cpp
 009ba94c	src/Editor/Engine/EditorEngine.cpp
@@ -7449,6 +7454,7 @@
 009cfae6	src/Editor/Engine/MarkersStore.h
 009cfd0a	src/Editor/Engine/MarkersStore.h
 009cff30	src/Editor/Engine/EditorEngine.cpp
+009cff30	src/Editor/Engine/UndoRecordNative.h
 009cff96	src/Editor/Engine/EditorEngine.cpp
 009d0860	src/Editor/Config/SchemeResources.h
 009d0874	src/Editor/Config/SyntaxScheme.h

@@ -14527,7 +14527,7 @@
 0058f25c	61	FUN_0058f25c	todo	
 0058f29a	124	FUN_0058f29a	todo	
 0058f316	200	FUN_0058f316	todo	
-0058f3e6	895	statusButton_setState	todo	
+0058f3e6	895	statusButton_setState	real	
 0058f7d5	118	FUN_0058f7d5	todo	
 0058f853	112	FUN_0058f853	todo	
 0058f8cb	590	FUN_0058f8cb	todo	
@@ -17951,7 +17951,7 @@
 0069e557	310	FUN_0069e557	todo	
 0069e69d	65	FUN_0069e69d	todo	
 0069e6de	356	FUN_0069e6de	cleanup	
-0069e842	86	FUN_0069e842	ref	src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Windows/Mux/MuxPaneGroup.cpp
+0069e842	86	FUN_0069e842	ref	src/Widgets/Dialogs/SessionLogDialog.h,src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Windows/Mux/MuxPaneGroup.cpp
 0069e8ac	164	spinlock_lock_backoff	ref	src/Editor/Engine/MarkersStore.h
 0069e950	38	qhash_unref_free	todo	
 0069e976	211	FUN_0069e976	todo	
@@ -18946,7 +18946,7 @@
 0070c017	109	FUN_0070c017	todo	
 0070c08c	107	FUN_0070c08c	todo	
 0070c0ff	87	FUN_0070c0ff	todo	
-0070c15e	936	log_showSaveDialog	todo	
+0070c15e	936	log_showSaveDialog	real	
 0070c54e	422	s_ProxyCommand_70c54e	todo	
 0070c704	103	FUN_0070c704	todo	
 0070c774	387	FUN_0070c774	todo	
@@ -27181,9 +27181,9 @@
 00929076	98	FUN_00929076	todo	
 009290d8	8	FUN_009290d8	todo	
 009290e0	8	FUN_009290e0	todo	
-009290e8	8	FUN_009290e8	ref	src/Editor/Engine/EditorEngine.cpp
+009290e8	8	FUN_009290e8	ref	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/UndoRecordNative.h
 009290f0	8	FUN_009290f0	todo	
-009290f8	39	FUN_009290f8	todo	
+009290f8	39	FUN_009290f8	ref	src/Editor/Engine/UndoRecordNative.h
 00929120	21	FUN_00929120	todo	
 00929136	371	FUN_00929136	todo	
 009292b6	82	FUN_009292b6	todo	
@@ -27233,8 +27233,8 @@
 0092ba4e	209	FUN_0092ba4e	todo	
 0092bb20	599	FUN_0092bb20	ref	src/Editor/Engine/EditorContext.h
 0092bd78	32	FUN_0092bd78	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
-0092bd98	113	FUN_0092bd98	todo	
-0092be0a	698	editor_undoBegin	todo	
+0092bd98	113	FUN_0092bd98	ref	src/Editor/Engine/UndoRecordNative.h
+0092be0a	698	editor_undoBegin	real	
 0092c0cc	105	FUN_0092c0cc	ref	src/Editor/Engine/EditorEngine.cpp
 0092c136	15	FUN_0092c136	todo	
 0092c146	17	FUN_0092c146	todo	
@@ -29104,7 +29104,7 @@
 009b448e	145	FUN_009b448e	todo	
 009b4520	12	FUN_009b4520	todo	
 009b452c	115	FUN_009b452c	todo	
-009b45a0	2924	FUN_009b45a0	todo	
+009b45a0	2924	FUN_009b45a0	ref	src/Editor/Engine/UndoRecordNative.h
 009b510c	1157	FUN_009b510c	todo	
 009b5599	878	textfmt_copyAttr	todo	
 009b5910	339	FUN_009b5910	todo	
@@ -29366,7 +29366,7 @@
 009cf8c2	505	FUN_009cf8c2	ref	src/Editor/Engine/MarkersStore.h
 009cfae6	505	FUN_009cfae6	ref	src/Editor/Engine/MarkersStore.h
 009cfd0a	505	FUN_009cfd0a	ref	src/Editor/Engine/MarkersStore.h
-009cff30	101	FUN_009cff30	ref	src/Editor/Engine/EditorEngine.cpp
+009cff30	101	FUN_009cff30	ref	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/UndoRecordNative.h
 009cff96	122	FUN_009cff96	ref	src/Editor/Engine/EditorEngine.cpp
 009d0010	361	FUN_009d0010	cleanup	
 009d0180	75	FUN_009d0180	todo	
