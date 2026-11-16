@@ -1316,6 +1316,7 @@
 0063a5f2	src/Sessions/Transports/SshSocketFace.h
 00643cd0	src/Widgets/Views/TreeModelFace.h
 00643e32	src/Editor/Engine/MarkersStore.h
+00647820	src/Widgets/Settings/SettingRowValue.h
 0064a7a8	src/Windows/Kit/KitDockFace.cpp
 0064ab10	src/App/JsEngine.cpp
 0064ab10	src/App/JsEngine.h

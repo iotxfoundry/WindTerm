@@ -16832,7 +16832,7 @@
 00644de6	64	s_Qt__Orientation_644de6	todo	
 00644e26	651	ActionHandler_h644e26	qtplumb	
 006450ba	4022	ActionHandler_dtor	cleanup	
-00646088	825	setting_from_qbytearray	todo	
+00646088	825	setting_from_qbytearray	real	
 006463ca	3050	metaobject_signal_lookup	todo	
 00647000	29	FUN_00647000	todo	
 0064701e	9	FUN_0064701e	todo	
@@ -16842,7 +16842,7 @@
 00647380	360	FUN_00647380	todo	
 00647640	122	FUN_00647640	todo	
 00647710	171	ActionHandler_h647710	qtplumb	
-00647820	200	FUN_00647820	todo	
+00647820	200	FUN_00647820	ref	src/Widgets/Settings/SettingRowValue.h
 00647960	171	FUN_00647960	todo	
 00647a70	59	FUN_00647a70	todo	
 00647ab0	124	FUN_00647ab0	todo	
