@@ -327,3 +327,27 @@ private:
     quint64 m_f98;                 // 语料 +0x98 ← 0(消费点未读 cited)
     QHBoxLayout *m_fa0;            // 语料 +0xa0
 };
+
+// ───────── 元接口补录(2026-11-16,出处:QMetaObject 0x119dea0)─────────
+// rev=8,class="TabGroup",methods=10 / **signals=10** / **props=2**。
+//
+// 十条信号(串表真名,按索引;顺序即分发序):
+//   #0 tabActivated          #1 tabAddRequested     #2 tabBlankRequested
+//   #3 tabCloseRequested     #4 tabDuplicateRequested
+//   #5 tabGroupRequested     #6 tabRenameRequested
+//   #7 closeRequested        #8 configRequested     #9 expandRequested
+// ⇒ 前 7 条是**标签页级**动作,后 3 条(close/config/expand)是**整个组级**动作。
+//   与已落的 KitGroup(4 信号 tabBlank/Close/Duplicate/Rename)对照:
+//   **KitGroup 的 4 条是本类 10 条的子集**(同名同义)⇒ KitGroup 是"窗口侧的
+//   精简视图",TabGroup 是"完整标签组"。两者不是继承关系,是**同一契约的
+//   两个粒度**。
+//
+// 两个属性:
+//   prop #0 `tabPosition`(无类型串 —— 说明是枚举,值在 moc 的 enum 表里)
+//   prop #1 `tabShape`
+//   ⇒ 直接对应 QTabBar 的 setTabPosition / setTabShape,本类把这两个
+//     **非 Q_PROPERTY 的 setter 提升成了属性**,以便脚本层读写。
+//
+// 主体三块已锚入口,留独立批次:
+//   dtor 0x005ad5c2(**5695B**,本类最大)/ 事件 vt6 0x005abfd8(901B)/
+//   分发 h8fb6c8 0x008fb6c8(534B);metacall 0x008fb920(174B,10 记录)。
