@@ -834,6 +834,7 @@
 005ab0a1	src/Widgets/Controls/TabGroup.cpp
 005ab130	src/Widgets/Controls/TabGroup.cpp
 005ab136	src/Widgets/Controls/TabGroup.cpp
+005ab180	src/Widgets/Bars/MenuItemWidget.h
 005ab180	src/Widgets/Controls/TabGroup.cpp
 005ab180	src/Widgets/Controls/TabGroup.h
 005ab180	src/Widgets/Panes/OutputPane.h
@@ -973,6 +974,7 @@
 005ac652	src/Widgets/Controls/TabGroup.cpp
 005ac652	src/Widgets/Controls/TabGroup.h
 005ac652	src/Windows/Mux/MuxPaneGroup.cpp
+005ac790	src/Widgets/Bars/MenuItemWidget.h
 005ac790	src/Windows/Kit/KitDockFace.cpp
 005ac790	src/Windows/Mux/MuxPaneGroup.cpp
 005ac790	src/Windows/Mux/MuxPaneGroup.h
@@ -1081,8 +1083,12 @@
 005af8bf	src/Widgets/Controls/TabGroup.cpp
 005af95f	src/Widgets/Controls/TabGroup.cpp
 005af9a5	src/Widgets/Controls/TabGroup.cpp
+005b1c08	src/Widgets/Bars/MenuItemWidget.cpp
+005b1c08	src/Widgets/Bars/MenuItemWidget.h
 005b1c08	src/Widgets/Controls/TabGroup.cpp
+005b2bbd	src/Widgets/Bars/MenuItemWidget.h
 005b2ec0	src/Widgets/Controls/TabGroup.cpp
+005b2f50	src/Widgets/Bars/MenuItemWidget.h
 005b31f0	src/Widgets/Controls/SwitchButtonFace.cpp
 005b33e0	src/Widgets/Controls/SwitchButtonFace.cpp
 005b33e0	src/Widgets/Controls/SwitchButtonFace.h

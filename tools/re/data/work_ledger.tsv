@@ -14735,7 +14735,7 @@
 005aaac6	1253	s_tabbar_doubleClickAction_5aaac6	todo	
 005aafd6	192	s_TabGroupButton_5aafd6	todo	
 005ab09e	218	FUN_005ab09e	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h,src/Windows/Mux/MuxWindow.cpp
-005ab180	21	FUN_005ab180	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Widgets/Panes/OutputPane.h,src/Windows/Mux/MuxPaneGroup.cpp
+005ab180	21	FUN_005ab180	real	src/Widgets/Bars/MenuItemWidget.h,src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Widgets/Panes/OutputPane.h,src/Windows/Mux/MuxPaneGroup.cpp
 005ab196	9	FUN_005ab196	ref	src/Widgets/Panes/ViewBase.h
 005ab1a0	18	FUN_005ab1a0	ref	src/Widgets/Panes/ViewBase.h
 005ab1b2	9	FUN_005ab1b2	todo	
@@ -14805,7 +14805,7 @@
 005ac652	13	FUN_005ac652	ref	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Windows/Mux/MuxPaneGroup.cpp
 005ac660	138	FUN_005ac660	todo	
 005ac6f2	150	FUN_005ac6f2	todo	
-005ac790	275	FUN_005ac790	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h
+005ac790	275	FUN_005ac790	real	src/Widgets/Bars/MenuItemWidget.h,src/Windows/Kit/KitDockFace.cpp,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h
 005ac8b4	13	FUN_005ac8b4	ref	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 005ac8c2	13	FUN_005ac8c2	ref	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 005ac8d0	191	FUN_005ac8d0	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Windows/Mux/MuxPaneGroup.cpp,src/Windows/Mux/MuxPaneGroup.h
@@ -14827,8 +14827,8 @@
 005af9ce	6563	qmap_detach_copy_qvariant	todo	
 005b1371	1539	menu_action_timeout_show	todo	
 005b19ad	578	FUN_005b19ad	todo	
-005b1c08	3727	s_MenuItemWidget_5b1c08	ref	src/Widgets/Controls/TabGroup.cpp
-005b2bbd	47	FUN_005b2bbd	todo	
+005b1c08	3727	s_MenuItemWidget_5b1c08	real	src/Widgets/Bars/MenuItemWidget.cpp,src/Widgets/Bars/MenuItemWidget.h,src/Widgets/Controls/TabGroup.cpp
+005b2bbd	47	FUN_005b2bbd	ref	src/Widgets/Bars/MenuItemWidget.h
 005b2bec	19	CloseButtonAction_dtor	todo	
 005b2c00	37	CloseButtonAction_dtor_deleting	todo	
 005b2c26	19	FilterEditAction_dtor	todo	
@@ -14839,7 +14839,7 @@
 005b2e50	102	FUN_005b2e50	todo	
 005b2ec0	111	FUN_005b2ec0	ref	src/Widgets/Controls/TabGroup.cpp
 005b2f30	29	qlist_disposeIfShared4	todo	
-005b2f50	111	FUN_005b2f50	todo	
+005b2f50	111	FUN_005b2f50	ref	src/Widgets/Bars/MenuItemWidget.h
 005b2fc0	245	FUN_005b2fc0	todo	
 005b30b6	50	FUN_005b30b6	todo	
 005b3110	111	FUN_005b3110	todo	

@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 980 | 2.53% | 429138 | 5.59% |
+| 真实现 | 981 | 2.53% | 432865 | 5.64% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2107 | 5.44% | 768003 | 10.01% |
-| 未触及(真工作) | 20619 | 53.21% | 5460616 | 71.18% |
+| 引用档 | 2108 | 5.44% | 764434 | 9.96% |
+| 未触及(真工作) | 20617 | 53.21% | 5460458 | 71.18% |
 | 异常清理块(非函数) | 13943 | 35.98% | 778317 | 10.15% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -40,7 +40,7 @@
 | `src/Terminal/Screen.h` | 114 | 3 | 95 |
 | `src/Terminal/TerminalCore.cpp` | 82 | 0 | 19 |
 | `src/Terminal/TerminalCore.h` | 82 | 0 | 13 |
-| `src/Widgets/Controls/TabGroup.cpp` | 45 | 1 | 29 |
+| `src/Widgets/Controls/TabGroup.cpp` | 46 | 1 | 28 |
 | `src/Widgets/Controls/TabGroup.h` | 44 | 1 | 32 |
 | `src/Windows/Mux/MuxPaneGroup.cpp` | 45 | 0 | 38 |
 | `src/Windows/Kit/KitWindowAssemblyFace.cpp` | 42 | 0 | 48 |
@@ -155,6 +155,7 @@
 | `src/Sessions/Transports/TelnetSession.cpp` | 3 | 0 | 3 |
 | `src/Widgets/Bars/BarFaces.cpp` | 3 | 0 | 7 |
 | `src/Widgets/Bars/BarFaces.h` | 3 | 0 | 7 |
+| `src/Widgets/Bars/MenuItemWidget.h` | 3 | 0 | 2 |
 | `src/Widgets/Dialogs/FocusModeDialogFace.cpp` | 2 | 1 | 2 |
 | `src/Widgets/Dialogs/FocusModeDialogFace.h` | 2 | 1 | 2 |
 | `src/Widgets/Dialogs/HighlightTextDialogFace.cpp` | 2 | 1 | 1 |
@@ -223,6 +224,7 @@
 | `src/Utility/FileWatcherFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Bars/AppletBarFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Bars/AppletBarFace.h` | 1 | 0 | 1 |
+| `src/Widgets/Bars/MenuItemWidget.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Bars/TabPropHash.h` | 1 | 0 | 0 |
 | `src/Widgets/Controls/CompleteModelFace.h` | 1 | 0 | 1 |
 | `src/Widgets/Controls/CrumbEditFace.cpp` | 1 | 0 | 0 |
