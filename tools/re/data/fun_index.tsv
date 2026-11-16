@@ -175,6 +175,7 @@
 0053e936	src/Actions/BackwardShortcutFace.h
 0053ecae	src/Widgets/Controls/CommandPaletteFace.cpp
 0053ecae	src/Widgets/Controls/CommandPaletteFace.h
+0053ed3c	src/Widgets/Views/ItemDecoratorScript.h
 005401d6	src/Widgets/Controls/CommandPaletteFace.cpp
 005401d6	src/Widgets/Controls/CommandPaletteFace.h
 005445c4	src/Editor/Engine/EditorEngine.cpp
@@ -3439,6 +3440,7 @@
 00767a70	src/Actions/ActionRegistryFace.h
 00767a70	src/App/JsEngine.h
 00767a70	src/Editor/Engine/SuperKeymap.cpp
+00767a70	src/Widgets/Views/ItemDecoratorScript.h
 00767a70	src/Windows/Mux/MuxPane.h
 00767b36	src/Editor/Config/CGlobalConfigFace.cpp
 00767b36	src/Editor/Config/CGlobalConfigFace.h

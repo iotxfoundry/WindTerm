@@ -13526,11 +13526,11 @@
 0053e936	753	s_BackwardButton_53e936	ref	src/Actions/BackwardShortcutFace.cpp,src/Actions/BackwardShortcutFace.h
 0053ecae	37	FUN_0053ecae	ref	src/Widgets/Controls/CommandPaletteFace.cpp,src/Widgets/Controls/CommandPaletteFace.h
 0053ecd4	104	FUN_0053ecd4	todo	
-0053ed3c	79	FUN_0053ed3c	todo	
+0053ed3c	79	FUN_0053ed3c	ref	src/Widgets/Views/ItemDecoratorScript.h
 0053ed8c	33	FUN_0053ed8c	todo	
 0053edad	597	FUN_0053edad	todo	
 0053f00a	296	FUN_0053f00a	todo	
-0053f14e	901	script_callItemDecorator	todo	
+0053f14e	901	script_callItemDecorator	real	
 0053f552	1379	FUN_0053f552	todo	
 0053fab6	325	FUN_0053fab6	todo	
 0053fbfc	51	CommandPalette_dtor	todo	
@@ -19988,7 +19988,7 @@
 00767700	670	FUN_00767700	todo	
 007679ce	129	FUN_007679ce	todo	
 00767a58	23	FUN_00767a58	todo	
-00767a70	38	FUN_00767a70	real	src/Actions/ActionRegistryFace.h,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Windows/Mux/MuxPane.h
+00767a70	38	FUN_00767a70	real	src/Actions/ActionRegistryFace.h,src/App/JsEngine.h,src/Editor/Engine/SuperKeymap.cpp,src/Widgets/Views/ItemDecoratorScript.h,src/Windows/Mux/MuxPane.h
 00767a96	18	FUN_00767a96	todo	
 00767aa8	142	FUN_00767aa8	todo	
 00767b36	9	FUN_00767b36	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitBar.cpp,src/Windows/Kit/KitBar.h
