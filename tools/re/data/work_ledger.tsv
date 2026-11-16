@@ -14035,9 +14035,9 @@
 00564a86	927	action_createShortcut	todo	
 00564e6e	390	s_king__matchWholeWord_564e6e	todo	
 0056500e	14	FUN_0056500e	todo	
-0056501c	19	FUN_0056501c	todo	
+0056501c	19	FUN_0056501c	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h
 00565030	890	s_text_matchWholeWord_565030	todo	
-0056540a	905	s_text_matchWholeWord_56540a	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
+0056540a	905	s_text_matchWholeWord_56540a	ref	src/Widgets/Dialogs/ExpectFormSave.cpp,src/Widgets/Dialogs/ExpectFormSave.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h
 005657f6	61	FUN_005657f6	ref	src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h
 00565840	102	FUN_00565840	todo	
 005658b0	50	FUN_005658b0	todo	
@@ -14061,7 +14061,7 @@
 0056642a	84	FUN_0056642a	ref	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
 0056647e	543	FUN_0056647e	ref	src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h
 005666c6	92	FUN_005666c6	todo	
-0056672a	179	FUN_0056672a	ref	src/App/IconFactory.h,src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h,src/Widgets/Settings/TriggerPageFace.cpp
+0056672a	179	FUN_0056672a	ref	src/App/IconFactory.h,src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Settings/SettingsPageFace.cpp,src/Widgets/Settings/SettingsPageFace.h,src/Widgets/Settings/TriggerPageFace.cpp
 005667de	58	FUN_005667de	todo	
 00566818	81	FUN_00566818	todo	
 0056686a	722	FUN_0056686a	todo	
@@ -16917,11 +16917,11 @@
 006509b6	17	FUN_006509b6	ref	src/Widgets/Dialogs/OneKeyContext.cpp,src/Widgets/Dialogs/OneKeyContext.h,src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h
 006509c8	59	FUN_006509c8	ref	src/Widgets/Dialogs/OneKeyContext.cpp,src/Widgets/Dialogs/OneKeyContext.h,src/Widgets/Dialogs/OneKeyDialogPages.h,src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h
 00650a04	112	FUN_00650a04	todo	
-00650a84	65	FUN_00650a84	ref	src/Widgets/Dialogs/OneKeyDialogPages.h
+00650a84	65	FUN_00650a84	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyDialogPages.h
 00650ac6	80	FUN_00650ac6	ref	src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp,src/Widgets/Dialogs/OneKeyDuplicateCmd.h
 00650b16	9	FUN_00650b16	todo	
 00650b20	86	FUN_00650b20	todo	
-00650b86	65	FUN_00650b86	todo	
+00650b86	65	FUN_00650b86	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h
 00650bc8	148	FUN_00650bc8	todo	
 00650c5c	128	FUN_00650c5c	todo	
 00650ce4	70	FUN_00650ce4	todo	
@@ -16929,17 +16929,17 @@
 00650d90	51	FUN_00650d90	todo	
 00650dc4	242	s_session_oneKeyType_650dc4	todo	
 00650ece	251	FUN_00650ece	todo	
-00650fea	156	s_PasswordEnabled_650fea	todo	
-006510a4	162	FUN_006510a4	todo	
+00650fea	156	s_PasswordEnabled_650fea	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h
+006510a4	162	FUN_006510a4	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h
 00651164	162	FUN_00651164	todo	
-00651224	162	FUN_00651224	todo	
+00651224	162	FUN_00651224	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h
 006512e4	74	FUN_006512e4	todo	
 0065132e	162	s_session_user_65132e	todo	
-006513ee	348	FUN_006513ee	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
-0065157a	320	s_PasswordEnabled_65157a	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
-006516ea	348	s_session_user_6516ea	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
-00651876	403	FUN_00651876	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
-00651a4a	403	FUN_00651a4a	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
+006513ee	348	FUN_006513ee	ref	src/Widgets/Dialogs/ExpectFormSave.cpp,src/Widgets/Dialogs/ExpectFormSave.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h
+0065157a	320	s_PasswordEnabled_65157a	ref	src/Widgets/Dialogs/ExpectFormSave.cpp,src/Widgets/Dialogs/ExpectFormSave.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h
+006516ea	348	s_session_user_6516ea	ref	src/Widgets/Dialogs/ExpectFormSave.cpp,src/Widgets/Dialogs/ExpectFormSave.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h
+00651876	403	FUN_00651876	ref	src/Widgets/Dialogs/ExpectFormSave.cpp,src/Widgets/Dialogs/ExpectFormSave.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h
+00651a4a	403	FUN_00651a4a	ref	src/Widgets/Dialogs/ExpectFormSave.cpp,src/Widgets/Dialogs/ExpectFormSave.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h
 00651c1e	585	FUN_00651c1e	todo	
 00651e80	123	FUN_00651e80	cleanup	
 00651f04	497	OneKeyCenter_dtor	todo	
@@ -18230,8 +18230,8 @@
 006bedc0	342	FUN_006bedc0	real	src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp
 006bef36	45	FUN_006bef36	stub	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogPages.cpp
 006bef64	139	FUN_006bef64	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
-006beff0	232	FUN_006beff0	ref	src/Widgets/Dialogs/OneKeyDialogPages.h,src/Widgets/Dialogs/RowActionDispatcher.cpp,src/Widgets/Dialogs/RowActionDispatcher.h
-006bf0d8	119	FUN_006bf0d8	ref	src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp,src/Widgets/Dialogs/OneKeyDuplicateCmd.h,src/Widgets/Dialogs/OneKeyOpenNameDialog.cpp,src/Widgets/Dialogs/OneKeyOpenNameDialog.h
+006beff0	232	FUN_006beff0	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyDialogPages.h,src/Widgets/Dialogs/RowActionDispatcher.cpp,src/Widgets/Dialogs/RowActionDispatcher.h
+006bf0d8	119	FUN_006bf0d8	ref	src/Widgets/Dialogs/ExpectFormSave.cpp,src/Widgets/Dialogs/ExpectFormSave.h,src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp,src/Widgets/Dialogs/OneKeyDuplicateCmd.h,src/Widgets/Dialogs/OneKeyOpenNameDialog.cpp,src/Widgets/Dialogs/OneKeyOpenNameDialog.h
 006bf160	1088	s_king__oneKeyAccount_6bf160	todo	
 006bf64e	180	FUN_006bf64e	todo	
 006bf70a	198	FUN_006bf70a	todo	
@@ -18240,7 +18240,7 @@
 006bfb8c	984	expectDialog_collectRows	ref	src/Widgets/Dialogs/ExpectDialogFace.cpp
 006c0006	167	FUN_006c0006	real	
 006c00ce	2230	dialog_buttonsConnect	todo	
-006c0994	593	FUN_006c0994	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h,src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp,src/Widgets/Dialogs/OneKeyDuplicateCmd.h
+006c0994	593	FUN_006c0994	real	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyDialogTabChanged.h,src/Widgets/Dialogs/OneKeyDuplicateCmd.cpp,src/Widgets/Dialogs/OneKeyDuplicateCmd.h
 006c0c3e	1512	s_session_oneKey_6c0c3e	todo	
 006c1276	90	FUN_006c1276	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
 006c12d0	507	FUN_006c12d0	real	src/Widgets/Dialogs/OneKeyDialogPages.cpp,src/Widgets/Dialogs/OneKeyDialogPages.h
@@ -18256,8 +18256,8 @@
 006c2dc6	1547	s_session_oneKey_6c2dc6	real	src/Widgets/Dialogs/OneKeySessionTree.h
 006c348e	729	s_session__windows_6c348e	todo	
 006c37b0	997	expectDialog_saveRows	real	
-006c3c0e	653	FUN_006c3c0e	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
-006c3eb6	1223	s_terminal_expect_username_6c3eb6	ref	src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
+006c3c0e	653	FUN_006c3c0e	ref	src/Widgets/Dialogs/ExpectUsernameFill.cpp,src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
+006c3eb6	1223	s_terminal_expect_username_6c3eb6	real	src/Widgets/Dialogs/ExpectUsernameFill.h,src/Widgets/Dialogs/OneKeyDeleteRow.cpp,src/Widgets/Dialogs/OneKeyDeleteRow.h,src/Widgets/Dialogs/OneKeyLockLeg.cpp,src/Widgets/Dialogs/OneKeyLockLeg.h
 006c441a	372	FUN_006c441a	todo	
 006c458e	53	FUN_006c458e	todo	
 006c45c4	429	FUN_006c45c4	real	
