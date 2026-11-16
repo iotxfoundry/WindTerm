@@ -3,6 +3,8 @@
 
 #pragma once
 
+#include <QPoint>
+#include <QRect>
 #include <QString>
 #include <QVariant>
 #include <QByteArray>
@@ -490,7 +492,36 @@ public:
 		sendEditor(m_result, 0x7554, QVariant(), arg0, QVariant());
 	}
 
+	// --- 200-226 槽(lane 0x005c 真身;体在 TextViewCore.cpp)-------------
+	void switchStreamColumn();                       // 0x005c0d18
+	int  tabSize();                                  // 0x005c0d8e
+	void toggleFold(bool all);                       // 0x005c0fdc
+	void unfold(long long position, bool select);    // 0x005c105e
+	void unfold(long long start, long long end);     // 0x005c10da
+	void unfold(bool);                               // 0x005c1156(no-op 真身)
+	void unifyEol(int eol);                          // 0x005c11f0
+	int  useTabPosition();                           // 0x005c1384
+	bool useTabStop();                               // 0x005c16e0
+	long long visibleLineEnd();                      // 0x005c1770
+	long long visibleLineFromLine(long long line);   // 0x005c1802
+	long long visibleLineFromPosition(long long pos);// 0x005c189c
+	int  visibleLineFromPoint(const QPoint &pt);     // 0x005c1936
+	long long visibleLineStart();                    // 0x005c1a80
+	QRect visibleRectFromPoint(const QPoint &pt);    // 0x005c1b1a
+	QRect visibleRectFromPosition(long long pos);    // 0x005c1bc0
+	void wordSeparators(bool set, const QVariant &sep); // 0x005c1c66
+	long long wordStart(long long pos, bool next);   // 0x005c1d08
+	long long wordEnd(long long pos, bool next);     // 0x005c1d9c
+	int  wrapMode();                                 // 0x005c1e30
+	int  zoomFactor();                               // 0x005c1ec2
+	void zoomIn();                                   // 0x005c1f54
+	void zoomOut();                                  // 0x005c1fca
 
+	void lineFromPoint(const QVariant &pt);          // 0x005c19d0(0x75d0+0x75aa)
+
+	QVariant sendEditorRet(uint cmd);                       // ret 包装(语料 ret 参同形)
+	QVariant sendEditorArg(uint cmd, const QVariant &a);
+	QVariant sendEditorArg2(uint cmd, const QVariant &a, const QVariant &b);
 
 private:
 	QVariant m_result;      // scratch for sendEditor returns
