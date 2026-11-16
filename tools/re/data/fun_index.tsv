@@ -1280,6 +1280,12 @@
 005c5a96	src/Terminal/MarkerTooltipGate.cpp
 005c5da0	src/Widgets/Views/TextViewUiRefresh.cpp
 005c61ce	src/Widgets/Views/TextViewUiRefresh.cpp
+005c61d8	src/Widgets/Views/TextViewBufSub.cpp
+005c61e9	src/Widgets/Views/TextViewBufSub.cpp
+005c624a	src/Widgets/Views/TextViewBufSub.cpp
+005c63d8	src/Widgets/Views/TextViewBufSub.cpp
+005c63e0	src/Widgets/Views/TextViewBufSub.cpp
+005c63e5	src/Widgets/Views/TextViewBufSub.cpp
 005c6448	src/Widgets/Views/TextView.h
 005c6752	src/Widgets/Views/TextView.h
 005c6834	src/Widgets/Views/TextView.h

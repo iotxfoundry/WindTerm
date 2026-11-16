@@ -15352,8 +15352,8 @@
 005c5da0	9	FUN_005c5da0	ref	src/Widgets/Views/TextViewUiRefresh.cpp
 005c5daa	951	marker_showTooltip	real	
 005c61ce	9	FUN_005c61ce	ref	src/Widgets/Views/TextViewUiRefresh.cpp
-005c61d8	471	FUN_005c61d8	todo	
-005c63d8	103	FUN_005c63d8	todo	
+005c61d8	471	FUN_005c61d8	real	src/Widgets/Views/TextViewBufSub.cpp
+005c63d8	103	FUN_005c63d8	ref	src/Widgets/Views/TextViewBufSub.cpp
 005c6448	737	variant_convertRegistered2	ref	src/Widgets/Views/TextView.h
 005c6752	218	FUN_005c6752	ref	src/Widgets/Views/TextView.h
 005c6834	14	FUN_005c6834	ref	src/Widgets/Views/TextView.h
