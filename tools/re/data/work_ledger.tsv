@@ -22000,7 +22000,7 @@
 007f51ba	270	FUN_007f51ba	todo	
 007f52c8	1082	terminal_buildLinesSnapshot	todo	
 007f5736	239	FUN_007f5736	ref	src/Sessions/Transfers/Modem.cpp
-007f582e	809	SuperTerm_dtor	todo	
+007f582e	809	SuperTerm_dtor	stub	
 007f5b58	23	SuperTerm_dtor_deleting	todo	
 007f5b70	437	FUN_007f5b70	real	src/Terminal/Screen.cpp,src/Terminal/Screen.h
 007f5d2e	1758	vt_decMode	real	src/Sessions/Commanders/SuperCommander.cpp,src/Terminal/Screen.cpp,src/Terminal/Screen.h
