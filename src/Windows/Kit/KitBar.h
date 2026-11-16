@@ -68,3 +68,11 @@ private:
     QWidget *m_f38;         // +0x38(惰性 spacer 的 addWidget 返回,FUN_008b305c)
     QButtonGroup *m_f40;    // +0x40(惰性互斥组,addKit S9)
 };
+
+// ───────── 元接口补录(2026-11-16,出处:QMetaObject 0x11aaea0)─────────
+// methods=1 **signals=1**:唯一信号 `kitActivated(...)`。
+// ⇒ 工具栏只报"某个 kit 被激活",不自己切换 —— 与 ExplorerEditor /
+//   FileView 的 `*Requested` 是同一纪律(视图只表态)。
+//
+// dtor 0x0091a6e0(46B)真身:+0x30 列表走 0x0091a622(189B)清理 →
+//   QToolBar 析构;deleting 0x0091a73e(59B):operator_delete(_, **0x48**)。

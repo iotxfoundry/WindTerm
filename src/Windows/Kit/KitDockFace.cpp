@@ -341,3 +341,20 @@ void KitDockFace::emitFloatingChanged(bool floating)
 {
 	emit floatingChanged(floating); // idx1
 }
+
+// ───────── 元接口补录(2026-11-16,出处:QMetaObject 0x11ab100)─────────
+// methods=**12** / signals=2 / **props=2**:
+//   #0 expanded(信号)  #1 floated(信号)
+//   #2/#3 addPane(重载)  #4/#5 addPanes(重载)  #6/#7 removePane(重载)
+//   #8 togglePane  #9 indexOf  #10 split  #11 close
+//   prop #0 `floating`(类型串是 `expanded` —— 相邻串串位,实际应为 bool)
+//
+// ⇒ 这 10 条槽与 **KitWindow 的 98 条**里有 6 条同名同义
+//   (addPane/removePane/togglePane/indexOf…),粒度关系是:
+//     KitDockFace  = 单个**停靠区**的内部 API
+//     KitWindowFace= 主窗级 API(转发到各 dock)
+//   装配时上层调 KitWindow,内层落到 KitDock —— **不要两边都接**。
+//
+// dtor 0x0091aaf2(29B)真身:零自有字段(vptr 复位 + QWidget 析构);
+// deleting 0x0091ab30(47B):operator_delete(_, **0x58**)。
+// 分发 0x0091a844(444B);metacast 0x0091aa00 / metacall 0x0091aa42(176B,12 记录)。
