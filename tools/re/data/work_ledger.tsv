@@ -14722,7 +14722,7 @@
 005aa082	110	FUN_005aa082	todo	
 005aa0f0	177	FUN_005aa0f0	ref	src/Widgets/Controls/TabGroup.cpp
 005aa200	173	FUN_005aa200	ref	src/Widgets/Controls/TabGroup.cpp
-005aa330	833	tabbar_detachTab	todo	
+005aa330	833	tabbar_detachTab	real	
 005aa720	9	FUN_005aa720	stub	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 005aa72a	125	FUN_005aa72a	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 005aa7b0	62	FUN_005aa7b0	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
@@ -19747,7 +19747,7 @@
 00756336	129	King::loadSvgIcon	todo	
 007563c0	956	s_gui_theme_7563c0	todo	
 007567dc	150	FUN_007567dc	cleanup	
-00756872	668	FUN_00756872	todo	
+00756872	668	FUN_00756872	ref	src/Widgets/Settings/QuickCommandLabel.h
 00756b68	331	FUN_00756b68	real	src/App/ThemeIcons.cpp,src/App/ThemeIcons.h
 00756cd6	1272	theme_icon_load_svg	real	src/Actions/ActionFactory.cpp,src/Actions/ActionFactory.h,src/App/ThemeIcons.cpp,src/App/ThemeIcons.h,src/Windows/Kit/KitBar.cpp
 00757216	94	FUN_00757216	todo	
@@ -22222,7 +22222,7 @@
 0080a14c	477	FUN_0080a14c	todo	
 0080a352	361	FUN_0080a352	todo	
 0080a4de	1055	cfg_loadAppletFiles	real	
-0080a992	941	quickcmd_makeLabel	todo	
+0080a992	941	quickcmd_makeLabel	real	
 0080ad9a	464	FUN_0080ad9a	todo	
 0080af9a	526	FUN_0080af9a	todo	
 0080b1d8	1215	s_session_protocol_80b1d8	todo	

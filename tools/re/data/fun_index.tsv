@@ -3118,6 +3118,7 @@
 00754f56	src/App/ApplicationTheme.cpp
 00754f9d	src/App/ApplicationTheme.cpp
 00755013	src/App/ApplicationTheme.cpp
+00756872	src/Widgets/Settings/QuickCommandLabel.h
 00756b68	src/App/ThemeIcons.cpp
 00756b68	src/App/ThemeIcons.h
 00756cd6	src/Actions/ActionFactory.cpp
