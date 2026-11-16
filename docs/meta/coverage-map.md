@@ -10,7 +10,7 @@
 |---|---:|---:|---:|---:|---:|
 | `Actions` | 32 | 2202 | 16 | 188 | 29 |
 | `App` | 20 | 3329 | 9 | 327 | 75 |
-| `Editor/Config` | 27 | 3556 | 20 | 289 | 68 |
+| `Editor/Config` | 33 | 4230 | 24 | 370 | 68 |
 | `Editor/Engine` | 35 | 12579 | 61 | 1274 | 463 |
 | `Ext` | 1 | 25 | 0 | 4 | 0 |
 | `Protocols` | 3 | 348 | 3 | 0 | 0 |
@@ -30,12 +30,12 @@
 | `Widgets/Controls` | 108 | 5780 | 67 | 513 | 84 |
 | `Widgets/Dialogs` | 142 | 6520 | 53 | 771 | 359 |
 | `Widgets/Palette` | 4 | 182 | 1 | 1 | 0 |
-| `Widgets/Panes` | 25 | 1319 | 18 | 128 | 21 |
+| `Widgets/Panes` | 26 | 1465 | 18 | 155 | 21 |
 | `Widgets/Settings` | 28 | 3565 | 27 | 372 | 119 |
 | `Widgets/Views` | 74 | 5537 | 25 | 325 | 106 |
-| `Windows/Kit` | 13 | 2766 | 11 | 431 | 43 |
+| `Windows/Kit` | 14 | 2844 | 11 | 447 | 43 |
 | `Windows/Mux` | 12 | 2947 | 9 | 635 | 27 |
-| **合计** | **787** | **76971** | **461** | **6198** | **1656** |
+| **合计** | **795** | **77869** | **465** | **6317** | **1656** |
 
 ## 2. 被引用最多的地址（多为共享腿，不要重复实现）
 
@@ -55,7 +55,7 @@
 | `FUN_006c0994` | 9 | src/Widgets/Dialogs/ExpectUsernameFill.cpp<br>src/Widgets/Dialogs/ExpectUsernameFill.h<br>src/Widgets/Dialogs/OneKeyConfirm.cpp<br>src/Widgets/Dialogs/OneKeyConfirm.h |
 | `FUN_006926c2` | 9 | src/Actions/ToolBarBuilder.cpp<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Widgets/Bars/KingMenuBar.h |
 | `FUN_008d2f7e` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp |
-| `FUN_00805a3e` | 8 | src/App/StateStore.cpp<br>src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Widgets/Dialogs/OneKeySessionTree.cpp |
+| `FUN_008a71e4` | 8 | src/Editor/Config/CGlobalConfigBaseCtor.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Editor/Config/CTerminalConfig.h<br>src/Editor/Config/CTerminalConfigDtor.cpp |
 
 ## 3. 疑似重复实现（同一地址在 2+ 个 .cpp 带实现标记）
 
