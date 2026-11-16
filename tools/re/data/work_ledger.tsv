@@ -13818,7 +13818,7 @@
 005546c6	215	FUN_005546c6	todo	
 005547a6	101	FUN_005547a6	todo	
 0055480c	111	FUN_0055480c	todo	
-0055487c	933	view_findRowByData	todo	
+0055487c	933	view_findRowByData	real	
 00554c3e	53	FUN_00554c3e	todo	
 00554c7c	56	FUN_00554c7c	todo	
 00554cbc	63	FUN_00554cbc	todo	
@@ -15620,7 +15620,7 @@
 005e216d	353	FUN_005e216d	todo	
 005e22de	143	FUN_005e22de	todo	
 005e2375	12	FUN_005e2375	todo	
-005e2382	632	s_text_trimTrailingWhitespaceOnSave_5e2382	todo	
+005e2382	632	s_text_trimTrailingWhitespaceOnSave_5e2382	ref	src/Widgets/Views/FindRowByData.h
 005e2646	49	FUN_005e2646	todo	
 005e2678	5	thunk_FUN_005e2646	todo	
 005e267e	31	FUN_005e267e	todo	
@@ -17819,7 +17819,7 @@
 0069556a	200	FUN_0069556a	todo	
 00695632	76	FUN_00695632	todo	
 0069567e	270	FUN_0069567e	todo	
-00695796	527	FUN_00695796	todo	
+00695796	527	FUN_00695796	ref	src/Widgets/Views/FindRowByData.h
 006959aa	139	FUN_006959aa	todo	
 00695a3e	427	FUN_00695a3e	todo	
 00695bfa	307	s_king__syncChannelA_695bfa	todo	
@@ -24495,7 +24495,7 @@
 008c5220	187	FUN_008c5220	todo	
 008c52dc	23	FUN_008c52dc	todo	
 008c52f4	5	FUN_008c52f4	todo	
-008c52fa	108	FUN_008c52fa	ref	src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Panes/ViewBase.h
+008c52fa	108	FUN_008c52fa	ref	src/Sessions/Core/WorkspaceLoader.h,src/Widgets/Panes/ViewBase.h,src/Widgets/Views/FindRowByData.h
 008c5366	145	FUN_008c5366	todo	
 008c53f8	64	FUN_008c53f8	ref	src/Widgets/Panes/ViewBase.h
 008c5438	108	FUN_008c5438	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Widgets/Panes/ViewBase.h
@@ -26699,7 +26699,7 @@
 0091ab5f	51	FUN_0091ab5f	todo	
 0091aba0	24	KitGroup_metaObject	qtplumb	
 0091abb8	52	FUN_0091abb8	todo	
-0091abec	55	FUN_0091abec	todo	
+0091abec	55	FUN_0091abec	ref	src/Widgets/Views/FindRowByData.h
 0091ac24	55	FUN_0091ac24	todo	
 0091ac5c	69	FUN_0091ac5c	todo	
 0091aca2	697	KitGroup_h91aca2	qtplumb	

@@ -1221,6 +1221,7 @@
 005dfbec	src/Editor/Config/CGlobalConfigFace.h
 005dfc04	src/Editor/Config/CGlobalConfigFace.cpp
 005dfc04	src/Editor/Config/CGlobalConfigFace.h
+005e2382	src/Widgets/Views/FindRowByData.h
 005e8ed0	src/Editor/Config/CGlobalConfigFace.h
 005e8f14	src/Editor/Config/CGlobalConfigFace.h
 005e9480	src/Widgets/Panes/ViewBase.h
@@ -2013,6 +2014,7 @@
 00694d70	src/Actions/ToolBarBuilder.h
 00694de0	src/Actions/ToolBarBuilder.cpp
 00694de0	src/Actions/ToolBarBuilder.h
+00695796	src/Widgets/Views/FindRowByData.h
 00698fb2	src/Widgets/Dialogs/TriggerDialogFace.cpp
 00698fb2	src/Widgets/Dialogs/TriggerDialogFace.h
 00698ffc	src/Widgets/Dialogs/TriggerDialogFace.cpp
@@ -5795,6 +5797,7 @@
 008c4f0d	src/Windows/Mux/MuxPaneView.cpp
 008c52fa	src/Sessions/Core/WorkspaceLoader.h
 008c52fa	src/Widgets/Panes/ViewBase.h
+008c52fa	src/Widgets/Views/FindRowByData.h
 008c53f8	src/Widgets/Panes/ViewBase.h
 008c5438	src/Sessions/Core/WorkspaceLoader.cpp
 008c5438	src/Widgets/Panes/ViewBase.h
@@ -6788,6 +6791,7 @@
 0091a80c	src/Windows/Kit/KitWindowAssemblyFace.cpp
 0091a844	src/Windows/Kit/KitDockFace.h
 0091aa00	src/Windows/Kit/KitDockFace.h
+0091abec	src/Widgets/Views/FindRowByData.h
 0091b198	src/Widgets/Views/TextView.h
 0091b376	src/Windows/Kit/KitWindowAssemblyFace.cpp
 0091d368	src/Widgets/Panes/KitPaneFace.cpp
