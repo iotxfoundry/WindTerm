@@ -14899,7 +14899,7 @@
 005b3e04	56	FUN_005b3e04	todo	
 005b3e3c	9	FUN_005b3e3c	todo	
 005b3e46	79	FUN_005b3e46	ref	src/Widgets/Views/TextView.h
-005b3e96	211	FUN_005b3e96	todo	
+005b3e96	211	FUN_005b3e96	ref	src/Editor/Config/SessionOptGet.h
 005b3f72	143	FUN_005b3f72	cleanup	
 005b4009	9	FUN_005b4009	todo	
 005b4012	157	FUN_005b4012	cleanup	
@@ -14968,7 +14968,7 @@
 005b5697	9	FUN_005b5697	todo	
 005b56a0	5	thunk_FUN_008f2e28	todo	
 005b56a6	15	FUN_005b56a6	todo	
-005b56b6	455	session_optGet	todo	
+005b56b6	455	session_optGet	real	
 005b58a8	213	s_text_highlightFold_5b58a8	todo	
 005b598e	231	s_text_highlightPair_5b598e	todo	
 005b5a86	100	FUN_005b5a86	todo	
@@ -19882,7 +19882,7 @@
 00760872	344	FUN_00760872	real	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 007609d2	134	FUN_007609d2	real	src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 00760a58	212	FUN_00760a58	todo	
-00760b2c	1141	s_text_preferThemeFonts_760b2c	ref	src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
+00760b2c	1141	s_text_preferThemeFonts_760b2c	ref	src/Editor/Config/SessionOptGet.h,src/Sessions/Core/WorkspaceLoader.cpp,src/Sessions/Core/WorkspaceLoader.h
 00760ffe	467	FUN_00760ffe	ref	src/App/StartupChain.cpp,src/App/SuperApplicationFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.cpp,src/Widgets/Dialogs/ProfileDialogFace.h
 007611f5	92	FUN_007611f5	todo	
 0076125a	1467	urls_expandFiles	todo	

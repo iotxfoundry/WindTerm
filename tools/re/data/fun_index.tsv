@@ -1087,6 +1087,7 @@
 005b33e0	src/Widgets/Controls/SwitchButtonFace.cpp
 005b33e0	src/Widgets/Controls/SwitchButtonFace.h
 005b3e46	src/Widgets/Views/TextView.h
+005b3e96	src/Editor/Config/SessionOptGet.h
 005b5d68	src/Widgets/Views/TextEdit.h
 005b5d68	src/Widgets/Views/TextView.h
 005b5d68	src/Windows/Mux/MuxWindow.cpp
@@ -3277,6 +3278,7 @@
 007609d2	src/App/StateStore.h
 007609d2	src/App/SuperApplicationFace.cpp
 007609d2	src/App/SuperApplicationFace.h
+00760b2c	src/Editor/Config/SessionOptGet.h
 00760b2c	src/Sessions/Core/WorkspaceLoader.cpp
 00760b2c	src/Sessions/Core/WorkspaceLoader.h
 00760b86	src/Editor/Config/CTerminalConfig.cpp
