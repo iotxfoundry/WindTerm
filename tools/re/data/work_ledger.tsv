@@ -15240,8 +15240,8 @@
 005bec4c	105	FUN_005bec4c	todo	
 005becc6	108	FUN_005becc6	todo	
 005bed48	108	FUN_005bed48	todo	
-005bedca	196	FUN_005bedca	ref	src/Widgets/Views/TextViewConfig.cpp
-005beea3	8	FUN_005beea3	todo	
+005bedca	196	FUN_005bedca	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewMarginFace.cpp
+005beea3	8	FUN_005beea3	real	src/Widgets/Views/TextViewMarginFace.cpp
 005beeac	112	FUN_005beeac	ref	src/Widgets/Views/TextEdit.h
 005bef32	144	FUN_005bef32	ref	src/Widgets/Views/TextViewCore.cpp
 005befd8	112	FUN_005befd8	ref	src/Widgets/Views/TextViewConfig.cpp
@@ -15330,7 +15330,7 @@
 005c1fca	109	FUN_005c1fca	todo	
 005c203f	51	FUN_005c203f	todo	
 005c207a	247	s_text_hiddenMargins_5c207a	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewMargins.cpp
-005c2196	3367	s_text_alternatingHexColumnColors_5c2196	real	src/Widgets/Views/TextViewConfig.cpp
+005c2196	3367	s_text_alternatingHexColumnColors_5c2196	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewMarginFace.cpp
 005c31fd	198	FUN_005c31fd	todo	
 005c32e5	51	FUN_005c32e5	todo	
 005c3320	217	FUN_005c3320	ref	src/Widgets/Views/TextView.h
@@ -19711,7 +19711,7 @@
 00752ba8	24	FUN_00752ba8	todo	
 00752bc0	182	s_text_zoomFactor_752bc0	todo	
 00752c8e	1244	s_scheme_theme_752c8e	ref	src/Terminal/TerminalColors.cpp,src/Terminal/TerminalColors.h
-0075319a	95	FUN_0075319a	real	
+0075319a	95	FUN_0075319a	real	src/Widgets/Views/TextViewMarginFace.cpp
 007531fa	764	theme_ansiColor	real	
 00753516	58	FUN_00753516	todo	
 00753550	437	FUN_00753550	real	src/App/ApplicationTheme.cpp,src/App/ApplicationTheme.h

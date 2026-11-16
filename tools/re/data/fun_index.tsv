@@ -1176,6 +1176,9 @@
 005be37e	src/Widgets/Settings/DependentWidgets.h
 005be404	src/Widgets/Views/TextViewSave.cpp
 005bedca	src/Widgets/Views/TextViewConfig.cpp
+005bedca	src/Widgets/Views/TextViewMarginFace.cpp
+005bee66	src/Widgets/Views/TextViewMarginFace.cpp
+005beea3	src/Widgets/Views/TextViewMarginFace.cpp
 005beeac	src/Widgets/Views/TextEdit.h
 005bef32	src/Widgets/Views/TextViewCore.cpp
 005befd8	src/Widgets/Views/TextViewConfig.cpp
@@ -1210,6 +1213,7 @@
 005c207a	src/Widgets/Views/TextViewConfig.cpp
 005c207a	src/Widgets/Views/TextViewMargins.cpp
 005c2196	src/Widgets/Views/TextViewConfig.cpp
+005c2196	src/Widgets/Views/TextViewMarginFace.cpp
 005c3320	src/Widgets/Views/TextView.h
 005c3409	src/Widgets/Views/TextView.h
 005c3476	src/Widgets/Views/FileLoadProgressBar.cpp
@@ -3257,6 +3261,7 @@
 00752a6c	src/App/ApplicationTheme.cpp
 00752c8e	src/Terminal/TerminalColors.cpp
 00752c8e	src/Terminal/TerminalColors.h
+0075319a	src/Widgets/Views/TextViewMarginFace.cpp
 00753550	src/App/ApplicationTheme.cpp
 00753550	src/App/ApplicationTheme.h
 00753706	src/App/ApplicationTheme.cpp

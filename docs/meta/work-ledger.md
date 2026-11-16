@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1003 | 2.59% | 444796 | 5.80% |
+| 真实现 | 1005 | 2.59% | 445000 | 5.80% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2191 | 5.65% | 775412 | 10.11% |
-| 未触及(真工作) | 20514 | 52.94% | 5439400 | 70.90% |
+| 引用档 | 2190 | 5.65% | 775216 | 10.11% |
+| 未触及(真工作) | 20513 | 52.94% | 5439392 | 70.90% |
 | 异常清理块(非函数) | 13941 | 35.98% | 776466 | 10.12% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -102,6 +102,7 @@
 | `src/Sessions/Bridges/TcpBridge.h` | 9 | 0 | 10 |
 | `src/Sessions/Transfers/ModemProcess.cpp` | 8 | 1 | 0 |
 | `src/Widgets/Controls/SplitterGroup.h` | 9 | 0 | 13 |
+| `src/Widgets/Views/TextViewConfig.cpp` | 9 | 0 | 33 |
 | `src/Windows/Kit/KitBar.h` | 9 | 0 | 8 |
 | `src/App/JsEngine.cpp` | 8 | 0 | 2 |
 | `src/Editor/Engine/KeymapEngine.cpp` | 8 | 0 | 7 |
@@ -110,7 +111,6 @@
 | `src/Sessions/Transfers/ZModem.h` | 8 | 0 | 0 |
 | `src/Sessions/Transports/TelnetSession.h` | 8 | 0 | 9 |
 | `src/Widgets/Controls/CompleterFace.cpp` | 6 | 2 | 1 |
-| `src/Widgets/Views/TextViewConfig.cpp` | 8 | 0 | 34 |
 | `src/Actions/ActionFactory.h` | 7 | 0 | 2 |
 | `src/Actions/SlipButtonFace.cpp` | 7 | 0 | 7 |
 | `src/Actions/SlipButtonFace.h` | 7 | 0 | 2 |
@@ -145,6 +145,7 @@
 | `src/Widgets/Panes/ViewBase.h` | 4 | 0 | 25 |
 | `src/Widgets/Settings/SettingsFace.cpp` | 4 | 0 | 6 |
 | `src/Widgets/Views/TextViewIndentEmit.cpp` | 4 | 0 | 4 |
+| `src/Widgets/Views/TextViewMarginFace.cpp` | 4 | 0 | 0 |
 | `src/Widgets/Views/TextViewMargins.cpp` | 4 | 0 | 0 |
 | `src/Widgets/Views/TextViewTermOps.cpp` | 4 | 0 | 1 |
 | `src/Windows/Kit/MainWindowFace.h` | 4 | 0 | 13 |
