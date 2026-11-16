@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1012 | 2.61% | 451624 | 5.89% |
+| 真实现 | 1014 | 2.62% | 453337 | 5.91% |
 | 半成品 | 30 | 0.08% | 13050 | 0.17% |
-| 引用档 | 2158 | 5.57% | 778481 | 10.15% |
-| 未触及(真工作) | 20536 | 53.00% | 5428297 | 70.76% |
+| 引用档 | 2159 | 5.57% | 778499 | 10.15% |
+| 未触及(真工作) | 20533 | 52.99% | 5426566 | 70.74% |
 | 异常清理块(非函数) | 13942 | 35.98% | 777627 | 10.14% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -210,6 +210,7 @@
 | `src/Widgets/Dialogs/RunToolDialogFace.cpp` | 2 | 0 | 5 |
 | `src/Widgets/Dialogs/RunToolDialogFace.h` | 2 | 0 | 5 |
 | `src/Widgets/Dialogs/TextMarkDialogFace.h` | 2 | 0 | 2 |
+| `src/Widgets/Dialogs/TitleLabelBuild.h` | 2 | 0 | 1 |
 | `src/Widgets/Dialogs/TunnelDialogFace.cpp` | 2 | 0 | 0 |
 | `src/Widgets/Dialogs/WindowOpacityDialogFace.cpp` | 2 | 0 | 0 |
 | `src/Widgets/Dialogs/WindowOpacityDialogFace.h` | 2 | 0 | 0 |
@@ -262,6 +263,7 @@
 | `src/Widgets/Dialogs/PlaySoundLoad.cpp` | 1 | 0 | 2 |
 | `src/Widgets/Dialogs/TableItemDialogFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/TableItemDialogFace.h` | 1 | 0 | 0 |
+| `src/Widgets/Dialogs/TitleLabelBuild.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Panes/OutputPane.h` | 1 | 0 | 9 |
 | `src/Widgets/Settings/PasteSettingsPageFace.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Settings/PasteSettingsPageFace.h` | 1 | 0 | 1 |

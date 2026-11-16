@@ -28,14 +28,14 @@
 | `Widgets` | 6 | 741 | 3 | 4 | 0 |
 | `Widgets/Bars` | 44 | 1918 | 18 | 81 | 29 |
 | `Widgets/Controls` | 100 | 5228 | 67 | 437 | 79 |
-| `Widgets/Dialogs` | 122 | 5971 | 53 | 638 | 264 |
+| `Widgets/Dialogs` | 126 | 6090 | 53 | 663 | 282 |
 | `Widgets/Palette` | 4 | 182 | 1 | 1 | 0 |
 | `Widgets/Panes` | 25 | 1319 | 18 | 128 | 21 |
 | `Widgets/Settings` | 26 | 3378 | 27 | 350 | 109 |
 | `Widgets/Views` | 52 | 3811 | 24 | 133 | 60 |
 | `Windows/Kit` | 13 | 2766 | 11 | 431 | 43 |
 | `Windows/Mux` | 12 | 2947 | 9 | 635 | 27 |
-| **合计** | **707** | **72715** | **460** | **5691** | **1453** |
+| **合计** | **711** | **72834** | **460** | **5715** | **1471** |
 
 ## 2. 被引用最多的地址（多为共享腿，不要重复实现）
 
@@ -45,6 +45,7 @@
 | `FUN_0075c132` | 11 | src/Widgets/Dialogs/NameDialogFace.cpp<br>src/Widgets/Dialogs/NameDialogFace.h<br>src/Widgets/Dialogs/OneKeyDialogBuild.cpp<br>src/Widgets/Dialogs/OneKeyDialogBuild.h |
 | `FUN_00692ef0` | 11 | src/Actions/ToolBarBuilder.cpp<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Windows/Kit/KitWindowAssemblyFace.cpp |
 | `FUN_00692a70` | 10 | src/Actions/ActionRegistryFace.h<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h |
+| `FUN_0058dac2` | 10 | src/Widgets/Bars/BreadCrumbFace.cpp<br>src/Widgets/Bars/BreadCrumbFace.h<br>src/Widgets/Controls/SearchEditFace.cpp<br>src/Widgets/Controls/SearchEditFace.h |
 | `FUN_00809d78` | 9 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Editor/Config/CTerminalConfig.cpp<br>src/Editor/Config/CTerminalConfig.h |
 | `FUN_008062b6` | 9 | src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h |
 | `FUN_007664a2` | 9 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Windows/Kit/KitBar.cpp |
@@ -53,7 +54,6 @@
 | `FUN_00805a3e` | 8 | src/App/StateStore.cpp<br>src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Widgets/Dialogs/OneKeySessionTree.cpp |
 | `FUN_0076b9ec` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.h<br>src/Editor/Engine/KeymapEngine.cpp |
 | `FUN_0064b102` | 8 | src/App/JsEngine.cpp<br>src/App/JsEngine.h<br>src/App/StartupChain.cpp<br>src/Windows/Mux/MuxPane.cpp |
-| `FUN_0058dac2` | 8 | src/Widgets/Bars/BreadCrumbFace.cpp<br>src/Widgets/Bars/BreadCrumbFace.h<br>src/Widgets/Controls/SearchEditFace.cpp<br>src/Widgets/Controls/SearchEditFace.h |
 | `FUN_00b422d0` | 7 | src/Editor/Engine/CodecMemo.cpp<br>src/Editor/Engine/CodecMemo.h<br>src/Editor/Engine/EditorEngine.cpp<br>src/Editor/Engine/MatchEngine.cpp |
 | `FUN_008c9ee4` | 7 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Windows/Kit/KitWindowAssemblyFace.cpp<br>src/Windows/Kit/KitWindowAssemblyFace.h |
 

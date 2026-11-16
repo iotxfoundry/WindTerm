@@ -14029,7 +14029,7 @@
 005644f0	277	FUN_005644f0	todo	
 00564616	88	FUN_00564616	todo	
 00564676	56	FUN_00564676	todo	
-005646ae	148	FUN_005646ae	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h,src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
+005646ae	148	FUN_005646ae	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h,src/Widgets/Dialogs/TitleLabelBuild.cpp,src/Widgets/Dialogs/TitleLabelBuild.h,src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
 00564750	461	FUN_00564750	todo	
 00564936	336	FUN_00564936	todo	
 00564a86	927	action_createShortcut	todo	
@@ -14497,7 +14497,7 @@
 0058d970	82	FUN_0058d970	real	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
 0058d9c2	34	filterline_setText	todo	
 0058d9e4	205	FUN_0058d9e4	todo	
-0058dac2	18	FUN_0058dac2	real	src/Widgets/Bars/BreadCrumbFace.cpp,src/Widgets/Bars/BreadCrumbFace.h,src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h,src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h,src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/SshAuthPage.h
+0058dac2	18	FUN_0058dac2	real	src/Widgets/Bars/BreadCrumbFace.cpp,src/Widgets/Bars/BreadCrumbFace.h,src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h,src/Widgets/Dialogs/TitleLabelBuild.cpp,src/Widgets/Dialogs/TitleLabelBuild.h,src/Widgets/Settings/TriggerPageFace.cpp,src/Widgets/Settings/TriggerPageFace.h,src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/SshAuthPage.h
 0058dad4	819	s_CompleterButton_58dad4	ref	src/Widgets/Bars/BreadCrumbFace.cpp,src/Widgets/Bars/BreadCrumbFace.h,src/Widgets/Controls/CompleterButtonFace.cpp,src/Widgets/Controls/CompleterButtonFace.h
 0058de3c	22	FUN_0058de3c	todo	
 0058de52	236	FUN_0058de52	ref	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
@@ -18327,11 +18327,11 @@
 006c90c0	690	FUN_006c90c0	ref	src/Widgets/Dialogs/RowActionDispatcher.cpp,src/Widgets/Dialogs/RowActionDispatcher.h
 006c9490	195	FUN_006c9490	todo	
 006c955c	627	FUN_006c955c	stub	src/Widgets/Dialogs/PasswordDialogFace.cpp,src/Widgets/Dialogs/PasswordDialogFace.h
-006c97d0	1552	s_TitleLabel_6c97d0	todo	
+006c97d0	1552	s_TitleLabel_6c97d0	real	src/Widgets/Dialogs/TitleLabelBuild.h
 006c9e70	227	FUN_006c9e70	real	src/Widgets/Dialogs/PasswordDialogFace.cpp,src/Widgets/Dialogs/PasswordDialogFace.h
-006c9f66	401	FUN_006c9f66	ref	src/Widgets/Dialogs/PasteDialogLegs.h
-006ca128	18	FUN_006ca128	todo	
-006ca13a	161	FUN_006ca13a	todo	
+006c9f66	401	FUN_006c9f66	ref	src/Widgets/Dialogs/PasswordAcceptLeg.cpp,src/Widgets/Dialogs/PasswordAcceptLeg.h,src/Widgets/Dialogs/PasteDialogLegs.h
+006ca128	18	FUN_006ca128	ref	src/Widgets/Dialogs/PasswordAcceptLeg.cpp,src/Widgets/Dialogs/PasswordAcceptLeg.h
+006ca13a	161	FUN_006ca13a	real	
 006ca1f0	102	FUN_006ca1f0	ref	src/Widgets/Dialogs/PasswordDialogFace.cpp
 006ca260	126	FUN_006ca260	ref	src/Widgets/Dialogs/PasteDialogFace.cpp
 006ca2de	131	FUN_006ca2de	ref	src/Widgets/Dialogs/PasteDialogFace.cpp
@@ -22177,7 +22177,7 @@
 008051f2	304	s_session_uuid_8051f2	todo	
 00805342	85	FUN_00805342	ref	src/App/StateStore.cpp
 00805398	139	FUN_00805398	todo	
-0080542c	1385	s_application_masterPassword_80542c	ref	src/Widgets/Dialogs/PasteDialogLegs.h,src/Widgets/Views/LockScreenFace.cpp
+0080542c	1385	s_application_masterPassword_80542c	ref	src/Widgets/Dialogs/PasswordAcceptLeg.h,src/Widgets/Dialogs/PasteDialogLegs.h,src/Widgets/Views/LockScreenFace.cpp
 00805a3e	195	s_session_group_805a3e	ref	src/App/StateStore.cpp,src/Sessions/Core/SessionManager.cpp,src/Sessions/Core/SessionManager.h,src/Widgets/Dialogs/OneKeySessionTree.cpp,src/Widgets/Dialogs/OneKeySessionTree.h,src/Widgets/Dialogs/TriggerDialogFace.cpp,src/Widgets/Dialogs/TriggerDialogFace.h,src/Widgets/Panes/SessionPane.h
 00805b1a	369	FUN_00805b1a	todo	
 00805c94	569	s_session_protocol_805c94	todo	
