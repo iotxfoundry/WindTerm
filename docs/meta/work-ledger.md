@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1008 | 2.60% | 449954 | 5.87% |
+| 真实现 | 1009 | 2.60% | 451284 | 5.88% |
 | 半成品 | 30 | 0.08% | 13050 | 0.17% |
 | 引用档 | 2156 | 5.56% | 777914 | 10.14% |
-| 未触及(真工作) | 20542 | 53.01% | 5430534 | 70.79% |
+| 未触及(真工作) | 20541 | 53.01% | 5429204 | 70.77% |
 | 异常清理块(非函数) | 13942 | 35.98% | 777627 | 10.14% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -201,6 +201,7 @@
 | `src/Widgets/Dialogs/OneKeySessionTree.h` | 2 | 0 | 8 |
 | `src/Widgets/Dialogs/PasswordDialogFace.cpp` | 1 | 1 | 2 |
 | `src/Widgets/Dialogs/PasswordDialogFace.h` | 1 | 1 | 0 |
+| `src/Widgets/Dialogs/PasteDialogBuild.h` | 2 | 0 | 1 |
 | `src/Widgets/Dialogs/PasteDialogFace.cpp` | 1 | 1 | 4 |
 | `src/Widgets/Dialogs/PasteDialogFace.h` | 1 | 1 | 0 |
 | `src/Widgets/Dialogs/PlaySoundLoad.h` | 2 | 0 | 2 |

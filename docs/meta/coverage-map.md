@@ -28,26 +28,26 @@
 | `Widgets` | 6 | 741 | 3 | 4 | 0 |
 | `Widgets/Bars` | 40 | 1813 | 18 | 68 | 22 |
 | `Widgets/Controls` | 100 | 5228 | 67 | 437 | 79 |
-| `Widgets/Dialogs` | 120 | 5884 | 53 | 621 | 255 |
+| `Widgets/Dialogs` | 122 | 5971 | 53 | 638 | 264 |
 | `Widgets/Palette` | 4 | 182 | 1 | 1 | 0 |
 | `Widgets/Panes` | 25 | 1319 | 18 | 128 | 21 |
 | `Widgets/Settings` | 26 | 3378 | 27 | 350 | 109 |
 | `Widgets/Views` | 52 | 3811 | 24 | 133 | 60 |
 | `Windows/Kit` | 13 | 2766 | 11 | 431 | 43 |
 | `Windows/Mux` | 12 | 2947 | 9 | 635 | 27 |
-| **合计** | **701** | **72523** | **460** | **5661** | **1437** |
+| **合计** | **703** | **72610** | **460** | **5678** | **1446** |
 
 ## 2. 被引用最多的地址（多为共享腿，不要重复实现）
 
 | 地址 | 文件数 | 位置 |
 |---|---:|---|
 | `FUN_006b2420` | 19 | src/Widgets/Dialogs/DefaultEditorDialogFace.h<br>src/Widgets/Dialogs/FilterPaneConnect.cpp<br>src/Widgets/Dialogs/FilterPaneConnect.h<br>src/Widgets/Dialogs/FocusModeDialogFace.cpp |
+| `FUN_0075c132` | 11 | src/Widgets/Dialogs/NameDialogFace.cpp<br>src/Widgets/Dialogs/NameDialogFace.h<br>src/Widgets/Dialogs/OneKeyDialogBuild.cpp<br>src/Widgets/Dialogs/OneKeyDialogBuild.h |
 | `FUN_00692ef0` | 11 | src/Actions/ToolBarBuilder.cpp<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Windows/Kit/KitWindowAssemblyFace.cpp |
 | `FUN_00692a70` | 10 | src/Actions/ActionRegistryFace.h<br>src/Actions/ToolBarBuilder.h<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h |
 | `FUN_00809d78` | 9 | src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Editor/Config/CTerminalConfig.cpp<br>src/Editor/Config/CTerminalConfig.h |
 | `FUN_008062b6` | 9 | src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Sessions/Core/WorkspaceLoader.h |
 | `FUN_007664a2` | 9 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/Sessions/Core/WorkspaceLoader.cpp<br>src/Windows/Kit/KitBar.cpp |
-| `FUN_0075c132` | 9 | src/Widgets/Dialogs/NameDialogFace.cpp<br>src/Widgets/Dialogs/NameDialogFace.h<br>src/Widgets/Dialogs/OneKeyDialogBuild.cpp<br>src/Widgets/Dialogs/OneKeyDialogBuild.h |
 | `FUN_006926c2` | 9 | src/Actions/ToolBarBuilder.cpp<br>src/Editor/Config/CGlobalConfigFace.cpp<br>src/Editor/Config/CGlobalConfigFace.h<br>src/Widgets/Bars/KingMenuBar.h |
 | `FUN_008d2f7e` | 8 | src/App/StartupChain.cpp<br>src/App/StartupChain.h<br>src/App/StateStore.cpp<br>src/Sessions/Core/WorkspaceLoader.cpp |
 | `FUN_00805a3e` | 8 | src/App/StateStore.cpp<br>src/Sessions/Core/SessionManager.cpp<br>src/Sessions/Core/SessionManager.h<br>src/Widgets/Dialogs/OneKeySessionTree.cpp |

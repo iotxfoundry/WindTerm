@@ -18336,11 +18336,11 @@
 006ca260	126	FUN_006ca260	ref	src/Widgets/Dialogs/PasteDialogFace.cpp
 006ca2de	131	FUN_006ca2de	ref	src/Widgets/Dialogs/PasteDialogFace.cpp
 006ca36a	198	FUN_006ca36a	real	
-006ca438	75	FUN_006ca438	real	
+006ca438	75	FUN_006ca438	real	src/Widgets/Dialogs/PasteDialogBuild.h
 006ca484	116	FUN_006ca484	real	
 006ca4f8	503	FUN_006ca4f8	ref	src/Widgets/Dialogs/PasteDialogLegs.cpp,src/Widgets/Dialogs/PasteDialogLegs.h
 006ca710	570	FUN_006ca710	stub	src/Widgets/Dialogs/PasteDialogFace.cpp,src/Widgets/Dialogs/PasteDialogFace.h
-006ca94a	1330	s_king__start_6ca94a	todo	
+006ca94a	1330	s_king__start_6ca94a	real	src/Widgets/Dialogs/PasteDialogBuild.h
 006caf18	221	FUN_006caf18	real	src/Widgets/Dialogs/PasteDialogFace.cpp,src/Widgets/Dialogs/PasteDialogFace.h
 006cb006	9	FUN_006cb006	todo	
 006cb010	9	FUN_006cb010	todo	
@@ -19819,7 +19819,7 @@
 0075be40	590	s_WindTerm_75be40	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 0075c0be	105	window_activeMainPane	ref	src/Windows/Kit/KitWindowFactory.cpp
 0075c128	9	FUN_0075c128	ref	src/Terminal/Screen.cpp
-0075c132	145	FUN_0075c132	ref	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h,src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h,src/Widgets/Dialogs/TextMarkDialogFace.cpp,src/Widgets/Dialogs/TextMarkDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.cpp
+0075c132	145	FUN_0075c132	ref	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h,src/Widgets/Dialogs/PasteDialogBuild.cpp,src/Widgets/Dialogs/PasteDialogBuild.h,src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h,src/Widgets/Dialogs/TextMarkDialogFace.cpp,src/Widgets/Dialogs/TextMarkDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.cpp
 0075c1c4	179	FUN_0075c1c4	todo	
 0075c278	35	FUN_0075c278	ref	src/Widgets/Views/OutlineVisibleText.h
 0075c29c	332	s_application_autoSaveHistoryInterval_75c29c	todo	
