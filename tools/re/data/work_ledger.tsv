@@ -14688,11 +14688,11 @@
 005a6d00	65	FUN_005a6d00	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 005a6d42	552	s_CloseButton_5a6d42	ref	src/Widgets/Controls/CloseButtonFace.h,src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 005a6f96	40	FUN_005a6f96	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
-005a6fbe	213	FUN_005a6fbe	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Widgets/Panes/ViewBase.h
+005a6fbe	213	FUN_005a6fbe	real	src/Widgets/Bars/TabPropHash.h,src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h,src/Widgets/Panes/ViewBase.h
 005a70a6	756	tabbar_assignMnemonics	ref	src/Widgets/Controls/TabGroup.cpp
 005a73c2	54	FUN_005a73c2	todo	
 005a73f8	16	FUN_005a73f8	todo	
-005a7408	991	tabbar_buildPropHash	todo	
+005a7408	991	tabbar_buildPropHash	real	
 005a7800	759	FUN_005a7800	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 005a7b66	269	FUN_005a7b66	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h
 005a7c74	308	FUN_005a7c74	real	src/Widgets/Controls/TabGroup.cpp,src/Widgets/Controls/TabGroup.h

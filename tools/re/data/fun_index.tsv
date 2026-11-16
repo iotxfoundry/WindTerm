@@ -725,6 +725,7 @@
 005a6e6e	src/Widgets/Controls/TabGroup.cpp
 005a6f96	src/Widgets/Controls/TabGroup.cpp
 005a6f96	src/Widgets/Controls/TabGroup.h
+005a6fbe	src/Widgets/Bars/TabPropHash.h
 005a6fbe	src/Widgets/Controls/TabGroup.cpp
 005a6fbe	src/Widgets/Controls/TabGroup.h
 005a6fbe	src/Widgets/Panes/ViewBase.h

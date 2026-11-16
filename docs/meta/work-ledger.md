@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 898 | 2.32% | 360643 | 4.70% |
+| 真实现 | 899 | 2.32% | 361634 | 4.71% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
 | 引用档 | 2054 | 5.30% | 741952 | 9.67% |
-| 未触及(真工作) | 20747 | 53.54% | 5547671 | 72.32% |
+| 未触及(真工作) | 20746 | 53.54% | 5546680 | 72.30% |
 | 异常清理块(非函数) | 13950 | 36.00% | 785808 | 10.24% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -221,6 +221,7 @@
 | `src/Utility/FileWatcherFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Bars/AppletBarFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Bars/AppletBarFace.h` | 1 | 0 | 1 |
+| `src/Widgets/Bars/TabPropHash.h` | 1 | 0 | 0 |
 | `src/Widgets/Controls/CompleteModelFace.h` | 1 | 0 | 1 |
 | `src/Widgets/Controls/CrumbEditFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Controls/CrumbEditFace.h` | 1 | 0 | 1 |
