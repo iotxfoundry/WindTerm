@@ -27301,7 +27301,7 @@
 00930d1c	33	FUN_00930d1c	ref	src/Editor/Engine/MarkersStore.h
 00930d3e	131	FUN_00930d3e	todo	
 00930dc2	139	FUN_00930dc2	todo	
-00930e4e	113	FUN_00930e4e	todo	
+00930e4e	113	FUN_00930e4e	ref	src/Editor/Engine/EditorHitTest.h
 00930ec0	61	FUN_00930ec0	todo	
 00930efe	99	FUN_00930efe	todo	
 00930f62	34	FUN_00930f62	todo	
@@ -28172,7 +28172,7 @@
 00968119	245	FUN_00968119	cleanup	
 0096820e	69	FUN_0096820e	ref	src/Editor/Engine/EditorContext.h
 0096825c	84	FUN_0096825c	todo	
-009682b0	780	editor_buildLineIndex	cleanup	
+009682b0	780	editor_buildLineIndex	real	
 009685c4	31	FUN_009685c4	todo	
 009685f0	242	Uint32PieceTable_dtor_deleting	todo	
 009686e2	23	Partitioning_qt_metacast	qtplumb	
@@ -30278,7 +30278,7 @@
 00a1e1a4	314	FUN_00a1e1a4	todo	
 00a1e304	119	FUN_00a1e304	todo	
 00a1e390	102	FUN_00a1e390	todo	
-00a1e400	9	FUN_00a1e400	todo	
+00a1e400	9	FUN_00a1e400	ref	src/Editor/Engine/EditorHitTest.h
 00a1e40a	46	FUN_00a1e40a	todo	
 00a1e438	1	FUN_00a1e438	ref	src/Editor/Engine/EditorEngine.cpp
 00a1e43a	7	FUN_00a1e43a	todo	
@@ -30346,7 +30346,7 @@
 00a1f716	102	FUN_00a1f716	todo	
 00a1f77c	66	FUN_00a1f77c	todo	
 00a1f7be	36	FUN_00a1f7be	todo	
-00a1f7e2	103	FUN_00a1f7e2	ref	src/Editor/Engine/EditorEngine.cpp
+00a1f7e2	103	FUN_00a1f7e2	ref	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/EditorHitTest.h
 00a1f849	63	FUN_00a1f849	todo	
 00a1f888	328	FUN_00a1f888	todo	
 00a1f9e8	65	FUN_00a1f9e8	ref	src/Editor/Engine/EditorEngine.cpp
@@ -30639,7 +30639,7 @@
 00a2b02a	80	FUN_00a2b02a	todo	
 00a2b07a	39	FUN_00a2b07a	ref	src/Editor/Engine/EditorEngine.cpp
 00a2b0a2	388	FUN_00a2b0a2	ref	src/Editor/Engine/EditorEngine.cpp
-00a2b246	641	editor_hitTest	todo	
+00a2b246	641	editor_hitTest	real	
 00a2b4d0	235	FUN_00a2b4d0	todo	
 00a2b5c4	460	FUN_00a2b5c4	todo	
 00a2b7b0	76	FUN_00a2b7b0	todo	

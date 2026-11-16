@@ -7020,6 +7020,7 @@
 0093079a	src/Editor/Engine/EditorEngine.cpp
 00930c42	src/Editor/Engine/EditorEngine.cpp
 00930d1c	src/Editor/Engine/MarkersStore.h
+00930e4e	src/Editor/Engine/EditorHitTest.h
 00930f9e	src/Editor/Engine/EditorContext.h
 00930f9e	src/Editor/Engine/MarkersStore.h
 00933366	src/Editor/Engine/EditorEngine.cpp
@@ -7582,12 +7583,14 @@
 00a1c7fc	src/Editor/Engine/EditorEngine.cpp
 00a1d782	src/Editor/Engine/EditorEngine.cpp
 00a1d83a	src/Editor/Engine/EditorEngine.cpp
+00a1e400	src/Editor/Engine/EditorHitTest.h
 00a1e438	src/Editor/Engine/EditorEngine.cpp
 00a1e54d	src/Editor/Engine/EditorEngine.cpp
 00a1e708	src/Editor/Engine/EditorEngine.cpp
 00a1e8da	src/Editor/Engine/EditorContext.h
 00a1ea7f	src/Editor/Engine/EditorContext.h
 00a1f7e2	src/Editor/Engine/EditorEngine.cpp
+00a1f7e2	src/Editor/Engine/EditorHitTest.h
 00a1f9e8	src/Editor/Engine/EditorEngine.cpp
 00a1fa2a	src/Editor/Engine/EditorEngine.cpp
 00a1fa4c	src/Editor/Engine/EditorEngine.cpp
