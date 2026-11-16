@@ -13998,7 +13998,7 @@
 00562596	507	FUN_00562596	todo	
 005627b6	134	FUN_005627b6	todo	
 0056283c	115	FUN_0056283c	todo	
-005628c0	93	FUN_005628c0	todo	
+005628c0	93	FUN_005628c0	ref	src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h
 00562930	102	FUN_00562930	todo	
 005629a0	98	FUN_005629a0	todo	
 00562a02	46	FUN_00562a02	todo	
@@ -14029,7 +14029,7 @@
 005644f0	277	FUN_005644f0	todo	
 00564616	88	FUN_00564616	todo	
 00564676	56	FUN_00564676	todo	
-005646ae	148	FUN_005646ae	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
+005646ae	148	FUN_005646ae	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h,src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
 00564750	461	FUN_00564750	todo	
 00564936	336	FUN_00564936	todo	
 00564a86	927	action_createShortcut	todo	
@@ -14038,7 +14038,7 @@
 0056501c	19	FUN_0056501c	todo	
 00565030	890	s_text_matchWholeWord_565030	todo	
 0056540a	905	s_text_matchWholeWord_56540a	ref	src/Widgets/Dialogs/OneKeyDialogTabChanged.h
-005657f6	61	FUN_005657f6	todo	
+005657f6	61	FUN_005657f6	ref	src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h
 00565840	102	FUN_00565840	todo	
 005658b0	50	FUN_005658b0	todo	
 005658e2	55	FUN_005658e2	todo	
@@ -18300,8 +18300,8 @@
 006c5d50	102	FUN_006c5d50	todo	
 006c5db6	55	TableItemDialog_dtor	todo	
 006c5ded	69	FUN_006c5ded	todo	
-006c5e40	288	FUN_006c5e40	todo	
-006c5f8b	62	FUN_006c5f8b	todo	
+006c5e40	288	FUN_006c5e40	real	
+006c5f8b	62	FUN_006c5f8b	ref	src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h
 006c5fc9	117	FUN_006c5fc9	todo	
 006c605a	582	FUN_006c605a	todo	
 006c62f0	82	FUN_006c62f0	todo	
@@ -18309,7 +18309,7 @@
 006c6386	43	qstring_equals_utf8	todo	
 006c63b1	135	FUN_006c63b1	real	
 006c644c	1062	filterPane_connectSignals	todo	
-006c6880	1728	ssh_authTabBuild	todo	
+006c6880	1728	ssh_authTabBuild	real	
 006c7080	254	FUN_006c7080	real	src/Widgets/Dialogs/TableItemDialogFace.cpp,src/Widgets/Dialogs/TableItemDialogFace.h
 006c71e0	27	qlist_disposeIfShared	todo	
 006c7200	27	FUN_006c7200	todo	
@@ -19819,7 +19819,7 @@
 0075be40	590	s_WindTerm_75be40	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 0075c0be	105	window_activeMainPane	ref	src/Windows/Kit/KitWindowFactory.cpp
 0075c128	9	FUN_0075c128	ref	src/Terminal/Screen.cpp
-0075c132	145	FUN_0075c132	ref	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h,src/Widgets/Dialogs/TextMarkDialogFace.cpp,src/Widgets/Dialogs/TextMarkDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.cpp
+0075c132	145	FUN_0075c132	ref	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h,src/Widgets/Dialogs/SshAuthTabBuild.cpp,src/Widgets/Dialogs/SshAuthTabBuild.h,src/Widgets/Dialogs/TextMarkDialogFace.cpp,src/Widgets/Dialogs/TextMarkDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.cpp
 0075c1c4	179	FUN_0075c1c4	todo	
 0075c278	35	FUN_0075c278	ref	src/Widgets/Views/OutlineVisibleText.h
 0075c29c	332	s_application_autoSaveHistoryInterval_75c29c	todo	
@@ -25372,7 +25372,7 @@
 008f121b	63	FUN_008f121b	todo	
 008f1260	24	SearchEdit_vt0	qtplumb	
 008f1278	66	LineEdit_dtor	todo	
-008f12ba	52	FUN_008f12ba	todo	
+008f12ba	52	FUN_008f12ba	ref	src/Widgets/Dialogs/TableItemDialogDtor.h
 008f12ee	94	LineEdit_dtor_deleting	todo	
 008f134c	59	FUN_008f134c	todo	
 008f1388	89	FUN_008f1388	todo	
