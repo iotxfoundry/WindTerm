@@ -1107,6 +1107,7 @@
 005b643a	src/Widgets/Views/TextViewUiRefresh.cpp
 005b68ce	src/Windows/Mux/MuxWindow.cpp
 005b6b4c	src/Editor/Engine/EditorEngine.cpp
+005b6b4c	src/Widgets/Views/TextViewAutoCompleteTimer.cpp
 005b6eaa	src/Widgets/Views/TextViewSave.cpp
 005b7474	src/Widgets/Views/TextViewUiRefresh.cpp
 005b781c	src/Widgets/Views/TextViewUiRefresh.cpp
@@ -1194,8 +1195,13 @@
 005bfefa	src/Widgets/Views/TextViewUiRefresh.cpp
 005c01b4	src/Widgets/Views/TextViewUiRefresh.cpp
 005c02a0	src/Widgets/Views/TextViewUiRefresh.cpp
+005c0770	src/Widgets/Views/TextViewAutoCompleteTimer.cpp
 005c0770	src/Widgets/Views/TextViewSave.cpp
+005c0782	src/Widgets/Views/TextViewAutoCompleteTimer.cpp
 005c0782	src/Widgets/Views/TextViewSave.cpp
+005c07ce	src/Widgets/Views/TextViewAutoCompleteTimer.cpp
+005c07fa	src/Widgets/Views/TextViewAutoCompleteTimer.cpp
+005c0806	src/Widgets/Views/TextViewAutoCompleteTimer.cpp
 005c0d8e	src/Widgets/Views/TextViewConfig.cpp
 005c0d8e	src/Widgets/Views/TextViewIndentEmit.cpp
 005c0f4c	src/Widgets/Views/TextView.h

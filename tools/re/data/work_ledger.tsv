@@ -15003,7 +15003,7 @@
 005b69de	109	FUN_005b69de	todo	
 005b6a54	109	FUN_005b6a54	todo	
 005b6aca	108	FUN_005b6aca	todo	
-005b6b4c	129	FUN_005b6b4c	ref	src/Editor/Engine/EditorEngine.cpp
+005b6b4c	129	FUN_005b6b4c	ref	src/Editor/Engine/EditorEngine.cpp,src/Widgets/Views/TextViewAutoCompleteTimer.cpp
 005b6bde	19	FUN_005b6bde	todo	
 005b6bf2	415	FUN_005b6bf2	todo	
 005b6da2	129	FUN_005b6da2	todo	
@@ -15280,9 +15280,9 @@
 005c01b4	227	FUN_005c01b4	ref	src/Widgets/Views/TextViewUiRefresh.cpp
 005c02a0	1142	FUN_005c02a0	real	src/Widgets/Views/TextViewUiRefresh.cpp
 005c0766	9	FUN_005c0766	todo	
-005c0770	18	FUN_005c0770	ref	src/Widgets/Views/TextViewSave.cpp
-005c0782	124	FUN_005c0782	ref	src/Widgets/Views/TextViewSave.cpp
-005c0806	474	FUN_005c0806	todo	
+005c0770	18	FUN_005c0770	stub	src/Widgets/Views/TextViewAutoCompleteTimer.cpp,src/Widgets/Views/TextViewSave.cpp
+005c0782	124	FUN_005c0782	real	src/Widgets/Views/TextViewAutoCompleteTimer.cpp,src/Widgets/Views/TextViewSave.cpp
+005c0806	474	FUN_005c0806	real	src/Widgets/Views/TextViewAutoCompleteTimer.cpp
 005c0a2a	141	FUN_005c0a2a	cleanup	
 005c0abf	9	FUN_005c0abf	todo	
 005c0ac8	141	FUN_005c0ac8	cleanup	

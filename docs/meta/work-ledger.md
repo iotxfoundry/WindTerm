@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1005 | 2.59% | 445000 | 5.80% |
-| 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2190 | 5.65% | 775216 | 10.11% |
-| 未触及(真工作) | 20513 | 52.94% | 5439392 | 70.90% |
+| 真实现 | 1007 | 2.60% | 445598 | 5.81% |
+| 半成品 | 30 | 0.08% | 13023 | 0.17% |
+| 引用档 | 2188 | 5.65% | 775074 | 10.10% |
+| 未触及(真工作) | 20512 | 52.94% | 5438918 | 70.90% |
 | 异常清理块(非函数) | 13941 | 35.98% | 776466 | 10.12% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -179,6 +179,8 @@
 | `src/Widgets/Dialogs/TriggerActionDialogFace.cpp` | 2 | 1 | 1 |
 | `src/Widgets/Dialogs/TriggerActionDialogFace.h` | 2 | 1 | 1 |
 | `src/Widgets/Settings/SettingsFace.h` | 3 | 0 | 0 |
+| `src/Widgets/Views/TextViewAutoCompleteTimer.cpp` | 2 | 1 | 1 |
+| `src/Widgets/Views/TextViewSave.cpp` | 2 | 1 | 8 |
 | `src/Editor/Engine/ENodes.h` | 2 | 0 | 51 |
 | `src/Editor/Engine/MatchEngine.cpp` | 2 | 0 | 15 |
 | `src/Sessions/Transfers/XModem.cpp` | 2 | 0 | 1 |
@@ -263,7 +265,6 @@
 | `src/Widgets/Views/TerminalView.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Views/TextView.h` | 1 | 0 | 17 |
 | `src/Widgets/Views/TextViewCore.cpp` | 1 | 0 | 14 |
-| `src/Widgets/Views/TextViewSave.cpp` | 1 | 0 | 10 |
 | `src/Widgets/Views/TextViewUiRefresh.cpp` | 1 | 0 | 25 |
 | `src/Windows/Mux/MuxPaneJs.cpp` | 1 | 0 | 0 |
 
