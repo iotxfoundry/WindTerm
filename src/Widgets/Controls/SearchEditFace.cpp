@@ -175,3 +175,22 @@ void SearchEditFace::syncEmptyState()
 	repaint();
 	m_f6c = len;
 }
+
+// ───────── 元接口与析构补录(2026-11-16)─────────
+// SearchEdit:QMetaObject 0x01195cc0 —— methods=1 **signals=1**,
+//   superdata=0x01198660 **LineEdit** ⇒ 链条 QLineEdit → LineEdit → SearchEdit。
+//   唯一信号 `regexValidated(...)`(正则校验结果)。
+//   dtor 0x008f13e2(75B)真身:+0x50 原子计件(qatomic_unref_call_deleter2)
+//     → +0x30 引用计件 → QLineEdit::~QLineEdit;
+//     deleting 0x008f1494(88B):operator_delete(_, **0x90**)⇒ sizeof 0x90。
+//   虚面:vt5 0x0058ecae(100B,事件)、vt15 0x0058ef3e(197B,sizeHint 类,
+//     里面对 `+0x28` 的 QFont 取 QFontMetrics)。
+//
+// FilterEdit:QMetaObject 0x0119bd00 —— methods=2 **signals=2**,
+//   superdata 同为 **LineEdit**;但注意 **FilterEditFace 的 C++ 基类是
+//   SearchEditFace**(头文件现况)—— 语料 superdata 说的是 LineEdit。
+//   ⚠ 这与 SafeEdit/PathEdit 那处同型:**superdata 跳过中间层**。
+//   两条信号:`filterChanged` / `focusChanged`。
+//   dtor 0x008f9508(75B)真身:+0x50 原子计件 → +0x30 引用计件 → QLineEdit;
+//     deleting 0x008f9456(88B):operator_delete(_, sizeof)(与 SearchEdit 同构)。
+//   分发 0x008f9328(106B)。

@@ -36,3 +36,15 @@ void BreadCrumbFace::setCrumbsActive(bool active)
 	if (active)
 		m_edit30->setFocus(Qt::MenuBarFocusReason); // 7 @0054864x
 }
+
+// ───────── 元接口补录(2026-11-16,出处:QMetaObject 0x0119a540)─────────
+// methods=**8** / **signals=5**:
+//   #0 buttonClicked   #1 buttonHovered   #2 committed
+//   #3 completerRequested   #4 textEdited
+//   #5 showKitButton(重载 1)  #6 showKitButton(重载 2)  #7 showMenu
+// ⇒ 面包屑同时是**输入框**(textEdited / committed / completerRequested)
+//   和**按钮条**(buttonClicked / buttonHovered / showMenu)。
+//   这解释了它与 BreadButton(单个按钮)分成两个类。
+//
+// 分发 h8f82a6 0x008f82a6(**305B**);metacast 0x008f83d8 /**metacall 0x008f841a**(93B)。
+// metaObject 0x008f8170(24B)。
