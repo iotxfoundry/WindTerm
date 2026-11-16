@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 998 | 2.58% | 444043 | 5.79% |
+| 真实现 | 999 | 2.58% | 444257 | 5.79% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
 | 引用档 | 2195 | 5.66% | 775951 | 10.11% |
-| 未触及(真工作) | 20515 | 52.94% | 5439614 | 70.91% |
+| 未触及(真工作) | 20514 | 52.94% | 5439400 | 70.90% |
 | 异常清理块(非函数) | 13941 | 35.98% | 776466 | 10.12% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -257,6 +257,7 @@
 | `src/Widgets/Splitter.h` | 1 | 0 | 0 |
 | `src/Widgets/Views/FileLoadProgressBar.cpp` | 1 | 0 | 2 |
 | `src/Widgets/Views/ItemDecoratorScript.h` | 1 | 0 | 1 |
+| `src/Widgets/Views/TerminalPixmapGet.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Views/TerminalView.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Views/TextView.h` | 1 | 0 | 17 |
 | `src/Widgets/Views/TextViewCore.cpp` | 1 | 0 | 14 |

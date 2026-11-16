@@ -1255,6 +1255,11 @@
 005c7f9e	src/Widgets/Bars/MessageBarLookup.cpp
 005c8030	src/Widgets/Views/TextViewSave.cpp
 005c8054	src/Widgets/Views/TextViewSave.cpp
+005c9ebe	src/Widgets/Views/TerminalPixmapGet.cpp
+005c9efc	src/Widgets/Views/TerminalPixmapGet.cpp
+005c9f1e	src/Widgets/Views/TerminalPixmapGet.cpp
+005c9f31	src/Widgets/Views/TerminalPixmapGet.cpp
+005c9f82	src/Widgets/Views/TerminalPixmapGet.cpp
 005ca744	src/Widgets/Views/DragMimeMetatypes.cpp
 005ca770	src/Widgets/Views/DragMimeMetatypes.cpp
 005ca7cd	src/Widgets/Views/DragMimeMetatypes.cpp
@@ -7969,6 +7974,7 @@
 00a417fe	src/Editor/Engine/EditorEngine.cpp
 00a4185a	src/Editor/Engine/EditorEngine.cpp
 00a4186e	src/Editor/Engine/EditorEngine.cpp
+00a4186e	src/Widgets/Views/TerminalPixmapGet.cpp
 00a43134	src/Editor/Engine/EditorContext.h
 00a43134	src/Editor/Engine/EditorEngine.cpp
 00a43160	src/Editor/Engine/EditorContext.h

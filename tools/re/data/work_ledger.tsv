@@ -15369,7 +15369,7 @@
 005c8030	35	FUN_005c8030	ref	src/Widgets/Views/TextViewSave.cpp
 005c8054	1661	s_text_unifyEolOnSave_5c8054	real	src/Widgets/Views/TextViewSave.cpp
 005c87ae	5471	s_text_alternatingHexColumnColors_5c87ae	cleanup	
-005c9ebe	214	FUN_005c9ebe	todo	
+005c9ebe	214	FUN_005c9ebe	real	src/Widgets/Views/TerminalPixmapGet.cpp
 005c9fba	1	FUN_005c9fba	todo	
 005c9fbc	1	FUN_005c9fbc	todo	
 005c9fbe	28	FUN_005c9fbe	todo	
@@ -30751,7 +30751,7 @@
 00a40c78	2161	s_Editor__terminalSnapshotText_a40c78	todo	
 00a41552	649	FUN_00a41552	ref	src/Editor/Engine/EditorEngine.cpp
 00a417fe	112	FUN_00a417fe	ref	src/Editor/Engine/EditorEngine.cpp
-00a4186e	86	FUN_00a4186e	ref	src/Editor/Engine/EditorEngine.cpp
+00a4186e	86	FUN_00a4186e	ref	src/Editor/Engine/EditorEngine.cpp,src/Widgets/Views/TerminalPixmapGet.cpp
 00a418c4	37951	s_line_caret_remote_a418c4	todo	
 00a4b448	3	FUN_00a4b448	todo	
 00a4b44b	1	FUN_00a4b44b	todo	
