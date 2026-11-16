@@ -14890,7 +14890,7 @@
 005b39c8	124	FUN_005b39c8	todo	
 005b3a44	98	FUN_005b3a44	todo	
 005b3aa6	98	FUN_005b3aa6	todo	
-005b3b08	108	FUN_005b3b08	todo	
+005b3b08	108	FUN_005b3b08	ref	src/Widgets/Views/FileLoadProgressBar.cpp
 005b3b74	111	FUN_005b3b74	todo	
 005b3bec	47	FUN_005b3bec	todo	
 005b3c1c	44	FUN_005b3c1c	ref	src/Widgets/Views/TextViewCore.cpp
@@ -15335,7 +15335,7 @@
 005c32e5	51	FUN_005c32e5	todo	
 005c3320	217	FUN_005c3320	ref	src/Widgets/Views/TextView.h
 005c3409	98	FUN_005c3409	ref	src/Widgets/Views/TextView.h
-005c3476	793	FUN_005c3476	todo	
+005c3476	793	FUN_005c3476	real	src/Widgets/Views/FileLoadProgressBar.cpp
 005c37b0	4558	signalslots_table_build	cleanup	
 005c4986	381	TextEdit_vt11	qtplumb	
 005c4b26	207	TerminalWatcher_vt15	qtplumb	
@@ -15343,10 +15343,10 @@
 005c4c68	204	FUN_005c4c68	ref	src/Widgets/Views/TextView.h
 005c4d5e	241	FUN_005c4d5e	ref	src/Widgets/Views/TextViewWrite.cpp
 005c4e86	364	FUN_005c4e86	todo	
-005c5022	323	FUN_005c5022	todo	
-005c51aa	335	FUN_005c51aa	todo	
-005c5346	552	FUN_005c5346	todo	
-005c55b6	552	FUN_005c55b6	todo	
+005c5022	323	FUN_005c5022	real	src/Widgets/Views/TextViewTermOps.cpp
+005c51aa	335	FUN_005c51aa	real	src/Widgets/Views/TextViewTermOps.cpp
+005c5346	552	FUN_005c5346	real	src/Widgets/Views/TextViewTermOps.cpp
+005c55b6	552	FUN_005c55b6	real	src/Widgets/Views/TextViewTermOps.cpp
 005c5826	568	FUN_005c5826	todo	
 005c5a96	709	FUN_005c5a96	cleanup	
 005c5da0	9	FUN_005c5da0	todo	
@@ -15616,7 +15616,7 @@
 005e1d32	42	FUN_005e1d32	todo	
 005e1d5c	94	FUN_005e1d5c	todo	
 005e1dba	124	FUN_005e1dba	todo	
-005e1e36	765	s_FileLoadProgressBar_5e1e36	todo	
+005e1e36	765	s_FileLoadProgressBar_5e1e36	ref	src/Widgets/Views/FileLoadProgressBar.cpp
 005e216d	353	FUN_005e216d	todo	
 005e22de	143	FUN_005e22de	todo	
 005e2375	12	FUN_005e2375	todo	
@@ -26961,7 +26961,7 @@
 00925bbc	11	FUN_00925bbc	todo	
 00925bc8	11	FUN_00925bc8	ref	src/Editor/Engine/EditorEngine.cpp
 00925bd4	46	FUN_00925bd4	ref	src/Editor/Engine/EditorContext.h
-00925c02	92	FUN_00925c02	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
+00925c02	92	FUN_00925c02	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Widgets/Views/TextViewTermOps.cpp
 00925c5e	46	FUN_00925c5e	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
 00925c8c	168	FUN_00925c8c	todo	
 00925d4c	139	FUN_00925d4c	todo	

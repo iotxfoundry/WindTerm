@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 984 | 2.54% | 436664 | 5.69% |
+| 真实现 | 989 | 2.55% | 439219 | 5.73% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2162 | 5.58% | 771818 | 10.06% |
-| 未触及(真工作) | 20560 | 53.06% | 5449275 | 71.03% |
+| 引用档 | 2164 | 5.58% | 772691 | 10.07% |
+| 未触及(真工作) | 20553 | 53.04% | 5445847 | 70.99% |
 | 异常清理块(非函数) | 13943 | 35.98% | 778317 | 10.15% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -143,6 +143,7 @@
 | `src/Widgets/Dialogs/SyncInputDialogFace.h` | 3 | 1 | 2 |
 | `src/Widgets/Panes/ViewBase.h` | 4 | 0 | 25 |
 | `src/Widgets/Settings/SettingsFace.cpp` | 4 | 0 | 6 |
+| `src/Widgets/Views/TextViewTermOps.cpp` | 4 | 0 | 1 |
 | `src/Windows/Kit/MainWindowFace.h` | 4 | 0 | 13 |
 | `src/App/ThemeIcons.cpp` | 3 | 0 | 3 |
 | `src/App/ThemeIcons.h` | 3 | 0 | 1 |
@@ -250,6 +251,7 @@
 | `src/Widgets/Settings/TriggerCommandConfig.h` | 1 | 0 | 1 |
 | `src/Widgets/Splitter.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Splitter.h` | 1 | 0 | 0 |
+| `src/Widgets/Views/FileLoadProgressBar.cpp` | 1 | 0 | 2 |
 | `src/Widgets/Views/ItemDecoratorScript.h` | 1 | 0 | 1 |
 | `src/Widgets/Views/TerminalView.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Views/TextView.h` | 1 | 0 | 17 |
