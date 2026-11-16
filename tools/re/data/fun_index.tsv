@@ -1299,7 +1299,9 @@
 005c6842	src/Widgets/Views/TextView.h
 005c6d16	src/Widgets/Views/TextViewConnectSignals.cpp
 005c6d16	src/Widgets/Views/TextViewCore.cpp
+005c6ee6	src/Widgets/Views/TextViewRegister.cpp
 005c6fae	src/Widgets/Views/TextView.h
+005c6fae	src/Widgets/Views/TextViewRegister.cpp
 005c7154	src/Widgets/Views/TextViewAboutToCopy.cpp
 005c7154	src/Widgets/Views/TextViewConnectSignals.cpp
 005c7154	src/Widgets/Views/TextViewCore.cpp

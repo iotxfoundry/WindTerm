@@ -15361,8 +15361,8 @@
 005c684e	119	FUN_005c684e	todo	
 005c68c6	1103	textView_connectSignals	todo	
 005c6d16	445	s_TextView_5c6d16	ref	src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewCore.cpp
-005c6ee6	200	FUN_005c6ee6	todo	
-005c6fae	408	FUN_005c6fae	ref	src/Widgets/Views/TextView.h
+005c6ee6	200	FUN_005c6ee6	real	src/Widgets/Views/TextViewRegister.cpp
+005c6fae	408	FUN_005c6fae	real	src/Widgets/Views/TextView.h,src/Widgets/Views/TextViewRegister.cpp
 005c7154	273	FUN_005c7154	real	src/Widgets/Views/TextViewAboutToCopy.cpp,src/Widgets/Views/TextViewConnectSignals.cpp,src/Widgets/Views/TextViewCore.cpp
 005c728e	2878	format_message_html	real	
 005c7e84	411	FUN_005c7e84	real	
