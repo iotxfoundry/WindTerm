@@ -447,3 +447,24 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
    文件级说明可以另写一行放头部,但**不能替代**紧贴的那一行。
    本会话为此漏计过一次(QMapBridge.cpp),修 coverage.py 支持"返回类型
    单独占一行"之后才发现真正原因是注释位置。
+
+## 小接口池已清(2026-11-16 判据)
+
+「把 ≤400B 的小函数一次全落」这条**已经做完了,且剩下不该落**。分类实测:
+
+| 池 | 条数 | 字节 | 处置 |
+|---|---:|---:|---|
+| ≤400B 未触及(全部) | 1,783 | 133KB | — |
+| 其中 **libstdc++/Qt 内部件** | ~1,690 | ~128KB | **不逆向** |
+| 其中 **WindTerm 自有小接口** | **8** | **1.4KB** | **已全落(见下)** |
+
+判据:按名字分类,`moneypunct` / `rdbuf` / `operator<<` / `_M_am_pm_format` /
+`rdstate` / `c_str` / `setbuf` / `begin` / `front` / `qlist_*` 这类**一律跳过**;
+`*_dtor_deleting` 类 1 字节桩(`jmp`)也不单独落,随所在类收口时一起。
+
+8 条已落的自有小接口:0x00974800 `editor_selCtor`、0x00580112 `view_updateTitleWrap`、
+0x0060527c `buffer_fill_repeat`、0x007d578a `cfg_toByteArray`、0x00958a80 `editor_lineEndIdx`、
+0x00ae8a10 `lexer_pushToken`、0x00a22d46 `editor_matchBracket`、0x00806bd2 `config_readGuarded`。
+
+⇒ **下一层从 400–1000B 起**(自有件 55 条 / 43.6KB),再往上是 1–3KB(自有约 900 条)。
+**不要再回到 ≤400B 池找活** —— 那里只剩库内部件。

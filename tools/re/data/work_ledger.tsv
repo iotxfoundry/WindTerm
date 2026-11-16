@@ -24617,7 +24617,7 @@
 008cb0a0	31	FUN_008cb0a0	ref	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008cb0c0	24	FUN_008cb0c0	real	src/Windows/Kit/KitDockFace.cpp,src/Windows/Kit/KitDockFace.h,src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowFace.h
 008cb0d8	75	FUN_008cb0d8	real	src/Windows/Kit/KitWindowAssemblyFace.cpp,src/Windows/Kit/KitWindowAssemblyFace.h
-008cb124	764	status_showMessage	todo	
+008cb124	764	status_showMessage	real	
 008cb448	237	FUN_008cb448	todo	
 008cb53e	219	FUN_008cb53e	todo	
 008cb62a	477	FUN_008cb62a	todo	
