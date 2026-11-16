@@ -5144,6 +5144,7 @@
 008750e6	src/Sessions/Bridges/SessionProtocol.h
 008750e6	src/Sessions/Core/SuperSessionPrivate.cpp
 008750e6	src/Sessions/Core/SuperSessionPrivate.h
+00875490	src/Sessions/Bridges/ShellBridge.cpp
 00875eb0	src/Sessions/Bridges/TcpBridge.cpp
 00875eb0	src/Sessions/Bridges/TcpBridge.h
 00875eb0	src/Sessions/Bridges/TelnetBridge.cpp
