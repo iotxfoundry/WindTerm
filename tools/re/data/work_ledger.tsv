@@ -24235,7 +24235,7 @@
 008a57e0	1	FUN_008a57e0	todo	
 008a57e2	21	FUN_008a57e2	todo	
 008a57f8	17	FUN_008a57f8	todo	
-008a580a	12	FUN_008a580a	todo	
+008a580a	12	FUN_008a580a	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
 008a5816	202	FUN_008a5816	todo	
 008a58f0	390	FUN_008a58f0	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008a5a8e	489	FUN_008a5a8e	todo	
@@ -24243,7 +24243,7 @@
 008a5e36	5037	qlist_mapnodes_dispose	todo	
 008a71e4	503	FUN_008a71e4	ref	src/Editor/Config/CGlobalConfigFace.h,src/Editor/Config/CTerminalConfig.h,src/Windows/Kit/KitWindowFactory.cpp
 008a7406	8355	cglobalconfig_destructor_full	todo	
-008a94aa	572	CKitConfig_dtor_deleting	todo	
+008a94aa	572	CKitConfig_dtor_deleting	real	
 008a971e	646	FUN_008a971e	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008a99de	800	FUN_008a99de	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h,src/Windows/Kit/KitWindowFactory.h
 008a9d3c	1489	s_FilterEdit_8a9d3c	ref	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
@@ -24269,8 +24269,8 @@
 008acb70	301	FUN_008acb70	ref	src/Editor/Config/CGlobalConfigFace.h
 008accc8	324	FUN_008accc8	real	src/Editor/Config/CGlobalConfigFace.cpp,src/Editor/Config/CGlobalConfigFace.h
 008ace30	33	FUN_008ace30	todo	
-008ace52	5	FUN_008ace52	todo	
-008ace58	11	FUN_008ace58	todo	
+008ace52	5	FUN_008ace52	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
+008ace58	11	FUN_008ace58	ref	src/Editor/Config/CKitConfigFace.cpp,src/Editor/Config/CKitConfigFace.h
 008ace64	13	FUN_008ace64	todo	
 008ace72	11	FUN_008ace72	ref	src/Editor/Config/CGlobalConfigFace.h
 008ace7d	50	FUN_008ace7d	todo	

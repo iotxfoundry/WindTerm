@@ -5337,6 +5337,8 @@
 0089f66a	src/Sessions/Core/WorkspaceLoader.cpp
 0089ff5a	src/Sessions/Core/WorkspaceLoader.cpp
 008a067e	src/Sessions/Core/WorkspaceLoader.h
+008a580a	src/Editor/Config/CKitConfigFace.cpp
+008a580a	src/Editor/Config/CKitConfigFace.h
 008a58f0	src/Editor/Config/CGlobalConfigFace.cpp
 008a58f0	src/Editor/Config/CGlobalConfigFace.h
 008a5923	src/Editor/Config/CGlobalConfigFace.h
@@ -5466,6 +5468,10 @@
 008accf0	src/Editor/Config/CGlobalConfigFace.cpp
 008acd16	src/Editor/Config/CGlobalConfigFace.cpp
 008acd20	src/Editor/Config/CGlobalConfigFace.cpp
+008ace52	src/Editor/Config/CKitConfigFace.cpp
+008ace52	src/Editor/Config/CKitConfigFace.h
+008ace58	src/Editor/Config/CKitConfigFace.cpp
+008ace58	src/Editor/Config/CKitConfigFace.h
 008ace72	src/Editor/Config/CGlobalConfigFace.h
 008af476	src/Editor/Config/CGlobalConfigFace.h
 008b2f80	src/Windows/Kit/KitBar.cpp
