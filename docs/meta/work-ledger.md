@@ -19,9 +19,9 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 1001 | 2.58% | 460294 | 6.00% |
+| 真实现 | 1002 | 2.59% | 460797 | 6.01% |
 | 半成品 | 32 | 0.08% | 13015 | 0.17% |
-| 引用档 | 2141 | 5.53% | 792556 | 10.33% |
+| 引用档 | 2140 | 5.52% | 792053 | 10.32% |
 | 未触及(真工作) | 20563 | 53.07% | 5404931 | 70.46% |
 | 异常清理块(非函数) | 13942 | 35.98% | 778292 | 10.15% |
 | Qt 元数据桩(非逆向对象) | 1069 | 2.76% | 222347 | 2.90% |
@@ -62,15 +62,15 @@
 | `src/Widgets/Settings/SettingsPageFace.cpp` | 19 | 0 | 23 |
 | `src/Widgets/Settings/SettingsPageFace.h` | 19 | 0 | 23 |
 | `src/App/StateStore.h` | 18 | 0 | 24 |
+| `src/Editor/Config/CGlobalConfigFace.h` | 18 | 0 | 22 |
 | `src/Sessions/Transfers/Modem.cpp` | 18 | 0 | 14 |
 | `src/Sessions/Transfers/Modem.h` | 17 | 1 | 4 |
 | `src/Sessions/Transfers/XYModem.h` | 17 | 1 | 3 |
-| `src/Editor/Config/CGlobalConfigFace.h` | 17 | 0 | 23 |
 | `src/Sessions/Core/WorkspaceLoader.h` | 17 | 0 | 31 |
 | `src/Sessions/Transfers/XYModem.cpp` | 17 | 0 | 0 |
 | `src/Windows/Kit/KitBar.cpp` | 17 | 0 | 13 |
 | `src/Windows/Kit/KitDockFace.cpp` | 17 | 0 | 18 |
-| `src/Windows/Kit/KitWindowFactory.cpp` | 16 | 0 | 5 |
+| `src/Windows/Kit/KitWindowFactory.cpp` | 17 | 0 | 4 |
 | `src/Windows/Mux/MuxPaneView.h` | 16 | 0 | 14 |
 | `src/Actions/ActionFactory.cpp` | 15 | 0 | 3 |
 | `src/App/StartupChain.h` | 14 | 0 | 17 |
@@ -105,6 +105,7 @@
 | `src/Widgets/Controls/SplitterGroup.h` | 9 | 0 | 13 |
 | `src/Windows/Kit/KitBar.h` | 9 | 0 | 8 |
 | `src/App/JsEngine.cpp` | 8 | 0 | 2 |
+| `src/Editor/Config/TerminalConfigSignalFace.cpp` | 6 | 2 | 3 |
 | `src/Editor/Engine/KeymapEngine.cpp` | 8 | 0 | 7 |
 | `src/Sessions/Bridges/TelnetBridge.cpp` | 8 | 0 | 12 |
 | `src/Sessions/Core/SuperSessionPrivate.cpp` | 8 | 0 | 45 |
@@ -114,22 +115,22 @@
 | `src/Actions/ActionFactory.h` | 7 | 0 | 2 |
 | `src/Actions/SlipButtonFace.cpp` | 7 | 0 | 7 |
 | `src/Actions/SlipButtonFace.h` | 7 | 0 | 2 |
-| `src/Editor/Config/TerminalConfigSignalFace.cpp` | 5 | 2 | 4 |
 | `src/Sessions/Core/SuperSessionPrivate.h` | 7 | 0 | 35 |
 | `src/Widgets/Controls/CompleterFace.h` | 5 | 2 | 0 |
 | `src/Windows/Mux/MuxPane.h` | 7 | 0 | 1 |
 | `src/Actions/ActionRegistryFace.h` | 6 | 0 | 13 |
+| `src/Editor/Config/ConfigProfilePaths.cpp` | 6 | 0 | 3 |
 | `src/Sessions/Commanders/TelnetCommander.cpp` | 6 | 0 | 18 |
 | `src/App/ApplicationTheme.cpp` | 5 | 0 | 10 |
 | `src/App/ApplicationTheme.h` | 5 | 0 | 1 |
 | `src/Editor/Config/CTerminalConfig.cpp` | 5 | 0 | 7 |
-| `src/Editor/Config/ConfigProfilePaths.cpp` | 5 | 0 | 4 |
 | `src/Editor/Engine/MatchEngine.h` | 5 | 0 | 27 |
 | `src/Sessions/Commanders/TelnetCommander.h` | 5 | 0 | 11 |
 | `src/Widgets/Controls/SplitterGroup.cpp` | 5 | 0 | 9 |
 | `src/Widgets/Dialogs/NameDialogFace.cpp` | 5 | 0 | 3 |
 | `src/Widgets/Dialogs/NameDialogFace.h` | 5 | 0 | 3 |
 | `src/Actions/ActionRegistryFace.cpp` | 4 | 0 | 13 |
+| `src/Editor/Config/CTerminalConfig.h` | 4 | 0 | 4 |
 | `src/Editor/Engine/MarkersStore.h` | 4 | 0 | 134 |
 | `src/Editor/Engine/ModTrack.h` | 4 | 0 | 38 |
 | `src/Widgets/Bars/BreadCrumbFace.cpp` | 4 | 0 | 4 |
@@ -150,7 +151,8 @@
 | `src/Windows/Kit/MainWindowFace.h` | 4 | 0 | 13 |
 | `src/App/ThemeIcons.cpp` | 3 | 0 | 3 |
 | `src/App/ThemeIcons.h` | 3 | 0 | 1 |
-| `src/Editor/Config/CTerminalConfig.h` | 3 | 0 | 5 |
+| `src/Editor/Config/CGlobalConfigBaseCtor.cpp` | 3 | 0 | 4 |
+| `src/Editor/Config/CTerminalConfigDtor.cpp` | 3 | 0 | 2 |
 | `src/Editor/Engine/EditorContext.h` | 3 | 0 | 119 |
 | `src/Editor/Engine/EditorEngine.h` | 3 | 0 | 1 |
 | `src/Sessions/Bridges/SessionProtocol.h` | 3 | 0 | 9 |
@@ -178,7 +180,6 @@
 | `src/Widgets/Dialogs/TriggerActionDialogFace.cpp` | 2 | 1 | 1 |
 | `src/Widgets/Dialogs/TriggerActionDialogFace.h` | 2 | 1 | 1 |
 | `src/Widgets/Settings/SettingsFace.h` | 3 | 0 | 0 |
-| `src/Editor/Config/CTerminalConfigDtor.cpp` | 2 | 0 | 3 |
 | `src/Editor/Engine/ENodes.h` | 2 | 0 | 51 |
 | `src/Editor/Engine/MatchEngine.cpp` | 2 | 0 | 15 |
 | `src/Sessions/Transfers/XModem.cpp` | 2 | 0 | 1 |
@@ -218,6 +219,7 @@
 | `src/Windows/Mux/MuxPaneJs.h` | 2 | 0 | 0 |
 | `src/Editor/Config/CKitConfigFace.cpp` | 1 | 0 | 2 |
 | `src/Editor/Config/CKitConfigFace.h` | 1 | 0 | 2 |
+| `src/Editor/Config/RecentListAccessors.h` | 1 | 0 | 5 |
 | `src/Editor/Engine/OnigSearch.cpp` | 1 | 0 | 6 |
 | `src/Editor/Engine/OnigSearch.h` | 1 | 0 | 3 |
 | `src/Sessions/Bridges/SshBridge.cpp` | 1 | 0 | 9 |
@@ -340,9 +342,9 @@
 | `ButtonBar` | `src/Widgets/Bars/ButtonBarFace.h` | 0 | 0 |
 | `ButtonBarPanel` | `src/Widgets/Bars/ButtonBarPanelFace.h` | 0 | 0 |
 | `CEditorConfig` | `src/Editor/Config/CEditorConfigFace.h` | 0 | 0 |
-| `CGlobalConfig` | `src/Editor/Config/CGlobalConfigFace.h` | 17 | 0 |
+| `CGlobalConfig` | `src/Editor/Config/CGlobalConfigFace.h` | 18 | 0 |
 | `CKitConfig` | `src/Editor/Config/CKitConfigFace.h` | 1 | 0 |
-| `CTerminalConfig` | `src/Editor/Config/CTerminalConfig.h` | 3 | 0 |
+| `CTerminalConfig` | `src/Editor/Config/CTerminalConfig.h` | 4 | 0 |
 | `CaptureGroupsButton` | `src/Widgets/Settings/TriggerPageFace.h` | 38 | 0 |
 | `CategoryPage` | `src/Widgets/Settings/CategoryPageFace.h` | 0 | 0 |
 | `CategoryTree` | `src/Widgets/Views/CategoryTreeFace.h` | 0 | 0 |
@@ -488,7 +490,7 @@
 | `SftpFileSystemItem` | `src/Widgets/Views/SftpFileSystemItemFace.h` | 0 | 0 |
 | `SftpFolder` | `src/Sessions/Transfers/SftpFolderFace.h` | 0 | 0 |
 | `SftpTransfer` | `src/Sessions/Transfers/SftpTransferFace.h` | 0 | 0 |
-| `SharedConfigHandler` | `src/Editor/Config/CGlobalConfigFace.h` | 17 | 0 |
+| `SharedConfigHandler` | `src/Editor/Config/CGlobalConfigFace.h` | 18 | 0 |
 | `ShellBridge` | `src/Sessions/Bridges/ShellBridge.h` | 0 | 0 |
 | `ShellCommander` | `src/Sessions/Commanders/ShellCommander.h` | 0 | 0 |
 | `ShellExecutor` | `src/Sessions/Core/ShellExecutorFace.h` | 0 | 0 |
