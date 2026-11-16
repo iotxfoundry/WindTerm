@@ -1113,6 +1113,7 @@
 005b78ac	src/Widgets/Views/TextViewUiRefresh.cpp
 005b79b2	src/Editor/Engine/EditorEngine.cpp
 005b7a54	src/Widgets/Views/TextViewConfig.cpp
+005b7a54	src/Widgets/Views/TextViewIndentEmit.cpp
 005b7f4c	src/Editor/Engine/EditorEngine.cpp
 005b83b8	src/Widgets/Views/TextViewSave.cpp
 005b8626	src/Widgets/Views/TextViewCore.cpp
@@ -1187,12 +1188,17 @@
 005c0770	src/Widgets/Views/TextViewSave.cpp
 005c0782	src/Widgets/Views/TextViewSave.cpp
 005c0d8e	src/Widgets/Views/TextViewConfig.cpp
+005c0d8e	src/Widgets/Views/TextViewIndentEmit.cpp
 005c0f4c	src/Widgets/Views/TextView.h
 005c11f0	src/Widgets/Views/TextViewSave.cpp
 005c1384	src/Widgets/Views/TextViewConfig.cpp
+005c1384	src/Widgets/Views/TextViewIndentEmit.cpp
 005c1416	src/Widgets/Views/TextViewConfig.cpp
+005c1416	src/Widgets/Views/TextViewIndentEmit.cpp
 005c1504	src/Widgets/Views/TextViewConfig.cpp
+005c1504	src/Widgets/Views/TextViewIndentEmit.cpp
 005c15f2	src/Widgets/Views/TextViewConfig.cpp
+005c15f2	src/Widgets/Views/TextViewIndentEmit.cpp
 005c1936	src/Widgets/Views/TextViewCore.cpp
 005c19d0	src/Widgets/Views/TextViewCore.cpp
 005c207a	src/Widgets/Views/TextViewConfig.cpp
@@ -1255,6 +1261,7 @@
 005cc4a0	src/Widgets/Views/TextEdit.h
 005cc4d4	src/Widgets/Views/TextEdit.h
 005cc578	src/Widgets/Views/TextEdit.h
+005cc61e	src/Widgets/Views/TextViewIndentEmit.cpp
 005cc6f0	src/Widgets/Views/TextEdit.h
 005cc7f6	src/Widgets/Views/TextEdit.h
 005d6878	src/Widgets/Dialogs/TriggerDialogFace.cpp
@@ -6769,6 +6776,7 @@
 008f3010	src/Widgets/Views/TextViewUiRefresh.cpp
 008f391e	src/Widgets/Views/TextViewCore.cpp
 008f3954	src/Widgets/Views/TextViewConfig.cpp
+008f3954	src/Widgets/Views/TextViewIndentEmit.cpp
 008f6608	src/Widgets/Bars/TabBarFace.h
 008f6608	src/Widgets/Controls/TabGroup.cpp
 008f6af8	src/Windows/Kit/KitWindowAssemblyFace.cpp

@@ -15028,7 +15028,7 @@
 005b78ac	127	FUN_005b78ac	ref	src/Widgets/Views/TextViewUiRefresh.cpp
 005b793c	109	FUN_005b793c	todo	
 005b79b2	132	FUN_005b79b2	ref	src/Editor/Engine/EditorEngine.cpp
-005b7a54	129	FUN_005b7a54	ref	src/Widgets/Views/TextViewConfig.cpp
+005b7a54	129	FUN_005b7a54	ref	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewIndentEmit.cpp
 005b7ae6	109	FUN_005b7ae6	todo	
 005b7b5c	127	FUN_005b7b5c	todo	
 005b7bec	127	FUN_005b7bec	todo	
@@ -15292,7 +15292,7 @@
 005c0c32	129	FUN_005c0c32	todo	
 005c0ccc	75	FUN_005c0ccc	todo	
 005c0d18	109	FUN_005c0d18	todo	
-005c0d8e	129	FUN_005c0d8e	ref	src/Widgets/Views/TextViewConfig.cpp
+005c0d8e	129	FUN_005c0d8e	ref	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewIndentEmit.cpp
 005c0e20	129	FUN_005c0e20	todo	
 005c0eb2	124	FUN_005c0eb2	todo	
 005c0f4c	127	FUN_005c0f4c	ref	src/Widgets/Views/TextView.h
@@ -15304,12 +15304,12 @@
 005c11f0	126	FUN_005c11f0	ref	src/Widgets/Views/TextViewSave.cpp
 005c1284	110	FUN_005c1284	todo	
 005c1308	108	FUN_005c1308	todo	
-005c1384	129	FUN_005c1384	ref	src/Widgets/Views/TextViewConfig.cpp
-005c1416	183	FUN_005c1416	ref	src/Widgets/Views/TextViewConfig.cpp
+005c1384	129	FUN_005c1384	ref	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewIndentEmit.cpp
+005c1416	183	FUN_005c1416	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewIndentEmit.cpp
 005c14ea	25	FUN_005c14ea	todo	
-005c1504	183	FUN_005c1504	ref	src/Widgets/Views/TextViewConfig.cpp
+005c1504	183	FUN_005c1504	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewIndentEmit.cpp
 005c15d8	25	FUN_005c15d8	todo	
-005c15f2	183	FUN_005c15f2	ref	src/Widgets/Views/TextViewConfig.cpp
+005c15f2	183	FUN_005c15f2	real	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewIndentEmit.cpp
 005c16c6	25	FUN_005c16c6	todo	
 005c16e0	127	FUN_005c16e0	todo	
 005c1770	129	FUN_005c1770	todo	
@@ -15457,7 +15457,7 @@
 005cc4de	132	FUN_005cc4de	todo	
 005cc578	7	FUN_005cc578	ref	src/Widgets/Views/TextEdit.h
 005cc580	128	FUN_005cc580	todo	
-005cc61e	193	FUN_005cc61e	todo	
+005cc61e	193	FUN_005cc61e	real	src/Widgets/Views/TextViewIndentEmit.cpp
 005cc6f0	217	FUN_005cc6f0	ref	src/Widgets/Views/TextEdit.h
 005cc7f6	133	FUN_005cc7f6	ref	src/Widgets/Views/TextEdit.h
 005cc884	185	s_TextEdit_5cc884	todo	
@@ -25515,7 +25515,7 @@
 008f38aa	74	FUN_008f38aa	todo	
 008f38f4	42	FUN_008f38f4	todo	
 008f391e	54	FUN_008f391e	ref	src/Widgets/Views/TextViewCore.cpp
-008f3954	82	FUN_008f3954	ref	src/Widgets/Views/TextViewConfig.cpp
+008f3954	82	FUN_008f3954	ref	src/Widgets/Views/TextViewConfig.cpp,src/Widgets/Views/TextViewIndentEmit.cpp
 008f39a6	54	FUN_008f39a6	todo	
 008f39dc	47	FUN_008f39dc	todo	
 008f3a0c	104	ScintillaEditWatcher_dtor_deleting	todo	

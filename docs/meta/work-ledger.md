@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 992 | 2.56% | 442731 | 5.77% |
+| 真实现 | 996 | 2.57% | 443473 | 5.78% |
 | 半成品 | 29 | 0.07% | 13005 | 0.17% |
-| 引用档 | 2198 | 5.67% | 776500 | 10.12% |
-| 未触及(真工作) | 20518 | 52.95% | 5440377 | 70.92% |
+| 引用档 | 2195 | 5.66% | 775951 | 10.11% |
+| 未触及(真工作) | 20517 | 52.95% | 5440184 | 70.91% |
 | 异常清理块(非函数) | 13941 | 35.98% | 776466 | 10.12% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -143,6 +143,8 @@
 | `src/Widgets/Dialogs/SyncInputDialogFace.h` | 3 | 1 | 2 |
 | `src/Widgets/Panes/ViewBase.h` | 4 | 0 | 25 |
 | `src/Widgets/Settings/SettingsFace.cpp` | 4 | 0 | 6 |
+| `src/Widgets/Views/TextViewConfig.cpp` | 4 | 0 | 38 |
+| `src/Widgets/Views/TextViewIndentEmit.cpp` | 4 | 0 | 4 |
 | `src/Widgets/Views/TextViewTermOps.cpp` | 4 | 0 | 1 |
 | `src/Windows/Kit/MainWindowFace.h` | 4 | 0 | 13 |
 | `src/App/ThemeIcons.cpp` | 3 | 0 | 3 |
@@ -256,7 +258,6 @@
 | `src/Widgets/Views/ItemDecoratorScript.h` | 1 | 0 | 1 |
 | `src/Widgets/Views/TerminalView.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Views/TextView.h` | 1 | 0 | 17 |
-| `src/Widgets/Views/TextViewConfig.cpp` | 1 | 0 | 41 |
 | `src/Widgets/Views/TextViewCore.cpp` | 1 | 0 | 14 |
 | `src/Widgets/Views/TextViewSave.cpp` | 1 | 0 | 10 |
 | `src/Widgets/Views/TextViewUiRefresh.cpp` | 1 | 0 | 25 |
