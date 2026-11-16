@@ -65,4 +65,37 @@ QVariant lookupValue(void *, const QString &, quintptr, quintptr)
 {
 	return QVariant(); // 0x00a7fe9a — cited
 }
+void notifyConfigValue(void *, const QByteArray &, const QVariant &) { } // vtable +0x90 — cited
 } // namespace
+
+// 0x00806bd2(265B)真身:同一套锁,只读、无回落、无默认值。
+QVariant configReadGuarded(void *holder, const QString &key)
+{
+	auto *const base = static_cast<char *>(holder);
+	auto *const store = *reinterpret_cast<void **>(base + 0xd0);
+	if (store == nullptr)
+		return QVariant();
+
+	quint8 &lock = *reinterpret_cast<quint8 *>(base + 0xb8);
+	unsigned attempts = 0;
+	while (lock != 0) {
+		backOff(attempts);
+		++attempts;
+	}
+	lock = 1;
+
+	const QVariant v = lookupValue(store, key, 0, 0);
+	lock = 0;
+	return v;
+}
+
+// 0x007d578a(152B)真身:键存在才通知。
+void cfgNotifyByteArray(void *cfg, const char *key)
+{
+	auto *const base = static_cast<char *>(cfg);
+	const QVariant v = lookupValue(*reinterpret_cast<void **>(base), QString::fromLatin1(key), 0, 0);
+	if (!v.isValid())
+		return; // 不存在 → 静默
+	// 语料:payload = cfg+0x10,再走 payload 的 vtable +0x90(payload, key, v)
+	notifyConfigValue(*reinterpret_cast<void **>(base + 0x10), QByteArray(key), v);
+}

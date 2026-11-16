@@ -14298,8 +14298,8 @@
 00580000	19	HtmlDelegate_dtor	todo	
 00580014	37	HtmlDelegate_dtor_deleting	todo	
 00580040	111	FUN_00580040	todo	
-005800b0	97	FUN_005800b0	todo	
-00580112	90	view_updateTitleWrap	todo	
+005800b0	97	FUN_005800b0	ref	src/Widgets/Views/ViewTitleWrap.h
+00580112	90	view_updateTitleWrap	real	
 00580174	583	FUN_00580174	todo	
 005803cc	14	widget_updateNow	todo	
 005803da	16	FUN_005803da	todo	
@@ -16193,7 +16193,7 @@
 006046fe	348	FUN_006046fe	todo	
 0060485a	2111	fmt_floatG	todo	
 006050a0	476	FUN_006050a0	todo	
-0060527c	147	buffer_fill_repeat	todo	
+0060527c	147	buffer_fill_repeat	real	
 00605310	1132	FUN_00605310	todo	
 0060580b	516	FUN_0060580b	todo	
 00605a0f	1620	fmt_formatDouble	todo	
@@ -21511,7 +21511,7 @@
 007d5352	207	FUN_007d5352	todo	
 007d5422	262	FUN_007d5422	ref	src/Sessions/Core/SuperSession.cpp
 007d5538	546	s_ssh_identityFilePath_7d5538	todo	
-007d578a	152	cfg_toByteArray	todo	
+007d578a	152	cfg_toByteArray	real	
 007d583a	133	s_session_target_7d583a	ref	src/Sessions/Core/SuperSession.cpp
 007d58e0	97	s_ssh_authAgent_7d58e0	todo	
 007d5952	97	s_ssh_authGssapiWithMic_7d5952	todo	
@@ -22200,7 +22200,7 @@
 008069b0	211	s_session_uuid_8069b0	todo	
 00806a9e	191	CTerminalConfig_h806a9e	qtplumb	
 00806b7e	75	FUN_00806b7e	todo	
-00806bd2	265	config_readGuarded	todo	
+00806bd2	265	config_readGuarded	real	
 00806ce4	169	FUN_00806ce4	todo	
 00806d9e	598	s_session_label_806d9e	todo	
 0080705c	64	FUN_0080705c	todo	
@@ -27980,7 +27980,7 @@
 0095845a	18	FUN_0095845a	todo	
 0095846c	44	FUN_0095846c	ref	src/Editor/Engine/EditorEngine.cpp
 00958498	46	FUN_00958498	ref	src/Editor/Engine/EditorEngine.cpp
-009584c6	9	FUN_009584c6	ref	src/Editor/Engine/EditorEngine.cpp
+009584c6	9	FUN_009584c6	ref	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/EditorSelection.h
 009584d0	102	FUN_009584d0	ref	src/Editor/Engine/EditorEngine.cpp
 00958536	22	FUN_00958536	ref	src/Editor/Engine/EditorEngine.cpp
 0095854c	12	FUN_0095854c	todo	
@@ -28004,7 +28004,7 @@
 00958948	162	FUN_00958948	todo	
 009589ea	5	thunk_FUN_00958948	todo	
 009589f0	135	FUN_009589f0	ref	src/Editor/Engine/EditorEngine.cpp
-00958a80	179	editor_lineEndIdx	todo	
+00958a80	179	editor_lineEndIdx	real	
 00958b34	52	FUN_00958b34	todo	
 00958b68	60	FUN_00958b68	todo	
 00958ba4	168	FUN_00958ba4	todo	
@@ -28238,7 +28238,7 @@
 0096bd68	25	FUN_0096bd68	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp
 0096bd82	68	FUN_0096bd82	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/RunNode.h
 0096bdd6	70	FUN_0096bdd6	todo	
-0096be24	70	FUN_0096be24	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/RunNode.h
+0096be24	70	FUN_0096be24	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/EditorSelection.h,src/Editor/Engine/RunNode.h
 0096be72	65	FUN_0096be72	todo	
 0096beb4	31	FUN_0096beb4	ref	src/Editor/Engine/EditorContext.h,src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/RunNode.h
 0096bed4	48	FUN_0096bed4	ref	src/Editor/Engine/RunNode.h
@@ -28286,7 +28286,7 @@
 0096c426	69	FUN_0096c426	todo	
 0096c46c	91	FUN_0096c46c	todo	
 0096c4c8	69	FUN_0096c4c8	todo	
-0096c50e	124	FUN_0096c50e	todo	
+0096c50e	124	FUN_0096c50e	ref	src/Editor/Engine/EditorSelection.h
 0096c58a	47	FUN_0096c58a	todo	
 0096c5ba	124	FUN_0096c5ba	todo	
 0096c636	47	FUN_0096c636	todo	
@@ -28413,7 +28413,7 @@
 00974568	245	FUN_00974568	todo	
 0097465e	50	FUN_0097465e	todo	
 009746b0	311	FUN_009746b0	todo	
-00974800	85	editor_selCtor	todo	
+00974800	85	editor_selCtor	real	
 00974856	130	FUN_00974856	ref	src/Editor/Engine/EditorEngine.cpp
 009748d8	356	FUN_009748d8	cleanup	
 00974a40	159	splitvector_advance_iterator	todo	
@@ -28440,7 +28440,7 @@
 009753c4	5	FUN_009753c4	todo	
 009753ca	91	FUN_009753ca	ref	src/Editor/Engine/EditorEngine.cpp
 00975426	343	FUN_00975426	todo	
-0097557e	5	FUN_0097557e	todo	
+0097557e	5	FUN_0097557e	ref	src/Editor/Engine/EditorSelection.h
 00975584	193	FUN_00975584	todo	
 00975646	11	FUN_00975646	todo	
 00975652	8	FUN_00975652	todo	
@@ -28501,7 +28501,7 @@
 00979c36	240	FUN_00979c36	todo	
 00979d2e	305	FUN_00979d2e	todo	
 00979e66	1085	FUN_00979e66	todo	
-0097a2a4	605	FUN_0097a2a4	ref	src/Editor/Engine/EditorEngine.cpp
+0097a2a4	605	FUN_0097a2a4	ref	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/EditorSelection.h
 0097a50a	1142	FUN_0097a50a	todo	
 0097a9a0	572	FUN_0097a9a0	todo	
 0097abe2	248	FUN_0097abe2	todo	
@@ -30468,12 +30468,12 @@
 00a22508	182	FUN_00a22508	todo	
 00a225be	190	FUN_00a225be	ref	src/Editor/Engine/EditorEngine.cpp
 00a2267c	138	FUN_00a2267c	real	src/Editor/Engine/EditorEngine.cpp,src/Editor/Engine/EditorEngine.h
-00a2270e	310	FUN_00a2270e	todo	
+00a2270e	310	FUN_00a2270e	ref	src/Editor/Engine/EditorSelection.h
 00a22844	971	FUN_00a22844	todo	
 00a22c20	46	FUN_00a22c20	todo	
 00a22c4e	28	FUN_00a22c4e	ref	src/Editor/Engine/EditorEngine.cpp
 00a22c6a	219	FUN_00a22c6a	todo	
-00a22d46	241	editor_matchBracket	todo	
+00a22d46	241	editor_matchBracket	real	
 00a22e50	66	FUN_00a22e50	todo	
 00a22e92	183	FUN_00a22e92	todo	
 00a22f5a	95	FUN_00a22f5a	todo	
@@ -30670,7 +30670,7 @@
 00a2d648	42	FUN_00a2d648	ref	src/Editor/Engine/EditorEngine.cpp
 00a2d672	281	FUN_00a2d672	todo	
 00a2d794	829	FUN_00a2d794	todo	
-00a2dada	683	FUN_00a2dada	todo	
+00a2dada	683	FUN_00a2dada	ref	src/Editor/Engine/EditorSelection.h
 00a2dd9e	125	Editor_dtor_deleting	todo	
 00a2de1c	1663	FUN_00a2de1c	ref	src/Editor/Engine/EditorEngine.cpp
 00a2e4e6	874	editor_clearSelectState	todo	
@@ -31917,7 +31917,7 @@
 00ae86b0	263	FUN_00ae86b0	todo	
 00ae87e0	154	FUN_00ae87e0	todo	
 00ae8890	341	FUN_00ae8890	todo	
-00ae8a10	225	lexer_pushToken	todo	
+00ae8a10	225	lexer_pushToken	real	
 00ae8b10	841	yaml_scanNumber	todo	
 00ae8ec0	407	FUN_00ae8ec0	todo	
 00ae9080	201	FUN_00ae9080	todo	

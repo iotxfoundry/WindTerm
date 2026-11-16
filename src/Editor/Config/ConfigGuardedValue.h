@@ -45,3 +45,19 @@
 
 QVariant configValueGuarded(void *cfg, const QString &key, const QVariant &defaultValue,
                             quintptr a5, quintptr a6);
+
+// ── 同族的第二条:0x00806bd2(265B)`config_readGuarded` ──
+// 与 0x005d937e **同一套自适应锁**,但:
+//   · 锁字节在 **`+0xb8`**、存储对象在 **`+0xd0`**(另一组偏移 ⇒ 另一个类);
+//   · **只读一次,没有 `.text.` 回落**;
+//   · 出参直接是查到的 QVariant(**不套默认值** —— 查不到返回的就是空 QVariant)。
+// 锁的退让节奏与前者**逐条相同**(yield×15 → 100ns×16 → 10µs 无限重试,EINTR 重试)。
+// ⇒ 说明这套"标志字节 + 三段退让"是本仓**通用惯用法**,不是某一处的特例。
+QVariant configReadGuarded(void *holder, const QString &key);
+
+// ── 同族的第三条:0x007d578a(152B)`cfg_toByteArray` ──
+// `QByteArray(key)` → 查 QVariant → **有效才**走 `+0x10` 的虚表 +0x90
+// 回调 `(payload, keyQByteArray, value)`。查不到就什么都不做(静默)。
+// ⇒ 与 `config_getValueGuarded` 的"给默认值"不同,这条腿是**通知式**:
+//   键存在才广播,不存在不报错。
+void cfgNotifyByteArray(void *cfg, const char *key);

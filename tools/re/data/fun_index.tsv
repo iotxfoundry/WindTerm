@@ -423,6 +423,7 @@
 0057eb83	src/Widgets/Controls/SearchEditFace.cpp
 0057eba8	src/Widgets/Controls/SearchEditFace.cpp
 0057ec60	src/Widgets/Controls/HtmlListFace.cpp
+005800b0	src/Widgets/Views/ViewTitleWrap.h
 00580f5e	src/Widgets/Controls/ListViewFace.cpp
 00581260	src/Widgets/Controls/ListViewFace.cpp
 00581260	src/Widgets/Controls/ListViewFace.h
@@ -7139,6 +7140,7 @@
 0095846c	src/Editor/Engine/EditorEngine.cpp
 00958498	src/Editor/Engine/EditorEngine.cpp
 009584c6	src/Editor/Engine/EditorEngine.cpp
+009584c6	src/Editor/Engine/EditorSelection.h
 009584d0	src/Editor/Engine/EditorEngine.cpp
 00958536	src/Editor/Engine/EditorEngine.cpp
 009586a0	src/Editor/Engine/EditorEngine.cpp
@@ -7219,6 +7221,7 @@
 0096bd82	src/Editor/Engine/RunNode.h
 0096be24	src/Editor/Engine/EditorContext.h
 0096be24	src/Editor/Engine/EditorEngine.cpp
+0096be24	src/Editor/Engine/EditorSelection.h
 0096be24	src/Editor/Engine/RunNode.h
 0096beb4	src/Editor/Engine/EditorContext.h
 0096beb4	src/Editor/Engine/EditorEngine.cpp
@@ -7237,6 +7240,7 @@
 0096c38c	src/Editor/Engine/EditorContext.h
 0096c3a0	src/Editor/Engine/EditorContext.h
 0096c3a8	src/Editor/Engine/EditorContext.h
+0096c50e	src/Editor/Engine/EditorSelection.h
 0096c912	src/Editor/Engine/ENodes.h
 0096c934	src/Editor/Engine/ENodes.h
 0096ca00	src/Editor/Engine/ENodes.h
@@ -7279,12 +7283,14 @@
 00974b5e	src/Editor/Engine/EditorEngine.cpp
 00974d18	src/Editor/Engine/EditorEngine.cpp
 009753ca	src/Editor/Engine/EditorEngine.cpp
+0097557e	src/Editor/Engine/EditorSelection.h
 00975bb8	src/Editor/Engine/EditorEngine.cpp
 00975bc6	src/Editor/Engine/EditorEngine.cpp
 0097710e	src/Editor/Engine/EditorEngine.cpp
 009783fa	src/Editor/Engine/EditorEngine.cpp
 009786fa	src/Editor/Engine/EditorEngine.cpp
 0097a2a4	src/Editor/Engine/EditorEngine.cpp
+0097a2a4	src/Editor/Engine/EditorSelection.h
 00980380	src/Editor/Engine/MatchEngine.cpp
 00980684	src/Editor/Engine/EditorEngine.cpp
 00980696	src/Editor/Engine/EditorEngine.cpp
@@ -7631,6 +7637,7 @@
 00a225be	src/Editor/Engine/EditorEngine.cpp
 00a2267c	src/Editor/Engine/EditorEngine.cpp
 00a2267c	src/Editor/Engine/EditorEngine.h
+00a2270e	src/Editor/Engine/EditorSelection.h
 00a22c4e	src/Editor/Engine/EditorEngine.cpp
 00a23206	src/Editor/Engine/EditorEngine.cpp
 00a235ce	src/Editor/Engine/EditorEngine.cpp
@@ -7729,6 +7736,7 @@
 00a2d5a0	src/Editor/Engine/EditorEngine.cpp
 00a2d5d0	src/Editor/Engine/EditorEngine.cpp
 00a2d648	src/Editor/Engine/EditorEngine.cpp
+00a2dada	src/Editor/Engine/EditorSelection.h
 00a2de1c	src/Editor/Engine/EditorEngine.cpp
 00a2e159	src/Editor/Engine/EditorEngine.cpp
 00a2e858	src/Editor/Engine/EditorEngine.cpp
