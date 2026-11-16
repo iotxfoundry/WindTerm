@@ -14029,7 +14029,7 @@
 005644f0	277	FUN_005644f0	todo	
 00564616	88	FUN_00564616	todo	
 00564676	56	FUN_00564676	todo	
-005646ae	148	FUN_005646ae	ref	src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
+005646ae	148	FUN_005646ae	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Views/LockScreenFace.cpp,src/Widgets/Views/LockScreenFace.h
 00564750	461	FUN_00564750	todo	
 00564936	336	FUN_00564936	todo	
 00564a86	927	action_createShortcut	todo	
@@ -14289,7 +14289,7 @@
 0057ea5e	120	FUN_0057ea5e	real	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
 0057ead6	43	FUN_0057ead6	todo	
 0057eb02	9	FUN_0057eb02	ref	src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
-0057eb0c	200	FUN_0057eb0c	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h,src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h
+0057eb0c	200	FUN_0057eb0c	real	src/Actions/ToolBarBuilder.cpp,src/Actions/ToolBarBuilder.h,src/Widgets/Controls/SearchEditFace.cpp,src/Widgets/Controls/SearchEditFace.h,src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 0057ebf0	102	FUN_0057ebf0	todo	
 0057ec60	284	FUN_0057ec60	real	src/Widgets/Controls/HtmlListFace.cpp
 0057ed96	1516	HtmlDelegate_vt13	qtplumb	
@@ -14453,23 +14453,23 @@
 0058bb9a	174	FUN_0058bb9a	todo	
 0058bc48	13	FUN_0058bc48	todo	
 0058bc56	15	FUN_0058bc56	todo	
-0058bc66	1136	FUN_0058bc66	todo	
+0058bc66	1136	FUN_0058bc66	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 0058c0f6	13	FUN_0058c0f6	todo	
 0058c104	49	FUN_0058c104	todo	
 0058c136	27	FUN_0058c136	todo	
-0058c152	115	FUN_0058c152	ref	src/Widgets/Settings/SettingsFace.cpp
+0058c152	115	FUN_0058c152	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Settings/SettingsFace.cpp
 0058c1c6	51	FUN_0058c1c6	todo	
 0058c1fa	18	FUN_0058c1fa	todo	
 0058c20c	342	FUN_0058c20c	ref	src/Widgets/Settings/SettingsFace.cpp
-0058c362	871	s_TreeView_58c362	ref	src/Widgets/Settings/SettingsFace.cpp
-0058c6f2	82	FUN_0058c6f2	todo	
+0058c362	871	s_TreeView_58c362	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h,src/Widgets/Settings/SettingsFace.cpp
+0058c6f2	82	FUN_0058c6f2	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 0058c744	23	FUN_0058c744	todo	
 0058c75c	20	FUN_0058c75c	todo	
 0058c770	222	FUN_0058c770	todo	
 0058c856	306	FUN_0058c856	ref	src/Widgets/Settings/SettingsFace.cpp
 0058c988	43	FUN_0058c988	todo	
 0058c9b3	43	FUN_0058c9b3	todo	
-0058c9de	121	FUN_0058c9de	todo	
+0058c9de	121	FUN_0058c9de	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 0058ca60	47	FUN_0058ca60	todo	
 0058ca90	65	FUN_0058ca90	todo	
 0058cad2	437	CategoryTree_vt6	real	
@@ -15471,12 +15471,12 @@
 005d4c5a	23	ScintillaEditWatcher_vt7	qtplumb	
 005d4c71	261	FUN_005d4c71	todo	
 005d4d76	266	FUN_005d4d76	todo	
-005d4e80	50	FUN_005d4e80	todo	
+005d4e80	50	FUN_005d4e80	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 005d4eb2	141	FUN_005d4eb2	real	
 005d4f50	49	FUN_005d4f50	todo	
 005d4f82	8	FUN_005d4f82	todo	
 005d4f8a	5	FUN_005d4f8a	todo	
-005d4f90	54	FUN_005d4f90	real	
+005d4f90	54	FUN_005d4f90	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 005d4fc6	1425	FUN_005d4fc6	todo	
 005d5588	229	ToolButton_vt14	real	
 005d5676	45	FUN_005d5676	todo	
@@ -18223,13 +18223,13 @@
 006be5e6	225	FUN_006be5e6	todo	
 006be6dc	67	FUN_006be6dc	todo	
 006be720	268	FUN_006be720	ref	src/Widgets/Dialogs/OneKeyDialogPages.cpp
-006be86e	137	FUN_006be86e	todo	
+006be86e	137	FUN_006be86e	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006be908	573	s_text_pattern_6be908	ref	src/Widgets/Dialogs/ExpectDialogRows.h
 006bebad	412	FUN_006bebad	todo	
 006bed62	85	FUN_006bed62	todo	
 006bedc0	342	FUN_006bedc0	todo	
-006bef36	45	FUN_006bef36	stub	src/Widgets/Dialogs/OneKeyDialogPages.cpp
-006bef64	139	FUN_006bef64	todo	
+006bef36	45	FUN_006bef36	stub	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogPages.cpp
+006bef64	139	FUN_006bef64	ref	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006beff0	232	FUN_006beff0	ref	src/Widgets/Dialogs/OneKeyDialogPages.h
 006bf0d8	119	FUN_006bf0d8	todo	
 006bf160	1088	s_king__oneKeyAccount_6bf160	todo	
@@ -18251,8 +18251,8 @@
 006c1a87	147	FUN_006c1a87	todo	
 006c1b1a	927	listwidget_appendDupSuffix	todo	
 006c1eea	590	FUN_006c1eea	todo	
-006c2170	1736	FUN_006c2170	todo	
-006c2878	1185	s_king__oneKeySSH_6c2878	todo	
+006c2170	1736	FUN_006c2170	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h
+006c2878	1185	s_king__oneKeySSH_6c2878	real	
 006c2dc6	1547	s_session_oneKey_6c2dc6	todo	
 006c348e	729	s_session__windows_6c348e	todo	
 006c37b0	997	expectDialog_saveRows	real	
@@ -18261,11 +18261,11 @@
 006c441a	372	FUN_006c441a	todo	
 006c458e	53	FUN_006c458e	todo	
 006c45c4	429	FUN_006c45c4	todo	
-006c4792	642	FUN_006c4792	todo	
+006c4792	642	FUN_006c4792	real	src/Widgets/Dialogs/OneKeyDialogBuild.cpp
 006c4a56	227	FUN_006c4a56	todo	
 006c4b51	1038	view_handleRowAction	todo	
-006c4fa0	776	s_OneKeyPageSession_6c4fa0	ref	src/Widgets/Dialogs/OneKeyDialogPages.h
-006c5300	639	FUN_006c5300	todo	
+006c4fa0	776	s_OneKeyPageSession_6c4fa0	real	src/Widgets/Dialogs/OneKeyDialogPages.h
+006c5300	639	FUN_006c5300	real	
 006c55c0	206	FUN_006c55c0	todo	
 006c569e	16	FUN_006c569e	todo	
 006c56ae	23	FUN_006c56ae	todo	
@@ -19819,7 +19819,7 @@
 0075be40	590	s_WindTerm_75be40	ref	src/App/StateStore.cpp,src/App/StateStore.h,src/App/SuperApplicationFace.cpp,src/App/SuperApplicationFace.h
 0075c0be	105	window_activeMainPane	ref	src/Windows/Kit/KitWindowFactory.cpp
 0075c128	9	FUN_0075c128	ref	src/Terminal/Screen.cpp
-0075c132	145	FUN_0075c132	ref	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/TextMarkDialogFace.cpp,src/Widgets/Dialogs/TextMarkDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.cpp
+0075c132	145	FUN_0075c132	ref	src/Widgets/Dialogs/NameDialogFace.cpp,src/Widgets/Dialogs/NameDialogFace.h,src/Widgets/Dialogs/OneKeyDialogBuild.cpp,src/Widgets/Dialogs/OneKeyDialogBuild.h,src/Widgets/Dialogs/TextMarkDialogFace.cpp,src/Widgets/Dialogs/TextMarkDialogFace.h,src/Widgets/Dialogs/TriggerDialogFace.cpp
 0075c1c4	179	FUN_0075c1c4	todo	
 0075c278	35	FUN_0075c278	ref	src/Widgets/Views/OutlineVisibleText.h
 0075c29c	332	s_application_autoSaveHistoryInterval_75c29c	todo	

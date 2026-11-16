@@ -19,10 +19,10 @@
 
 | 状态 | 函数 | 函数占比 | 字节 | 字节占比 |
 |---|---:|---:|---:|---:|
-| 真实现 | 986 | 2.54% | 433954 | 5.66% |
+| 真实现 | 991 | 2.56% | 438932 | 5.72% |
 | 半成品 | 30 | 0.08% | 13050 | 0.17% |
-| 引用档 | 2122 | 5.48% | 769324 | 10.03% |
-| 未触及(真工作) | 20597 | 53.16% | 5454434 | 71.10% |
+| 引用档 | 2127 | 5.49% | 770213 | 10.04% |
+| 未触及(真工作) | 20587 | 53.13% | 5448567 | 71.02% |
 | 异常清理块(非函数) | 13943 | 35.98% | 778317 | 10.15% |
 | Qt 元数据桩(非逆向对象) | 1070 | 2.76% | 222356 | 2.90% |
 | **合计** | **38748** | 100% | **7671435** | 100% |
@@ -126,6 +126,7 @@
 | `src/Widgets/Controls/SplitterGroup.cpp` | 5 | 0 | 9 |
 | `src/Widgets/Dialogs/NameDialogFace.cpp` | 5 | 0 | 3 |
 | `src/Widgets/Dialogs/NameDialogFace.h` | 5 | 0 | 3 |
+| `src/Widgets/Dialogs/OneKeyDialogBuild.cpp` | 4 | 1 | 10 |
 | `src/Actions/ActionRegistryFace.cpp` | 4 | 0 | 13 |
 | `src/Editor/Engine/MarkersStore.h` | 4 | 0 | 134 |
 | `src/Editor/Engine/ModTrack.h` | 4 | 0 | 38 |
@@ -195,6 +196,7 @@
 | `src/Widgets/Dialogs/LogDialogFace.h` | 1 | 1 | 0 |
 | `src/Widgets/Dialogs/MasterPasswordDialogFace.cpp` | 1 | 1 | 3 |
 | `src/Widgets/Dialogs/MasterPasswordDialogFace.h` | 1 | 1 | 0 |
+| `src/Widgets/Dialogs/OneKeyDialogPages.h` | 2 | 0 | 4 |
 | `src/Widgets/Dialogs/PasswordDialogFace.cpp` | 1 | 1 | 2 |
 | `src/Widgets/Dialogs/PasswordDialogFace.h` | 1 | 1 | 0 |
 | `src/Widgets/Dialogs/PasteDialogFace.cpp` | 1 | 1 | 4 |
@@ -243,7 +245,7 @@
 | `src/Widgets/Dialogs/HelpDialogFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/MsgBoxFace.cpp` | 1 | 0 | 1 |
 | `src/Widgets/Dialogs/MsgBoxFace.h` | 1 | 0 | 0 |
-| `src/Widgets/Dialogs/OneKeyDialogPages.h` | 1 | 0 | 5 |
+| `src/Widgets/Dialogs/OneKeyDialogBuild.h` | 1 | 0 | 2 |
 | `src/Widgets/Dialogs/TableItemDialogFace.cpp` | 1 | 0 | 0 |
 | `src/Widgets/Dialogs/TableItemDialogFace.h` | 1 | 0 | 0 |
 | `src/Widgets/Panes/OutputPane.h` | 1 | 0 | 9 |
