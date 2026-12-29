@@ -253,7 +253,7 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 > | 4 | ~~`SshAuthOperator`~~ | 8/1026B | **已落批 511**(真身化升级;兄弟算子谓词 3 条未落) |
 > | 5 | `SftpFileSystemItem` / `LocalFileSystemItem` | 2/1217B、5/1252B | 与已落的 FileSystemItem 同族 |
 > | 6 | ~~`TerminalViewConfig`~~ | 2/6005B | **勘正:两条实为 SharedConfig dtor 对**(名不副实,已登记批 512);GrepViewConfig 壳已落批 510,巨型体余量见其条目 |
-> | 7 | ~~`MediaCenter`~~ / ~~`ExpectTask`~~ / `TerminalSender` | 6/14499B、5/15741B、7/16722B | **MediaCenter 已落批 514**(同型:moc 三件套 + dtor 对,ctor/单例/scanDir 真身);ExpectTask 批 513;TerminalSender 有真身件(h914cac 154B + metacall 93B),待批 |
+> | 7 | ~~`MediaCenter`~~ / ~~`ExpectTask`~~ / ~~`TerminalSender`~~ | 6/14499B、5/15741B、7/16722B | **全部登记/真身**:MediaCenter 批 514、ExpectTask 批 513、TerminalSender 批 515(ctor/信号真身,run 4210B 引用档) |
 > | 8 | `Tmux` | 11/18288B | 最大单类,留最后 |
 >
 ### 批 509:搜索引擎驱动(src/Search/ 新顶层,Grep/FileGrep 整类落地)
@@ -367,6 +367,16 @@ mediaDir 0x0064bfe0("themes/default/audios/")/ scanDir 0x0064c1f4
 (QDir entryList *.wav/*.mp3,尾 +0x10=1)/ takeMediaList 0x0064c3ae 真身;
 mediaDir 的基路径拼接腿(DAT_011c1240 + FUN_005d7cf8)与 dtor 对登记。
 音频提示音中心:静态件 DAT_011c17a0,启动链消费(part-0016:13528)。
+
+### 批 515:TerminalSender 真身(src/Sessions/Commanders/)
+
+队列「7/16722B」= moc + 分发 + dtor 对(6081+6094B 内联)+ run(4210B)。
+`TerminalSender.{h,cpp}`(QThread,0x38):ctor 0x007b86dc 真身;
+3 信号 progress(4 参)/writeHex/writeText(发射器 0x00914bf8/c58/c82 +
+分发 0x00914cac + metacall 0x00914d88 真身);run 0x007b8c48(4210B)与
+qstring_unescape 0x007b8726(1297B)引用档;dtor 对结构登记。
+消费点 = 0x007383a4 区段发送 handler({targets,text} → new TerminalSender →
+connect finished/progress → 页签 king::start 图标 + TabTime/TabTargetTitle)。
 
 ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
