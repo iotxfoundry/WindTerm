@@ -253,7 +253,7 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 > | 4 | ~~`SshAuthOperator`~~ | 8/1026B | **已落批 511**(真身化升级;兄弟算子谓词 3 条未落) |
 > | 5 | `SftpFileSystemItem` / `LocalFileSystemItem` | 2/1217B、5/1252B | 与已落的 FileSystemItem 同族 |
 > | 6 | ~~`TerminalViewConfig`~~ | 2/6005B | **勘正:两条实为 SharedConfig dtor 对**(名不副实,已登记批 512);GrepViewConfig 壳已落批 510,巨型体余量见其条目 |
-> | 7 | `MediaCenter` / ~~`ExpectTask`~~ / `TerminalSender` | 6/14499B、5/15741B、7/16722B | **ExpectTask 已落批 513**(5 条全是 moc 三件套 + dtor 对,~95% 内联展开,结构登记);MediaCenter/TerminalSender 大件待分面 |
+> | 7 | ~~`MediaCenter`~~ / ~~`ExpectTask`~~ / `TerminalSender` | 6/14499B、5/15741B、7/16722B | **MediaCenter 已落批 514**(同型:moc 三件套 + dtor 对,ctor/单例/scanDir 真身);ExpectTask 批 513;TerminalSender 有真身件(h914cac 154B + metacall 93B),待批 |
 > | 8 | `Tmux` | 11/18288B | 最大单类,留最后 |
 >
 ### 批 509:搜索引擎驱动(src/Search/ 新顶层,Grep/FileGrep 整类落地)
@@ -358,6 +358,15 @@ PTR_SharedConfig_qt_metacall_011851b8,deleting 尾 operator_delete(_,0x18)。
 消费点 = FUN_0092ed32(430B)= 编辑器命令 **0x753a**(链接目标注册,
 EditorEngine.cpp:1707 已锚):状态门 +0x2c0/2c8/2d0 → new ExpectTask →
 trigger_fire → 参数表 "type"==7 分支 FUN_0092e708。
+
+### 批 514:MediaCenter 真身(src/App/)
+
+队列「6/14499B」同 ExpectTask 型:moc 三件套 + dtor 对(7135+7140B,95% 内联)。
+`MediaCenter.{h,cpp}`:ctor 0x0064bfac / 单例 0x0064c170(guard 双检 + atexit)/
+mediaDir 0x0064bfe0("themes/default/audios/")/ scanDir 0x0064c1f4
+(QDir entryList *.wav/*.mp3,尾 +0x10=1)/ takeMediaList 0x0064c3ae 真身;
+mediaDir 的基路径拼接腿(DAT_011c1240 + FUN_005d7cf8)与 dtor 对登记。
+音频提示音中心:静态件 DAT_011c17a0,启动链消费(part-0016:13528)。
 
 ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
