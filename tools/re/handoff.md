@@ -254,7 +254,7 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 > | 5 | `SftpFileSystemItem` / `LocalFileSystemItem` | 2/1217B、5/1252B | 与已落的 FileSystemItem 同族 |
 > | 6 | ~~`TerminalViewConfig`~~ | 2/6005B | **勘正:两条实为 SharedConfig dtor 对**(名不副实,已登记批 512);GrepViewConfig 壳已落批 510,巨型体余量见其条目 |
 > | 7 | ~~`MediaCenter`~~ / ~~`ExpectTask`~~ / ~~`TerminalSender`~~ | 6/14499B、5/15741B、7/16722B | **全部登记/真身**:MediaCenter 批 514、ExpectTask 批 513、TerminalSender 批 515(ctor/信号真身,run 4210B 引用档) |
-> | 8 | `Tmux` | 11/18288B | 最大单类,留最后 |
+> | 8 | ~~`Tmux`~~ | 11/18288B | **已落批 516**(12 信号面 + ctor 前段真身;ctor 余段 2971B 后半与 run 逻辑未落,余量在 ctor/dtor 内联展开) |
 >
 ### 批 509:搜索引擎驱动(src/Search/ 新顶层,Grep/FileGrep 整类落地)
 
@@ -377,6 +377,17 @@ mediaDir 的基路径拼接腿(DAT_011c1240 + FUN_005d7cf8)与 dtor 对登记。
 qstring_unescape 0x007b8726(1297B)引用档;dtor 对结构登记。
 消费点 = 0x007383a4 区段发送 handler({targets,text} → new TerminalSender →
 connect finished/progress → 页签 king::start 图标 + TabTime/TabTargetTitle)。
+
+### 批 516:Tmux 信号面 + ctor 前段(src/Sessions/Core/)
+
+队列「11/18288B」= moc 三件套 + 分发体(1695B,12 case 全信号)+ dtor 对
+(6261+23B,95% 内联)+ 消偿 helper 族(h7fb0e6 9607B 等)。
+`Tmux.{h,cpp}`(0x250B):12 信号真名落地(errorOccurred/outputCached/
+paneCwdChanged/paneInited/screenCaptured/screenResized/screenZoomed/
+sessionsChanged/termAdded/termsRemoved/windowsChanged/windowsRemoved);
+ctor FUN_0087842e(2971B)前段真身(0x0087842e..0x00878600:+0x28=1、
++0x2c=-1、双 FUN_0087dd5c 容器、+0x100=8、0x40+0x200 屏幕缓冲),
+余段引用档;dtor 对结构登记。
 
 ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
