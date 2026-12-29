@@ -94,7 +94,7 @@ public:
     void setPaneTabText(QWidget *pane, const QString &text);      // FUN_008b9bc6
     QIcon paneTabIcon(QWidget *pane) const;                       // FUN_008b9c18
     QString paneTabText(QWidget *pane, bool withMnemonics) const; // FUN_008b9c5c
-    bool closePane(QWidget *pane, bool flag);                     // FUN_008bbe50(cited 763B)
+    bool closePane(QWidget *pane, bool flag);                     // FUN_008bbe50(批519 真身;S2 recent 写腿 cited)
     bool activatePane(QWidget *pane);                             // FUN_008bdd52(尾 jmp 返 bool)
 
     // FUN_008b9890(149B,0027.c:76790)第 index 页:TabGroup(+0x38)

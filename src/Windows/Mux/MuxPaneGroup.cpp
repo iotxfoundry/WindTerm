@@ -4,6 +4,7 @@
 #include <QColorDialog>
 #include <QDataStream>
 
+#include "Editor/Engine/FindEngineLegs.h"
 #include "Windows/Kit/KitWindowAssemblyFace.h"
 #include "Windows/Kit/KitWindowFace.h"
 
@@ -787,16 +788,58 @@ QString MuxPaneGroup::paneTabText(QWidget *pane, bool withMnemonics) const
 }
 
 // === closePane(QWidget*,bool) ===
-// FUN_008bbe50(0028.c:354,763B > 500B)→ 引用档。下行未开:KitView_vt8
-//   (canClose 面)/ FUN_008c67cc / FUN_0089e8c8("::" 前缀腿)/
-//   FUN_008a580a + FUN_008af500(会话 "recent" 写)/ 0x0091b2a4/b376/b2ce
-//   三信号(FUN_008a067e 装配)均未落 → cited;KitView::close
-//   (0x008c5c16)消费。
+// 转写 FUN_008bbe50(0028.c:354,763B,语料全读;批519 真身化):
+// S0 门:pane==0 → 返 0;KitView_vt8(pane,flag)(0x008c4fd4,25B asm
+//   全读:+0x08 位非0 → 真;flag≠0 → 真;否则 vt+0xa8 槽 = 0x008c4ec4
+//   `xor eax,eax;ret` 恒假)= m_b8||flag。pane 本仓 QWidget* 承接,
+//   KitView +0x08 位未入面 → 门腿 cited(ctor 0x008c51e8 写 1 → 放行;
+//   KitView::close 组外分支同门已按语料落 m_b8||flag 形)。
+// S1:idx = indexOfPane(pane)(FUN_008b99f6 真身)。
+// S2 recent 写腿(cited,config/会话类未落):FUN_008c67cc(pane)==0
+//   (008c59f6 = +0x20/+0x28 config 强引用对拷 + FUN_00a85f50 表取,
+//   容器 end-begin > 1 判)→ url = KitView::url(0x008c5578);
+//   !url.startsWith("::")(FUN_0089e8c8,22B,DAT_00d99dd1="::" od 实读,
+//   内页不入 recent,同 sessionTitleBlob "::" 相)→ session = pane
+//   vt+0x70(vt12,0x00bec350 纯虚,具体视图未落)非空 →
+//   recent = FUN_008a580a(session,"recent",-1)(12B 尾转
+//   FUN_008af846(session+0x98))→ map{"tab":idx,"data":KitView_vt9(pane)}
+//   (DAT_00c8977d="data" od 实读)→ FUN_008af500(recent,url,map)
+//   (767B >500B 引用档)写会话 recent。
+// S3:kitwin = widget_findAncestorPane(this)(0x008b9ccc,79B,父链上溯
+//   cast 0x011ab390;本仓 kitWindowAncestor 同相)— 空 → 返门结果;
+//   viewVar = engineViewVariant(pane)(FUN_008a067e,FindEngineLegs 批519);
+//   QWidget 卫腿(dynamic_cast + ExternalRefCountData::getAndRef
+//   @008bbef6-9x,尾减计 @008bc13x;Qt 私有面)cited →
+//   kitWindowEmitViewClosing(FUN_0091b2a4,信号6 viewClosing)→
+//   FUN_005ab2cc(m_f38,idx,1)(0018.c:25074,73B:widget(idx) 非空 →
+//   close 假直返(仅弃 removeWidget)/ 真 deleteLater → removeWidget)→
+//   kitWindowEmitViewRemoved(FUN_0091b376,信号11 viewRemoved;第二参 =
+//   engineGroupVariant(this),FUN_0089e148 KitGroup smeta 0x11ab360 包装)→
+//   kitWindowEmitViewClosed(FUN_0091b2ce,信号7 viewClosed)→ 返门结果。
 bool MuxPaneGroup::closePane(QWidget *pane, bool flag)
 {
-	Q_UNUSED(pane);
-	Q_UNUSED(flag);
-	return false; // FUN_008bbe50 — cited(体置空;真返 = KitView_vt8 结果)
+	Q_UNUSED(flag); // flag 语料消费 = KitView_vt8 门(见 S0;cited)
+	if (pane == nullptr)
+		return false; // 语料门(pane==0 → 返 0)
+	bool gate = true; // KitView_vt8 承载 — cited(m_b8 ctor 写 1 → 放行)
+	const int index = indexOfPane(pane); // FUN_008b99f6 @008bbe7x
+	// S2 recent 写腿 — cited 体置空(FUN_008c67cc/FUN_0089e8c8/vt12/
+	//   FUN_008a580a/FUN_008af500;config/会话类未落,铁律 3)
+	KitWindowFace *kitwin = kitWindowAncestor(this); // 0x008b9ccc 同相
+	if (kitwin == nullptr)
+		return gate; // 语料返 vt8 结果(uVar3)
+	const QVariant viewVar = engineViewVariant(pane); // FUN_008a067e
+	// ExternalRefCountData::getAndRef 卫腿 — cited(008bbef6-9x;
+	//   尾减计归零删 @008bc13x)
+	kitWindowEmitViewClosing(kitwin, viewVar);        // 0091b2a4 信号6
+	if (QWidget *page = m_f38->stackWidgetAt(index)) { // FUN_005ab2cc(param_3=1)
+		if (page->close())                             // close 假直返 @0018:25098 区
+			page->deleteLater();
+		m_f38->stack()->removeWidget(page);            // 0018.c:25098-104
+	}
+	kitWindowEmitViewRemoved(kitwin, viewVar, engineGroupVariant(this)); // 0091b376 信号11
+	kitWindowEmitViewClosed(kitwin, viewVar);         // 0091b2ce 信号7
+	return gate;                                      // uVar3 = vt8 结果
 }
 
 // === activatePane(QWidget*) ===

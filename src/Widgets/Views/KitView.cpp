@@ -4,8 +4,10 @@
 // canClose 0x008c54e6 / setTabIcon 0x008c5e24 / setTabText 0x008c5e56 /
 // tabIcon 0x008c5e88 / tabText 0x008c5ecc / attachConfig 0x008c5afa /
 // 组上溯 0x008c52fa / 引擎上溯 0x008c5438 / configValue 0x008c54a4 /
-// configSet 0x008c5734 —— 均真身(下行组/引擎腿引用档)
+// configSet 0x008c5734 —— 均真身(组腿批517 / 引擎腿批519 落码)
 #include "Widgets/Views/KitView.h"
+#include "Editor/Engine/FindEngineLegs.h"
+#include "Windows/Kit/KitWindowFace.h"
 #include "Windows/Mux/MuxPaneGroup.h"
 
 // 0x008c52fa(108B)真身:KitView 子对象 → QWidget 后沿 QObject::parent()
@@ -22,14 +24,16 @@ static QObject *kitGroupOf(const KitView *kv)
 	return nullptr;
 }
 
-// 0x008c5438(108B)真身:同一上溯,目标 = 0x011ab390(TextView.h 记为
-// find-engine 属主;类未定名 → 命中腿引用档,只保留游走序)。
+// 0x008c5438(108B)真身:同一上溯,目标 = 0x011ab390 = KitWindow
+// (批519 定名:RTTI "9KitWindow" od 实读;KitWindowFace 承接,
+// dynamic_cast 面同 showConfigMenu 组上溯相)。
 static QObject *kitEngineOf(const KitView *kv)
 {
 	QWidget *w = dynamic_cast<QWidget *>(const_cast<KitView *>(kv));
 	QObject *o = w;
 	while (o != nullptr) {
-		// qobject_cast 到 0x011ab390 —— 类未落,cited
+		if (dynamic_cast<KitWindowFace *>(o) != nullptr) // 0x011ab390 @008c5438
+			return o;
 		o = o->parent();
 	}
 	return nullptr;
@@ -89,13 +93,28 @@ bool KitView::close(bool flag) // 0x008c5c16(299B)真身
 {
 	QObject *g = kitGroupOf(this);
 	if (g != nullptr) {
-		// FUN_008bbe50(g, this, flag) → MuxPaneGroup::closePane(批517;体仍引用档 763B)
+		// FUN_008bbe50(g, this, flag) → MuxPaneGroup::closePane(批519 真身)
 		return qobject_cast<MuxPaneGroup *>(g)->closePane(this, flag);
 	}
-	if (canClose() && (g = kitEngineOf(this)) != nullptr) {
-		// 引擎链(0x0091b2a4/0x0091b376/0x0091b2ce 三信号,fun_008a067e
-		// 装配 QVariant)未落,引用档;末步 QWidget::close() 结果为返回值
-		return dynamic_cast<QWidget *>(const_cast<KitView *>(this))->close(); // cited
+	// KitView_vt8 门(0x008c4fd4,25B asm 全读):m_b8(+0x08)非0 → 真;
+	//   flag≠0 → 真;否则 vt+0xa8 槽 = 0x008c4ec4 `xor eax,eax;ret` 恒假。
+	//   勘正(批519):旧 canClose() 门与语料极性不符,按语料改 m_b8||flag。
+	if (m_b8 == 0 && flag == false)
+		return false;
+	QObject *e = kitEngineOf(this); // FUN_008c5438(vt8 真后才走)
+	if (e != nullptr) {
+		// 引擎链(批519 真身,FindEngineLegs):装配 QVariant →
+		//   viewClosing(0091b2a4)→ QWidget::close(返回值承载 @008c5cbf)→
+		//   viewRemoved(0091b376,第二参 = 空 QVariant 语料直写
+		//   {0,0x80000000} @008c5cee-40,QVariant() 承载)→
+		//   viewClosed(0091b2ce)→ 返 QWidget::close 结果。
+		const QVariant view = engineViewVariant(this); // FUN_008a067e
+		kitWindowEmitViewClosing(e, view); // 0091b2a4 信号6
+		const bool closed =
+		    dynamic_cast<QWidget *>(const_cast<KitView *>(this))->close(); // @008c5cbf
+		kitWindowEmitViewRemoved(e, view, QVariant()); // 0091b376 信号11
+		kitWindowEmitViewClosed(e, view);              // 0091b2ce 信号7
+		return closed;
 	}
 	return false;
 }

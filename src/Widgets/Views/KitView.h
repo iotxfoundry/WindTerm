@@ -16,13 +16,16 @@
 // tabIcon 0x008c5e88(67B)/ tabText 0x008c5ecc(74B)/ attachConfig 0x008c5afa(270B)
 // —— 以上真身(下行组/引擎腿引用档);
 // 组上溯 0x008c52fa(108B,目标 0x011ab130 = MuxPaneGroup)/
-// 引擎上溯 0x008c5438(108B,目标 0x011ab390,TextView.h 记为 find-engine 属主)真身;
+// 引擎上溯 0x008c5438(108B,目标 0x011ab390 = KitWindow —— 批519 定名
+// RTTI "9KitWindow" od 实读;TextView.h 记为 find-engine 属主)真身;
 // 配置取值 FUN_008c54a4(58B)真身(键串实读:"Loaded"/"Url"@0x00cb6fcc/"State");
 // 状态写 FUN_008c5734(12B,variantmap_set(*(this+0x20),…))真身。
 //
 // 下行已落(批517 组腿真身化,MuxPaneGroup):0x008b9b98/0x008b9bc6/0x008b9c18/
-// 0x008b9c5c/0x008bdd52 已接线;0x008bbe50(closePane)体仍引用档;
-// 引擎腿 0x008a067e/0x0091b2a4/0x0091b376/0x0091b2ce 仍引用档。
+// 0x008b9c5c/0x008bdd52 已接线;closePane 0x008bbe50 真身化(批519;
+// S2 recent 写腿 cited);引擎腿 0x008a067e/0x0091b2a4/0x0091b376/
+// 0x0091b2ce 落 Editor/Engine/FindEngineLegs.{h,cpp}(批519;发射体 cited
+// —— KitWindowFace 无 Q_OBJECT,签名/信号索引 6/7/11 已钉死)。
 class KitView {
 public:
 	KitView();
