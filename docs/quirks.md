@@ -200,3 +200,34 @@
 - 另:cast `011925c8` 的空腿(`008bdcfa`)与正常腿汇合同一
   `setFocus` 调用 —— 死腿,语料无空检(currentView 已 cast 过,不可达)。
 - **不修**:原样转写(src/Windows/Mux/MuxPaneGroup.cpp focusPaneAfterSwitch)。
+## #43 TerminalSender::run 对无监听者仍补发一次 progress(2026-12-29)
+
+- 出处 `0x007b8c48`(4210B,`TerminalSender_vt12`)。
+  主循环每拍查 `isSignalConnected(写信号 QMetaMethod)`(007b9105 lea
+  DAT_011c1f10 / 007b9249 lea DAT_011c1ef0);无监听时**先补发一次**
+  `progress(target, maximum, maximum, 已完轮数)`(007b911c–007b9134)
+  **再 return**。对无连接者发射是空操作,纯流程形状,原样保留。
+
+## #44 发送间隔 "interval" 双量纲(2026-12-29)
+
+- 出处同上(007b9298 区)。同一个 `m_params["interval"]`:
+  `unit==1`(行)按**秒**解释 —— msleep(100)、余量每次 -0.1;
+  其余(字/字节)按**毫秒**解释 —— msleep(20)、余量每次 -20.0。
+- 发送时机判据是 `remaining == interval`(窗口首拍),interval=0 时每拍
+  都判真 ⇒ 以 20ms/100ms 节拍连发。
+- **不修**:UI 侧行模式传秒、字符模式传毫秒是原版约定。
+
+## #45 TerminalSender 发送循环的除零与哨兵(2026-12-29)
+
+- 出处同上。① count==0 → `repeats=0x7fffffff` 无限轮,但
+  `total = count×perRepeat = 0`,进度 maximum 报 0;负 count → 整段不跑。
+- ② 空文本/空行表/空 hex 时 `perRepeat==0`,进度 count 参数
+  `旧sent/perRepeat` 走 `idivl` ⇒ **除零 SIGFPE**(007b905e 区),原样保留。
+- ③ qstring_unescape(0x007b8726):`"\0"` 替换为 **NUL 字符**(非删除);
+  `\u`/`\x` 解析值 **== 0xFFFD 时原样跳过**(007b899c 哨兵);未知转义、
+  尾随单反斜杠、`\c-`/`\m-` 截尾均原样保留。
+- ④ `m_params["text"]` 键下存的是 **TextEdit\*(目标视图指针)**而非文本
+  (handler 0x00738346 区 puts QObject 指针;progress #0 参即它)—— 键名
+  与内容不符,消费时按 `value<TextEdit*>()` 取。文本本体走 setter 写
+  +0x10/+0x18/+0x20。
+- **不修**:全部为原版行为,记档供对表。
