@@ -252,7 +252,7 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 > | 3 | ~~`SftpTransfer`~~ | 11/1059B | 已闭合(前批 SftpTransferFace,队列陈旧) |
 > | 4 | ~~`SshAuthOperator`~~ | 8/1026B | **已落批 511**(真身化升级;兄弟算子谓词 3 条未落) |
 > | 5 | `SftpFileSystemItem` / `LocalFileSystemItem` | 2/1217B、5/1252B | 与已落的 FileSystemItem 同族 |
-> | 6 | `GrepViewConfig` / `TerminalViewConfig` | 4/11680B、2/6005B | 配置面,函数巨大,需分面 |
+> | 6 | ~~`TerminalViewConfig`~~ | 2/6005B | **勘正:两条实为 SharedConfig dtor 对**(名不副实,已登记批 512);GrepViewConfig 壳已落批 510,巨型体余量见其条目 |
 > | 7 | `MediaCenter` / `ExpectTask` / `TerminalSender` | 6/14499B、5/15741B、7/16722B | **大件**:单函数 6-8KB,需按面拆 |
 > | 8 | `Tmux` | 11/18288B | 最大单类,留最后 |
 >
@@ -339,6 +339,15 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
   → connectImpl(timeout→FUN_0086ad30,type=0)。
 - 同族兄弟算子谓词(未落,7/18/6B):0x0086a93e(==-2)/ 0x0086a946
   (==-1‖==-0x7f)/ 0x0086a958(==0)。
+
+### 批 512:SharedConfig dtor 对登记(名不副实勘正)
+
+`src/Editor/Config/SharedConfigDtorPair.cpp`:语料 TerminalViewConfig_metaObject
+(FUN_00838f2e,2996B)/ TerminalViewConfig_qt_metacast(FUN_00839ae2,3009B)
+**实为 SharedConfig(0x18B)dtor 对** —— 两体开头 vtable 换写
+PTR_SharedConfig_qt_metacall_011851b8,deleting 尾 operator_delete(_,0x18)。
+与 FUN_005e8f14(50B)同体异 TU(helper vs 内联展开);6KB = QMap QVariant
+树析构内联,按铁律 6 只登记结构(CTerminalConfigDtor.cpp 判例)。
 
 ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
