@@ -208,8 +208,10 @@ QString sessionLabelOrTarget(const QVariantMap &session, bool mask);
 //   @17278    param_1[6] byte!=0 → return 0(BYTE 旗标卫,pane 状态位;
 //             本面经 flags 承载 — KitWindow 槽位未建模,cited 同批 150)
 //   @008d2fe5 payload 空 → 0;startTransaction + >> version(int)
-//   @008d35b9 version < 0xb9e7e615 → FUN_008ce8f6(1347B — cited 旧
-//             格式腿,不可达于现行写侧)
+//   @008d35b9 version < 0xb9e7e615 → FUN_008ce8f6(1347B)旧格式腿 —
+//             真身 kitStartupSessionsLegacyRead(批 519 升级,读游全落:
+//             段一三槽页+ss/段二 bool→+0x70/段三三槽 ss/段四组循环;
+//             帧序与尾部差异见 .cpp 块注;调用面不可达于现行写侧同相)
 //   @008d302f >> QByteArray(splitter 布局段)→ 子流:逐 splitter 页
 //             (QList 遍历 FUN_00856880 detach 面)>>(int 页数)→ 逐页
 //             hide/setParent + qt_qFindChildren 清理(cited

@@ -683,6 +683,125 @@ QString kitScopedConfigValue(const QString &panelObjectName,
 	return CTerminalConfig::instance()->value(k, defaultValue).toString(); // @008cbbf5-05
 }
 
+// === kitStartupSessionsLegacyRead — FUN_008ce8f6(1347B,0028.c:14741)
+// 旧格式(< 0xb9e7e615)恢复腿真身(读游全落,批 519)。语料 = 自开流
+// 重读全 payload(非续读)。帧序 = 单连续流,**无现行格式 blobA/B/C
+// 段界 QByteArray**;现行格式差异逐点见尾注。
+//   段一 @008ce967:三槽 [+0x38,+0x40,+0x50](FUN_008d7840 组表 →
+//     FUN_00856880 detach)逐 splitter:>>int 页数(@008ce9ec 区,jle
+//     门 @008cea05)→ 逐页 >>BA @008cea1a → pane+0x50->isAncestorOf(sp)
+//     @008cea26 → 89d860 建 dock @008cea31 → 8b881c(dock,BA)@008cea3f
+//     → QSplitter::addWidget @008cea4a(asm 8cea1f-4a 全核;与现行
+//     kitDockRestorePage = 008d3234-60 同型)→ 尾 >>BA @008cea8b →
+//     restoreState @008cea96。差异:**无逆序页清理腿**(现行格式
+//     @008d30fa-31d2 hide/setParent/deleteLater 三段)。
+//   段二 @008ceac1:>>bool → `mov %al,0x70(%r13)` @008ceacb 直写
+//     pane+0x70(= 现行 blobB 首字节位)。
+//   段三 @008ceacf-eb:三槽 [+0x68,+0x58,+0x60](FUN_008d7840
+//     @008ceb0f)逐 splitter >>BA @008ceb5f → restoreState @008ceb6a
+//     (ss-only;与现行 kitSplittersStatesRestore 帧同构 = bool+三 ss)。
+//   段四 @008cebb6 起:FUN_008d7604(&表,pane+0x48)表前置(asm
+//     8ceb9b-b6;47B cited)→ 组循环(atEnd 门 @008ced8d 在**组尾**
+//     — 逐组一轮,je 回组头 @008ced97):
+//       >>int group @008cec09 >>int count @008cec11 >>BA 组状态
+//       @008cec2b(非组名语义 — 组尾 restoreState 消费实证);
+//       逐项 >>char kind @008cecb7(cmpb $2 @008cecc4):
+//         kind==2 → >>BA title @008cece2 → pg = FUN_0089f516(pane,
+//           pane+0x31)@008cecef(2234B MuxPaneGroup 工厂:双枚举配置
+//           +ctor+四 connectImpl — cited)→ 表[group]->addWidget(pg)
+//           @008ced26 → s_RenamedTitle_8bb3e6(pg,0xb9e7e614,title,
+//           &seen)@008ced3b(**魔数 asm 8ced33 mov $0xb9e7e614 实读**
+//           — < 0xb9e7e615 → parseSessionRestoreBlob 无色/无名腿;
+//           seen = QMap local_90 @8ceb87 → FUN_008d6340 清 @008cedb0,
+//           QSet 承接 = restoreSessions 同判);
+//         kind!=2 → movb $1 强制 @008cec40 → new QSplitter(0x30)
+//           @008cec4a → 表[group]->addWidget(新)@008cec98(asm
+//           8cec8b-98 rdi=表[group] rsi=新)+ FUN_008d75b4(&表,新)
+//           @008ceca5(表 append)— 宿主 +0x48 表槽未建模 cited;
+//       组尾 @008ced55-88:表[group]->restoreState(组状态)**无条件**
+//       (@008ced80)— **旧格式尾部差异点**:现行格式 @008d3801 =
+//       "LastSessions" 名比对门 + setChildrenCollapsible(0),旧格式
+//       两腿皆无。
+//   尾:return atEnd(@008ced95-9d;唯一出口 = atEnd 真)。
+static bool kitStartupSessionsLegacyRead(KitWindowFace *kit,
+                                         const QByteArray &payload)
+{
+	if (payload.isEmpty())
+		return false; // *(int *)(*(long *)param_2 + 4) == 0 → 0 @008ce8f6
+	QDataStream in(payload); // @008ce8f6(自开流)
+	if (kit == nullptr) {
+		// 宿主 +0x38/+0x48/+0x50 槽族 KitWindow 域;face 未承接腿 cited。
+		// 现行写侧恒 ≥ 0xb9e7e615(0x76076f MOV esi 实读)→ 本腿调用
+		// 面不可达,返 0 同相(批 150 判例)。
+		return false;
+	}
+	QSplitter *slotsA[3] = {kit->m_split0x38, kit->m_split0x40,
+	                        kit->m_split0x50}; // FUN_008d7840 @008ce967
+	for (QSplitter *sp : slotsA) { // 逐 splitter(8d7840 全含槽,null 跳
+	                               //   = kitSplittersRestore 批 218 承接判)
+		if (sp == nullptr)
+			continue;
+		int pageCount = 0;
+		in >> pageCount; // @008ce9ec 区(int 页数头,jle 门 @008cea05)
+		for (int i = 0; i < pageCount; ++i) {
+			QByteArray pageBlob;
+			in >> pageBlob; // @008cea1a
+			// 页建腿真身接线(008cea1f-4a):isAncestorOf+89d860+8b881c
+			//   +addWidget = kitDockRestorePage 现役面;旧格式无逆序清理。
+			kitDockRestorePage(kit, sp, pageBlob);
+		}
+		QByteArray ss;
+		in >> ss;             // @008cea8b
+		sp->restoreState(ss); // @008cea96(几何面真库委托)
+	}
+	bool flag = false;
+	in >> flag;                     // @008ceac1(rs char)
+	kit->m_flag0x70 = flag ? 1 : 0; // mov %al,0x70(%r13) @008ceacb
+	QSplitter *slotsB[3] = {kit->m_split0x68, kit->m_split0x58,
+	                        kit->m_split0x60}; // FUN_008d7840 @008ceb0f
+	for (QSplitter *sp : slotsB) { // 逐 splitter ss-only @008ceb49-6a
+		QByteArray ss;
+		in >> ss; // @008ceb5f
+		if (sp != nullptr)
+			sp->restoreState(ss); // @008ceb6a
+	}
+	// 段四 组循环 — 表/组工厂消费 cited(pane+0x48 表槽与 89f516
+	//   2234B 工厂未建模;读游真身逐字段推进同相)。
+	QSet<QString> seen; // QMap local_90 承接(8ceb87 shared_null 初始化)
+	do { // 组循环 do-while:组尾 atEnd 门 @008ced8d-97(je 回组头 8cebfc)
+		int group = 0, count = 0;
+		in >> group >> count; // 0x60/0x64 槽 @008cec09-16
+		(void)group;          // 表[group] 索引 — 消费 cited(+0x48 表槽)
+		QByteArray state;
+		in >> state; // 组状态 BA @008cec2b(0x88 槽;组尾 restoreState
+		             //   消费实证 — 非组名语义)
+		if (count > 0) {
+			for (int i = 0; i < count; ++i) {
+				char kind = 0;
+				in >> kind; // 0x5f 槽 @008cecb7
+				if (kind == '\x02') { // 命名页腿 @008ceccf
+					QByteArray title;
+					in >> title; // @008cece2
+					// pg = FUN_0089f516(pane,pane+0x31)@008cecef →
+					//   表[group]->addWidget(pg)@008ced26 →
+					//   s_RenamedTitle_8bb3e6(pg,0xb9e7e614,title,&seen)
+					//   @008ced3b(esi asm 8ced33 实读)— 组对象由 cited
+					//   工厂产出,消费 face(restoreSessions 真身)不接
+					//   (铁律 6 不发明)。
+				} else { // kind!=2 → 强制 1 分裂腿 @008cec40-4a
+					// new QSplitter(0x30)@008cec4a → 表[group]->addWidget
+					//   @008cec98 + FUN_008d75b4(&表,新)@008ceca5 —
+					//   +0x48 表槽 cited。
+				}
+			}
+		}
+		// 组尾 @008ced55-88:表[group]->restoreState(组状态)无条件
+		//   (@008ced80)— 旧格式无 "LastSessions" 门/无
+		//   setChildrenCollapsible;+0x48 表槽未建模 cited。
+	} while (!in.atEnd()); // @008ced8d-97
+	return true; // atEnd 出口 @008ced95-9d(return al)
+}
+
 // === kitStartupSessions — s_kit_startupSessions_8d2f7e(3122B,
 // 0028.c:17278)分发腿(flags&1 会话分发面真身;splitter/tabbar/窗条
 // 深腿 cited — 清单见头注)===
@@ -698,9 +817,12 @@ bool kitStartupSessions(QObject *panel, const QByteArray &payload,
 	//   008d3c2d 汇编桩 → 同相:读失败 payload 不动,return 0)。
 	quint32 version = 0;
 	in >> version; // local_10c @008d2ff9
-	if (version < 0xb9e7e615u)
-		return false; // FUN_008ce8f6(1347B)旧格式腿 cited(>500B;
-		              //   现行写侧恒 ≥ 0xb9e7e615 — 调用面不可达同相)
+	if (version < 0xb9e7e615u) {
+		// @008d35b9 门 → FUN_008ce8f6(1347B)旧格式腿 — 真身(批 519
+		//   升级;语料自开流重读全 payload,非续读 @008ce8f6)。
+		return kitStartupSessionsLegacyRead(
+		    dynamic_cast<KitWindowFace *>(panel), payload);
+	}
 	QByteArray splitterBlob;
 	in >> splitterBlob; // local_c0 @008d302f
 	// splitter 布局段子流(@008d304b-3317)— 批 158 升真身(消费面:
@@ -837,14 +959,17 @@ bool kitStartupSessions(QObject *panel, const QByteArray &payload,
 							}
 							// QSplitter::addWidget(param_1[9])@008d39a6 —
 							//   pane+9 复挂腿 cited(SplitterGroup 域)
-						}
-					} else if (kind == '\x01') { // @008d3793 kind==1 腿
-						// new QSplitter(0x30)+表 append+addWidget —
-						//   分裂腿 @008d38ae-909 cited(SplitterGroup 域)
-					} else { // 其他 kind @008d38a9 前置
-						// 表[i] widget addWidget + s_RenamedTitle_8bb3e6
-						//   (1693B)重命名腿 — cited(>500B;Pane/TabBar
-						//   深域;@008d3955-69 实参序 pane,kind,name,map)
+					}
+					// else 子案(groupName=="LastSessions")勘正 @008d3918-969:
+					//   89f516 建组(2234B cited)+ 表[group] addWidget +
+					//   s_RenamedTitle_8bb3e6(pg,帧版本 local_10c,name,map)
+					//   — 非 "其他 kind" 腿(原注释误置)
+					} else { // kind!=2 → movb $1 强制分裂腿 @008d38a9(asm 全核;
+						//   语料无第三 kind 分支 — 原 "其他 kind → s_RenamedTitle"
+						//   误置;真身同构见 kitStartupSessionsLegacyRead 段四)
+						// new QSplitter(0x30)@008d38ae → 表[group]->addWidget
+						//   @008d38f6(asm rdi=表[group] rsi=新)+ FUN_008d75b4(&表,新)
+						//   @008d3905 — cited(SplitterGroup 域,+0x48 表槽)
 					}
 				}
 			}
