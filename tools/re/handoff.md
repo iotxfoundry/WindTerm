@@ -242,7 +242,11 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 
 > 2026-11-16 起走「整类推」:一个类 ctor→字段→接线→槽→dtor 一次落地,
 > 收口判据 = dtor 出现。当前已整类闭合 21 类(见下方进度表)。
-> 下一条队列(按"能整类闭合"优先,不按体量):
+> **批 509-516(2026-12-29):下表 8 条全部清账**。新队列候选:
+> ① KitView 组/引擎腿(0x008b9xxx/0x008bbxxx/0x008bdd52,归 MuxPaneGroup 面);
+> ② TerminalSender run 0x007b8c48(4210B)分面;③ Tmux ctor 余段
+> (FUN_0087842e 0x00878600 后)与 run;④ 旧队列(批 494)①-⑤ 条;
+> ⑤ 收尾期 pending-attribution 清单。
 >
 >
 > | 序 | 类 | 规模 | 备注 |
