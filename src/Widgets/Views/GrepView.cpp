@@ -72,12 +72,12 @@ QString GrepView::path() // case 7
 	return url(); // KitView_vt15(与 #13 url 同体:map["Url"])
 }
 
-void GrepView::setTabIcon(void *icon) // case 8
+void GrepView::setTabIcon(const QIcon &icon) // case 8
 {
 	KitView::setTabIcon(icon); // FUN_008c5e24
 }
 
-void GrepView::setTabText(void *text) // case 9
+void GrepView::setTabText(const QString &text) // case 9
 {
 	KitView::setTabText(text); // FUN_008c5e56
 }

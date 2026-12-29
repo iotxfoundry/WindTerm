@@ -393,6 +393,26 @@ ctor FUN_0087842e(2971B)前段真身(0x0087842e..0x00878600:+0x28=1、
 +0x2c=-1、双 FUN_0087dd5c 容器、+0x100=8、0x40+0x200 屏幕缓冲),
 余段引用档;dtor 对结构登记。
 
+### 批 517-518:三车道合并 + KitView 接线(2026-12-29)
+
+三车道(worktree 隔离,各一 commit)合并入 dev:
+- 车道 A → 0d64f2d3:MuxPaneGroup 六腿真身(setPaneTabIcon/setPaneTabText/
+  paneTabIcon/paneTabText/activatePane + activatePaneAt/focusPaneAfterSwitch;
+  closePane 0x008bbe50 引用档 763B);勘正:FUN_008bdd52 实返 bool(asm 尾 jmp);
+  quirks #42(dock 内层页空时焦点落空)
+- 车道 C → efd8d2a0:Tmux ctor 全函数真身化(27 条 tmux 控制序列正则逐字转录);
+  12 信号发射器勘正(errorOccurred 1 参/sessionsChanged 2 参/termAdded (int,void*));
+  %exit 反斜杠以 .rodata 裁决;新字段 +0x148..+0x248(容器类型部分待对号)
+- 车道 B → d50bcb8b:TerminalSender::run 0x007b8c48(4210B)分面真身
+  (readParams/nextTextUnit/nextHexUnit/主循环,UTF-16 代理对拼合)+ 
+  qstring_unescape 0x007b8726 真身;勘正:+0x18=QString/+0x20=QList<QString>/
+  +0x34=已连接目标数;信号签名对号 progress(TextEdit*,int,int,int)/
+  writeHex(QByteArray)/writeText(QString);quirks #43-45(无监听补发 progress、
+  interval 双量纲、count==0 无限轮与除零哨兵)
+- 主控批(本条):quirks 撞号重排 #42-45;KitView 五腿接线
+  (activate/setTabIcon/setTabText/tabIcon/tabText → MuxPaneGroup 真身,
+  形参类型由 QTabBar 腿 005ab196/005ab09e 对号 QIcon/QString)
+
 ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
 > - `ActionHandler` 的 metacall 本体 **4022B**(语料名错标成 `ActionHandler_dtor`),

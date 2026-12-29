@@ -20,8 +20,9 @@
 // 配置取值 FUN_008c54a4(58B)真身(键串实读:"Loaded"/"Url"@0x00cb6fcc/"State");
 // 状态写 FUN_008c5734(12B,variantmap_set(*(this+0x20),…))真身。
 //
-// 下行未落(引用档):组腿 0x008b9b98/0x008b9bc6/0x008b9c18/0x008b9c5c/
-// 0x008bbe50/0x008bdd52;引擎腿 0x008a067e/0x0091b2a4/0x0091b376/0x0091b2ce。
+// 下行已落(批517 组腿真身化,MuxPaneGroup):0x008b9b98/0x008b9bc6/0x008b9c18/
+// 0x008b9c5c/0x008bdd52 已接线;0x008bbe50(closePane)体仍引用档;
+// 引擎腿 0x008a067e/0x0091b2a4/0x0091b376/0x0091b2ce 仍引用档。
 class KitView {
 public:
 	KitView();
@@ -35,8 +36,8 @@ public:
 	QString state() const;     // 0x008c5534
 	bool canClose() const;     // vt 槽 0x008c54e6(Url 旗标判定取反;名待对号)
 	bool urlFlag() const;      // 0x008c54e6 本体
-	void setTabIcon(void *icon);   // 0x008c5e24(形参类型待对号)
-	void setTabText(void *text);   // 0x008c5e56(同上)
+	void setTabIcon(const QIcon &icon);   // 0x008c5e24(形参类型:QTabBar 腿 005ab196 强制 QIcon)
+	void setTabText(const QString &text); // 0x008c5e56(同上,005ab09e 强制 QString)
 	QIcon tabIcon() const;     // 0x008c5e88
 	QString tabText() const;   // 0x008c5ecc
 	void attachConfig(void *config); // 0x008c5afa

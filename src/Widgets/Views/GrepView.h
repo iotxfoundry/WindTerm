@@ -40,8 +40,8 @@ public slots:
 	QString groupName();             // #5 → KitView::groupName
 	bool isLoaded();                 // #6 → KitView::isLoaded
 	QString path();                  // #7(KitView_vt15 → map["Url"])
-	void setTabIcon(void *icon);     // #8(形参类型待对号)
-	void setTabText(void *text);     // #9(同上)
+	void setTabIcon(const QIcon &icon);  // #8(类型由 QTabBar 腿 005ab196 对号)
+	void setTabText(const QString &text); // #9(同上)
 	QStringList showMessageBar(void *msg); // #10(引用档;语料返回 QList<QString> 形态)
 	QIcon tabIcon();                 // #11
 	QString tabText();               // #12

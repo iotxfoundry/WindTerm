@@ -79,17 +79,18 @@ bool KitView::activate() // 0x008c5d72(30B)真身
 {
 	QObject *g = kitGroupOf(this);
 	if (g != nullptr) {
-		// FUN_008bdd52(g, this) — 组激活腿未落,引用档
+		// FUN_008bdd52(g, this) → MuxPaneGroup::activatePane(批517 真身;asm 尾 jmp 返 bool)
+		return qobject_cast<MuxPaneGroup *>(g)->activatePane(this);
 	}
-	return false; // cited
+	return false;
 }
 
 bool KitView::close(bool flag) // 0x008c5c16(299B)真身
 {
 	QObject *g = kitGroupOf(this);
 	if (g != nullptr) {
-		// FUN_008bbe50(g, this) — 组关闭腿未落,引用档
-		return false; // cited
+		// FUN_008bbe50(g, this, flag) → MuxPaneGroup::closePane(批517;体仍引用档 763B)
+		return qobject_cast<MuxPaneGroup *>(g)->closePane(this, flag);
 	}
 	if (canClose() && (g = kitEngineOf(this)) != nullptr) {
 		// 引擎链(0x0091b2a4/0x0091b376/0x0091b2ce 三信号,fun_008a067e
@@ -124,39 +125,40 @@ QString KitView::state() const // 0x008c5534(59B)真身
 	return configValue("State").toString();
 }
 
-void KitView::setTabIcon(void *icon) // 0x008c5e24(49B)真身
+void KitView::setTabIcon(const QIcon &icon) // 0x008c5e24(49B)真身
 {
 	QObject *g = kitGroupOf(this);
 	if (g != nullptr) {
-		// FUN_008b9b98(g, this, icon) — 组腿未落,引用档
+		// FUN_008b9b98(g, this, icon) → MuxPaneGroup::setPaneTabIcon(批517 真身)
+		qobject_cast<MuxPaneGroup *>(g)->setPaneTabIcon(this, icon);
 	}
-	Q_UNUSED(icon); // cited
 }
 
-void KitView::setTabText(void *text) // 0x008c5e56(49B)真身
+void KitView::setTabText(const QString &text) // 0x008c5e56(49B)真身
 {
 	QObject *g = kitGroupOf(this);
 	if (g != nullptr) {
-		// FUN_008b9bc6(g, this, text) — 组腿未落,引用档
+		// FUN_008b9bc6(g, this, text) → MuxPaneGroup::setPaneTabText(批517 真身)
+		qobject_cast<MuxPaneGroup *>(g)->setPaneTabText(this, text);
 	}
-	Q_UNUSED(text); // cited
 }
 
 QIcon KitView::tabIcon() const // 0x008c5e88(67B)真身
 {
 	QObject *g = kitGroupOf(this);
 	if (g != nullptr) {
-		// FUN_008b9c18(out, g, this) — 组腿未落,引用档
+		// FUN_008b9c18(g, this) → MuxPaneGroup::paneTabIcon(批517 真身)
+		return qobject_cast<MuxPaneGroup *>(g)->paneTabIcon(this);
 	}
-	return QIcon(); // cited
+	return QIcon();
 }
 
 QString KitView::tabText() const // 0x008c5ecc(74B)真身
 {
 	QObject *g = kitGroupOf(this);
 	if (g != nullptr) {
-		// FUN_008b9c5c(out, g, this, 1) — 组腿未落,引用档
-		return QString(); // cited
+		// FUN_008b9c5c(g, this, 1) → MuxPaneGroup::paneTabText(批517 真身;语料常量 flag=1)
+		return qobject_cast<MuxPaneGroup *>(g)->paneTabText(this, true);
 	}
 	return QString();
 }
