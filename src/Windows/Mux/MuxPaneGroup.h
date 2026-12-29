@@ -1,6 +1,7 @@
 #pragma once
 
 #include <QColor>
+#include <QIcon>
 #include <QSet>
 #include <QWidget>
 
@@ -86,6 +87,16 @@ public:
     int paneCountEx() const;        // 008b9b2a(FUN_005abbda(+0x38))
     int currentPaneIndexEx() const; // 008b9b34(tabbar_currentIndex(+0x38))
 
+    // —— KitView 组下行腿(KitView::setTabIcon/setTabText/tabIcon/tabText/
+    //    close/activate 的组侧真身;pane = 语料 011925c8 KitView 型栈页,
+    //    本仓以 QWidget* 承接,接线归 KitView 批)。
+    void setPaneTabIcon(QWidget *pane, const QIcon &icon);        // FUN_008b9b98
+    void setPaneTabText(QWidget *pane, const QString &text);      // FUN_008b9bc6
+    QIcon paneTabIcon(QWidget *pane) const;                       // FUN_008b9c18
+    QString paneTabText(QWidget *pane, bool withMnemonics) const; // FUN_008b9c5c
+    bool closePane(QWidget *pane, bool flag);                     // FUN_008bbe50(cited 763B)
+    bool activatePane(QWidget *pane);                             // FUN_008bdd52(尾 jmp 返 bool)
+
     // FUN_008b9890(149B,0027.c:76790)第 index 页:TabGroup(+0x38)
     //   stackWidgetAt(i)(FUN_005abbd0)→ cast 011925c8 → MuxPaneView;
     //   011ab930 腿(KitDock → FUN_008da7a8 取内层)cited。
@@ -128,6 +139,8 @@ private:
     void confirmCloseCurrentPane();                      // FUN_008dfa8c(0028:26729;批 106 真身)
     void showConfigMenu();                               // s_MuxPaneGroup_8de2d4(0028:25588;批 133 真身)
     void focusCurrentPane();                             // FUN_008defbc(0028:26100)
+    bool activatePaneAt(int index);                      // FUN_008bdd0e(0028.c:1558)
+    void focusPaneAfterSwitch(int reason);               // FUN_008bdc46(0028.c:1524)
     void onTabBlankRequested();                          // FUN_008df5f8(0028:26480;批 106 真身,tmux 腿 cited)
     void closeCurrentPane(int index);                    // FUN_008dfa76(0028:26716;批 106 真身)
     void renamePane(int index);                          // FUN_008df466(0028:26325;批 106 真身)

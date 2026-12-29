@@ -186,3 +186,17 @@
 - 后果:**任何取"显示名"的地方拿到的串都带尾随 `\t`** ——
   比较、排序、写配置前必须自己剥掉,否则会出"看起来一样但不相等"的 bug。
 - **不修**:这是原版排版技巧,剥掉会改变样式表行为。取用处自行 `trimmed()`。
+
+## #42 组激活换页后,dock 命中且内层页空时不回退焦点(2026-12-29)
+
+- 出处 `0x008bdc46`(199B,组激活焦点收敛,`0x008bdd0e` 以 reason=3 调)。
+  序:`this->setFocus(reason)` → `view = 0x008bca9e(this,1)`(当前视图)→
+  cast `011925c8`(KitView 型栈页)→ parent 链找 `011ab930`(dock):
+  - dock **未命中** → `setFocus(view, reason)`(正常回退);
+  - dock **命中** → `FUN_008d9764(dock)`(内层页);**内层空 → 直接返回,
+    不再 setFocus 任何对象**(焦点落空);内层非空才 `setFocus(内层, reason)`。
+- 后果:换页后若 dock 内层页取不到(如空 dock),本次激活**没有任何
+  widget 获得焦点**(组自身早前已 setFocus 过,焦点实际留在组上)。
+- 另:cast `011925c8` 的空腿(`008bdcfa`)与正常腿汇合同一
+  `setFocus` 调用 —— 死腿,语料无空检(currentView 已 cast 过,不可达)。
+- **不修**:原样转写(src/Windows/Mux/MuxPaneGroup.cpp focusPaneAfterSwitch)。

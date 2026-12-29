@@ -739,3 +739,120 @@ void MuxPaneGroup::restoreSessions(const QByteArray &blob, quint32 magic,
 		//   (开户体 = Workspace::kitStartupOpenSession 现役面)
 	}
 }
+
+// === setPaneTabIcon(QWidget*,QIcon) ===
+// 转写 FUN_008b9b98(0027.c:77040,36B,asm 008b9b98-008b9bbc 全读):
+//   i = FUN_008b99f6(this, pane)(rdi=组 rsi=页,= indexOfPane)
+//   @008b9ba4 → 尾 jmp FUN_008b9b8e(this,i,icon)@008b9bb7 →
+//   FUN_005ab196(*(this+0x38))(0018:24970,9B)= QTabBar::setTabIcon
+//   (*(TabGroup+0x58), i, icon)。
+void MuxPaneGroup::setPaneTabIcon(QWidget *pane, const QIcon &icon)
+{
+	const int index = indexOfPane(pane);        // FUN_008b99f6 @008b9ba4
+	m_f38->tabBar()->setTabIcon(index, icon);   // 008b9b8e → 005ab196 @008b9bb7
+}
+
+// === setPaneTabText(QWidget*,QString) ===
+// 转写 FUN_008b9bc6(0027.c:77063,36B,asm 008b9bc6-008b9bea 全读):
+//   i = indexOfPane(pane)@008b9bd2 → 尾 jmp FUN_008b9bbc(this,i,text)
+//   @008b9be5 → FUN_005ab09e(*(this+0x38))(0018:24913)= setTabText 面
+//   (本仓 TabGroup::setTabTitle 同面,见 TabGroup.h:244)。
+void MuxPaneGroup::setPaneTabText(QWidget *pane, const QString &text)
+{
+	const int index = indexOfPane(pane);        // FUN_008b99f6 @008b9bd2
+	m_f38->setTabTitle(index, text);            // 008b9bbc → 005ab09e @008b9be5
+}
+
+// === paneTabIcon(QWidget*) ===
+// 转写 FUN_008b9c18(0027.c:77106,46B,asm 008b9c18-008b9c46 全读;sret):
+//   i = indexOfPane(pane)(rdi=out rsi=组 rdx=页折叠)@008b9c2a →
+//   FUN_008b9c06(out,this,i)@008b9c37 → FUN_005ab1a0(0018:24980,18B)
+//   = QTabBar::tabIcon(*(TabGroup+0x58), i)。
+QIcon MuxPaneGroup::paneTabIcon(QWidget *pane) const
+{
+	const int index = indexOfPane(pane);        // @008b9c2a
+	return m_f38->tabBar()->tabIcon(index);     // 008b9c06 → 005ab1a0 @008b9c37
+}
+
+// === paneTabText(QWidget*,bool) ===
+// 转写 FUN_008b9c5c(0027.c:77129,47B,asm 008b9c5c-008b9c8b 全读;sret):
+//   i = indexOfPane(pane)@008b9c6e(flag 折叠进 ebx)→
+//   FUN_008b9c46(out,this,i,flag)@008b9c7e → FUN_005ab180(0018:24960,21B)
+//   = FUN_005a6fbe(*(TabGroup+0x58), i, flag)= 节点标题读面
+//   (TabBar::nodeTitleAt 真身,TabGroup.h:57)。
+QString MuxPaneGroup::paneTabText(QWidget *pane, bool withMnemonics) const
+{
+	const int index = indexOfPane(pane);        // @008b9c6e
+	return m_f38->tabBar()->nodeTitleAt(index, withMnemonics); // 008b9c46 → 005ab180 @008b9c7e
+}
+
+// === closePane(QWidget*,bool) ===
+// FUN_008bbe50(0028.c:354,763B > 500B)→ 引用档。下行未开:KitView_vt8
+//   (canClose 面)/ FUN_008c67cc / FUN_0089e8c8("::" 前缀腿)/
+//   FUN_008a580a + FUN_008af500(会话 "recent" 写)/ 0x0091b2a4/b376/b2ce
+//   三信号(FUN_008a067e 装配)均未落 → cited;KitView::close
+//   (0x008c5c16)消费。
+bool MuxPaneGroup::closePane(QWidget *pane, bool flag)
+{
+	Q_UNUSED(pane);
+	Q_UNUSED(flag);
+	return false; // FUN_008bbe50 — cited(体置空;真返 = KitView_vt8 结果)
+}
+
+// === activatePane(QWidget*) ===
+// 转写 FUN_008bdd52(0028.c:1577,20B,asm 008bdd52-008bdd66 全读):
+//   i = FUN_008b99f6(this, pane)(rsi=页折叠直传)@008bdd56 →
+//   尾 jmp FUN_008bdd0e(this,i)@008bdd61。
+//   勘正:Ghidra 标 void,尾 jmp 直传 008bdd0e 返回值,实返 bool。
+bool MuxPaneGroup::activatePane(QWidget *pane)
+{
+	return activatePaneAt(indexOfPane(pane)); // @008bdd56/bdd61
+}
+
+// === activatePaneAt(int) ===
+// 转写 FUN_008bdd0e(0028.c:1558,67B):
+//   i < 0 → false;i < FUN_008b9b2a()(页数)→ FUN_005ab5d4(*(this+0x38),i)
+//   (= TabBar::setCurrentIndex 面,同 KitWindowAssemblyFace.cpp:407)→
+//   FUN_008bdc46(this,3)(焦点收敛)→ true;越界 → false。
+bool MuxPaneGroup::activatePaneAt(int index)
+{
+	if (index < 0)                                    // @008bdd0e
+		return false;
+	const int n = paneCountEx();                      // FUN_008b9b2a
+	if (index < n) {
+		m_f38->tabBar()->setCurrentIndex(index);      // FUN_005ab5d4 @008bddxx
+		focusPaneAfterSwitch(3);                      // FUN_008bdc46(this,3)
+	}
+	return index < n;                                 // 语料同式返回
+}
+
+// === focusPaneAfterSwitch(int) ===
+// 转写 FUN_008bdc46(0028.c:1524,199B,asm 008bdc46-008bdd0e 全读):
+//   this->setFocus(reason)@008bdc54 → view = FUN_008bca9e(this,1)
+//   (= currentView(true))@008bdc61,空返 @008bdc69 →
+//   __dynamic_cast(view,011925c8→QWidget)(KitView 型栈页;两条尾
+//   @008bdcfa/@008bdcde 汇合同一 setFocus(cast,reason) 调用,空腿
+//   不可达 — currentView 已 cast 过,语料无空检)→ parent 链找
+//   011ab930(dock,本仓 MuxWindow 承接)@008bdcc7:命中 →
+//   FUN_008d9764(dock) 内层页(008d972e+008dfe24 focusWidget 收敛,
+//   KitDockFace.cpp:316 记 cited)— 内层非空 → setFocus(内层,reason),
+//   内层空 → 直返(无任何 setFocus);游走尽 → setFocus(view,reason)。
+void MuxPaneGroup::focusPaneAfterSwitch(int reason)
+{
+	setFocus(static_cast<Qt::FocusReason>(reason)); // @008bdc54
+	QWidget *view = currentView(true);              // FUN_008bca9e @008bdc61
+	if (view == nullptr)
+		return;                                     // @008bdc69
+	// cast 011925c8(KitView 型)→ QWidget 面:本仓 pane 即 QWidget*,
+	//   cast 恒真;空腿与尾腿同一 setFocus 调用(不可达,原样不设检)。
+	QWidget *page = view;
+	for (QWidget *w = page; w != nullptr; w = w->parentWidget()) {
+		if (dynamic_cast<MuxWindow *>(w) != nullptr) { // 011ab930 @008bdcc7
+			// FUN_008d9764(dock) 内层页 + setFocus(内层,reason)— cited
+			//   (008dfe24 焦点收敛腿未落);内层空腿 = 直返(语料原样,
+			//   dock 命中时不回退焦点,见 quirks #42)。
+			return;                                 // @008bdcf1/@008bdcde
+		}
+	}
+	page->setFocus(static_cast<Qt::FocusReason>(reason)); // 游走尽 @008bdcfa
+}
