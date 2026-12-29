@@ -249,8 +249,8 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 > |---|---|---|---|
 > | 1 | ~~`GrepView`~~ | 6/1191B | **已落批 510**(整类闭合,含 KitView/GrepViewConfig 壳) |
 > | 2 | `KitView` | 14/2943B max694 | 面板视图基座 |
-> | 3 | `SftpTransfer` | 11/1059B | 传输条目 |
-> | 4 | `SshAuthOperator` | 8/1026B | 认证算子 |
+> | 3 | ~~`SftpTransfer`~~ | 11/1059B | 已闭合(前批 SftpTransferFace,队列陈旧) |
+> | 4 | ~~`SshAuthOperator`~~ | 8/1026B | **已落批 511**(真身化升级;兄弟算子谓词 3 条未落) |
 > | 5 | `SftpFileSystemItem` / `LocalFileSystemItem` | 2/1217B、5/1252B | 与已落的 FileSystemItem 同族 |
 > | 6 | `GrepViewConfig` / `TerminalViewConfig` | 4/11680B、2/6005B | 配置面,函数巨大,需分面 |
 > | 7 | `MediaCenter` / `ExpectTask` / `TerminalSender` | 6/14499B、5/15741B、7/16722B | **大件**:单函数 6-8KB,需按面拆 |
@@ -310,6 +310,35 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
   0x75f3 scrollbackLines。
 - GrepView 基建模:QWidget + TextView + KitView 三基(TerminalView 判例);
   TextView 基构造 s_TextView_5c6d16(this,3,1,parent) 形参语义待对号。
+
+### 批 511:SshAuthOperator 真身化升级(队列机 + 超时管护)
+
+`src/Sessions/Transports/SshAuthOperatorFace.{h,cpp}` 由「零字段壳」升级:
+旧判读(零自有字段/ctor 内联)被勘正 —— 语料为**两级 vtable**:基 0x011a9278
+(ctor 0x0086a95e:QList +0x10 / 句柄 +0x18 / QTimer +0x20 / QElapsedTimer
++0x28)+ 派生(vt12-vt15)。
+
+| 方法 | 出处 | 状态 |
+|---|---|---|
+| ctor/dtor/队列释放 | 0x0086a95e+0x0086a9c4+0x0086a856 / 0x0086b46e+0x0086a9de | 真身 |
+| vt12/13/14 | 0x0086a760/68/70(==4 / ==-1 / (v&~2)==0) | 真身 |
+| runAuth(vt15) | 0x0086adc4(694B) | 真身(std::function/ssh 腿引用档) |
+| timerTick(QTimer::timeout 槽) | 0x0086ad30(148B) | 真身 |
+| failAll/completeFront/report/setFront/makeOp/disconnectLastError | 0x0086ab4e / 0x0086b218 / 0x0086b326 / 0x0086acc6 / 0x0086aade / 0x0086a7e4 | 真身 |
+| submit/submitData/appendContinuation/replaceContinuation | 0x0086b08a / 0x0086b0d8 / 0x0086ac68 / 0x0086b12c | 引用档 |
+
+关键取证:
+- **vt15 的 code==4 = 等待码**(asm 0x86aece:code×1000 = 超时 ms;门
+  vt12(0x86adda)实参 = code):等待 → 秒表起走,未到期 QTimer::start()
+  (0x86afa5,无参 = 预设 interval)→ 超时槽 timerTick 重试队列首项的
+  std::function;到期 → "Time out, please try again."@0xcb8571 →
+  ssh_disconnectMsg → failAll(-1)。code≠4 → 出队推进(completeFront/report)。
+- 0x40 队列项 = {a0, QVariant, 0x20 std::function 子队列, std::function
+  (0x20..0x30 + 0x30 manager), +0x38 完成回调}(dtor/completeFront 实读)。
+- QTimer 装配(FUN_0086a856):new QTimer(this) → setInterval(实参折叠待对号)
+  → connectImpl(timeout→FUN_0086ad30,type=0)。
+- 同族兄弟算子谓词(未落,7/18/6B):0x0086a93e(==-2)/ 0x0086a946
+  (==-1‖==-0x7f)/ 0x0086a958(==0)。
 
 ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
