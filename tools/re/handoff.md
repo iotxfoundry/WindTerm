@@ -253,7 +253,7 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 > | 4 | ~~`SshAuthOperator`~~ | 8/1026B | **已落批 511**(真身化升级;兄弟算子谓词 3 条未落) |
 > | 5 | `SftpFileSystemItem` / `LocalFileSystemItem` | 2/1217B、5/1252B | 与已落的 FileSystemItem 同族 |
 > | 6 | ~~`TerminalViewConfig`~~ | 2/6005B | **勘正:两条实为 SharedConfig dtor 对**(名不副实,已登记批 512);GrepViewConfig 壳已落批 510,巨型体余量见其条目 |
-> | 7 | `MediaCenter` / `ExpectTask` / `TerminalSender` | 6/14499B、5/15741B、7/16722B | **大件**:单函数 6-8KB,需按面拆 |
+> | 7 | `MediaCenter` / ~~`ExpectTask`~~ / `TerminalSender` | 6/14499B、5/15741B、7/16722B | **ExpectTask 已落批 513**(5 条全是 moc 三件套 + dtor 对,~95% 内联展开,结构登记);MediaCenter/TerminalSender 大件待分面 |
 > | 8 | `Tmux` | 11/18288B | 最大单类,留最后 |
 >
 ### 批 509:搜索引擎驱动(src/Search/ 新顶层,Grep/FileGrep 整类落地)
@@ -348,6 +348,16 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 PTR_SharedConfig_qt_metacall_011851b8,deleting 尾 operator_delete(_,0x18)。
 与 FUN_005e8f14(50B)同体异 TU(helper vs 内联展开);6KB = QMap QVariant
 树析构内联,按铁律 6 只登记结构(CTerminalConfigDtor.cpp 判例)。
+
+### 批 513:ExpectTask 登记(src/Editor/Engine/)
+
+队列「5/15741B」实为:moc 三件套(24+66+5B)+ dtor 对(7815+7831B)——
+95% 为 +0x10 规则列表逐项 QMap QVariant 树的 5 层内联消偿。
+`ExpectTask.{h,cpp}`:ctor 0x00963cf0(95B)真身(字段 +0x10 规则列表 /
++0x20=-1 / +0x28 属主 / +0x40 控制块),dtor 对结构登记(铁律 6)。
+消费点 = FUN_0092ed32(430B)= 编辑器命令 **0x753a**(链接目标注册,
+EditorEngine.cpp:1707 已锚):状态门 +0x2c0/2c8/2d0 → new ExpectTask →
+trigger_fire → 参数表 "type"==7 分支 FUN_0092e708。
 
 ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
