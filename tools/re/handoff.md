@@ -244,9 +244,10 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 > 收口判据 = dtor 出现。当前已整类闭合 21 类(见下方进度表)。
 > 下一条队列(按"能整类闭合"优先,不按体量):
 >
+>
 > | 序 | 类 | 规模 | 备注 |
 > |---|---|---|---|
-> | 1 | `Grep` / `GrepView` | 6/1135B、6/1191B | 搜索视图,信号真名可读 |
+> | 1 | `GrepView` | 6/1191B | 搜索结果视图(TextView 派生);**Grep/FileGrep 已落批 509**,此条只剩视图本体 |
 > | 2 | `KitView` | 14/2943B max694 | 面板视图基座 |
 > | 3 | `SftpTransfer` | 11/1059B | 传输条目 |
 > | 4 | `SshAuthOperator` | 8/1026B | 认证算子 |
@@ -255,6 +256,38 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 > | 7 | `MediaCenter` / `ExpectTask` / `TerminalSender` | 6/14499B、5/15741B、7/16722B | **大件**:单函数 6-8KB,需按面拆 |
 > | 8 | `Tmux` | 11/18288B | 最大单类,留最后 |
 >
+### 批 509:搜索引擎驱动(src/Search/ 新顶层,Grep/FileGrep 整类落地)
+
+新增顶层目录 `src/Search/`(CMakeLists WT_SOURCES/WT_MOC_HEADERS 已登记)。
+依据链:SearchPaneFace 信号 `searchRequest(Grep*)`(Grep 前置声明早已存在)
+→ Grep 共享配置(make_shared)→ FileGrep(QThread 驱动)→ FileScaner/DirScaner
+工人 → GrepView(结果视图,未落)。
+
+| 文件 | 类 | 真实现 | 引用档 |
+|---|---|---|---|
+| `Grep.{h,cpp}` | Grep(0x68,非 QObject,make_shared) | ctor 0x00899fba / reset 0x00899d2c | 4 个 QHash 字段(void* 承载,键值类型未定) |
+| `FileGrep.{h,cpp}` | FileGrep(QThread,0x58) | ctor 0x00896d7a / run 0x00895fea / setLeadingTrailingContext 0x00896ce6 / stop 0x00896d24 / emitFound 0x00895d8e / onFinished 0x00895e46 / dtor 0x00895bce | 行源 0x00884484/0x0088488e/0x00884972(宿主类未定名);worker 两条 functor 槽 0x00895b00/0x00895b60(依赖 0x011ab390 视图链未落) |
+| `FileScaner.{h,cpp}` | FileScaner(QThread 工人,0x30) | ctor 0x00885270 / setLeadingTrailingContext 0x00885304 / stopAndJoin 0x0088530c | run 0x00885330(2631B)、辅助 0x008852ac |
+| `DirScaner.{h,cpp}` | DirScaner(QThread 遍历,0x40) | ctor 0x008972f8 / stopAndJoin 0x00897526 | run 体、路径匹配 0x00897348(476B) |
+
+关键取证:
+- **FileScaner/DirScaner 均为 QThread 派生**(qt_metacast 实读);FileGrep 亦然
+  (0x0091a45c → QThread::qt_metacast)。
+- FileGrep ctor:DirScaner + idealThreadCount() 个 FileScaner,工人两信号
+  connectImpl **type=3 = BlockingQueuedConnection**,槽体对第 2 参
+  dynamic_cast 至 0x011ab390 视图链(0x008d2ad2/0x008d2b60 未落)。
+- run():先 `m_timer->start()`(+0x30,asm 0x896012 实证)再启动线程,
+  优先级 7 = InheritPriority;头部 tr 串实读 0xcb9919/0xcb9934/0xcb9950 +
+  "\n"@0xca995c;补行尾 "\n" = 全局指针 0x01181938(asm 实证);
+  flush 条件 = 缓冲非空且(>1000000B 或 **1000ms**(0x3e8)到期)(asm 0x89643d/44c)。
+- onFinished:cancelled → append("[User Canceled] ")(0xcb98f1,asm 0x895fb3 实证)
+  → append("[Elapsed: %1ms]".arg(m_timer->elapsed())) → emitFound → deleteLater。
+- **run() 头部 tr 的 .arg 顺序按占位语义判读**(描述符栈面顺序与其相反,
+  0x008962d4/0x008969ed 两处一致反转,判 Ghidra 栈布局系统性颠倒;
+  若后续对表有出入,先复核此处)。
+- 信号 found(QSharedPointer<QByteArray>):语料 0x10 持有体 + 0x18 引用计数
+  控制块,按共享 QByteArray 持有建模;形参类型待对号(FileScaner 两信号传 2 指针参)。
+
 > ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
 > - `ActionHandler` 的 metacall 本体 **4022B**(语料名错标成 `ActionHandler_dtor`),

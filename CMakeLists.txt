@@ -127,6 +127,7 @@ file(GLOB_RECURSE WT_SOURCES
   ${CMAKE_SOURCE_DIR}/src/Widgets/*.cpp
   ${CMAKE_SOURCE_DIR}/src/Protocols/*.cpp
   ${CMAKE_SOURCE_DIR}/src/Utility/*.cpp
+  ${CMAKE_SOURCE_DIR}/src/Search/*.cpp
   ${CMAKE_SOURCE_DIR}/src/Stubs/*.cpp
 )
 if(UNIX)
@@ -146,6 +147,7 @@ file(GLOB_RECURSE WT_MOC_HEADERS
   ${CMAKE_SOURCE_DIR}/src/Widgets/*.h
   ${CMAKE_SOURCE_DIR}/src/Protocols/*.h
   ${CMAKE_SOURCE_DIR}/src/Utility/*.h
+  ${CMAKE_SOURCE_DIR}/src/Search/*.h
   ${CMAKE_SOURCE_DIR}/src/Pty/*.h
 )
 # 只有含 Q_OBJECT 的头需要 moc
