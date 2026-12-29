@@ -4,7 +4,7 @@
     "servers": {
       "rea": {
         "type": "local",
-        "command": ["/home/pana/.bun/bin/rea", "mcp"],
+        "command": ["/home/pana/.nvm/versions/node/v22.24.0/bin/node", "/home/pana/.bun/bin/rea", "mcp"],
         "environment": {
           "GHIDRA_INSTALL_DIR": "/home/pana/tools/ghidra_12.1.4_PUBLIC",
           "JAVA_HOME": "/usr/lib/jvm/java-21-openjdk-amd64",
@@ -15,7 +15,26 @@
       "ida": {
         "type": "remote",
         "url": "http://localhost:13337/mcp"
+      },
+      "browse": {
+        "type": "remote",
+        "url": "http://localhost:0/mcp",
+        "disabled": true
+      },
+      "context7": {
+        "type": "remote",
+        "url": "http://localhost:0/mcp",
+        "disabled": true
+      },
+      "gh_grep": {
+        "type": "remote",
+        "url": "http://localhost:0/mcp",
+        "disabled": true
       }
     }
-  }
+  },
+  "permissions": [
+    { "action": "skill", "resource": "*", "effect": "deny" },
+    { "action": "skill", "resource": "opencode", "effect": "allow" }
+  ]
 }
