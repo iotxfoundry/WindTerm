@@ -247,7 +247,7 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 >
 > | 序 | 类 | 规模 | 备注 |
 > |---|---|---|---|
-> | 1 | `GrepView` | 6/1191B | 搜索结果视图(TextView 派生);**Grep/FileGrep 已落批 509**,此条只剩视图本体 |
+> | 1 | ~~`GrepView`~~ | 6/1191B | **已落批 510**(整类闭合,含 KitView/GrepViewConfig 壳) |
 > | 2 | `KitView` | 14/2943B max694 | 面板视图基座 |
 > | 3 | `SftpTransfer` | 11/1059B | 传输条目 |
 > | 4 | `SshAuthOperator` | 8/1026B | 认证算子 |
@@ -288,7 +288,30 @@ btn->setStyleSheet("QToolButton { color: %1; }".arg(s == 1 ? "red" : "green"));
 - 信号 found(QSharedPointer<QByteArray>):语料 0x10 持有体 + 0x18 引用计数
   控制块,按共享 QByteArray 持有建模;形参类型待对号(FileScaner 两信号传 2 指针参)。
 
-> ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
+> ### 批 510:GrepView 整类闭合(src/Widgets/Views/)
+
+| 文件 | 类 | 真实现 | 引用档 |
+|---|---|---|---|
+| `GrepView.{h,cpp}` | GrepView(QWidget+TextView+KitView 三基) | ctor 0x00891e22 / dtor 0x00891f46 / metacall 分发体 0x0091a058(17 case 逐条转槽)/ caretVirtualSpace 0x008914ac / scrollbackLimit 0x008915f0 / scrollbackLines 0x00891682 / 结果预置 0x00891544 | closeMessageBar、showMessageBar(s_SessionNotificationMessage_8c6f48) |
+| `KitView.{h,cpp}` | KitView(0x30,+0x100 子对象) | ctor 0x008c51e8 / dtor 0x008c5220 / activate 0x008c5d72 / close 0x008c5c16 / groupName 0x008c53f8 / isLoaded 0x008c56f2 / url 0x008c5578+vt15 / state 0x008c5534 / canClose 0x008c54e6+0x008c5522 / setTabIcon 0x008c5e24 / setTabText 0x008c5e56 / tabIcon 0x008c5e88 / tabText 0x008c5ecc / attachConfig 0x008c5afa / 组上溯 0x008c52fa / 引擎上溯 0x008c5438 / configValue 0x008c54a4 / configSet 0x008c5734 | 组腿 0x008b9b98/b9bc6/b9c18/b9c5c/bbe50/bdd52;引擎腿 0x008a067e/91b2a4/91b376/91b2ce;控制块/注销腿 |
+| `GrepViewConfig.{h,cpp}` | GrepViewConfig(0x18) | ctor 0x00891c12 | 0x00891c2c(482B)、巨型体、variantmap 存取腿 |
+
+关键取证:
+- **GrepView 全部 16 槽委托 +0x100 KitView 子对象**(metacall 分发体逐 case
+  实读);#7 path 与 #13 url 同体(KitView_vt15 → map["Url"],键 0x00cb6fcc)。
+- KitView 组上溯 0x008c52fa:dynamic_cast(KitView→QWidget)后沿
+  **QObject::parent() 链**(d_ptr+0x10)上溯至 0x011ab130(= MuxPaneGroup,
+  勘正谱系);引擎上溯 0x008c5438 目标 0x011ab390(TextView.h 记 find-engine
+  属主,类未定名)。
+- KitView 持 GrepViewConfig(+0x20 值 / +0x28 控制块,attachConfig 0x008c5afa
+  建 0x18 块 ref=0x100000001,State 置 "Normal");GrepView ctor 末步
+  `new GrepViewConfig(0x18)` + attach。
+- 三 sendEditor 命令:0x75df caretVirtualSpace / 0x75f2 scrollbackLimit /
+  0x75f3 scrollbackLines。
+- GrepView 基建模:QWidget + TextView + KitView 三基(TerminalView 判例);
+  TextView 基构造 s_TextView_5c6d16(this,3,1,parent) 形参语义待对号。
+
+### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
 > - `ActionHandler` 的 metacall 本体 **4022B**(语料名错标成 `ActionHandler_dtor`),
 >   是全仓最大的单个 metacall。
