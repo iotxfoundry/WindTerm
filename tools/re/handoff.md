@@ -413,6 +413,32 @@ ctor FUN_0087842e(2971B)前段真身(0x0087842e..0x00878600:+0x28=1、
   (activate/setTabIcon/setTabText/tabIcon/tabText → MuxPaneGroup 真身,
   形参类型由 QTabBar 腿 005ab196/005ab09e 对号 QIcon/QString)
 
+### 批 519:三车道(D/E/F)合并(2026-12-29,第二批并发车道)
+
+- 车道 D → 3241a6a9:closePane(FUN_008bbe50,763B)骨架真身(vt8 门勘正:
+  KitView_vt8 = m_b8‖flag,vt+0xa8 槽恒假 xor/ret;旧 canClose() 极性错已改);
+  **引擎链宿主定名 = KitWindow**(RTTI 0x11ab390 od 实读),新落
+  src/Editor/Engine/FindEngineLegs.{h,cpp}(engineViewVariant 0x008a067e 真身/
+  engineGroupVariant 0x0089e148 真身/三发射器签名真身,activate 体 cited
+  —— KitWindowFace 补 Q_OBJECT 前不发真信号,face 回填后须复检索引);
+  KitView::close 调用序真身化(0x008c5c16:engineViewVariant→viewClosing→
+  QWidget::close→viewRemoved→viewClosed)
+- 车道 E → c9dfbbe5:对话框 build 腿 ×8 真身(TriggerActionDialog/NameDialog
+  补段 Ok 灰显/PlaySoundWidget+wire+stateChanged/RunToolDialog wire/OneKey
+  锁定腿/PasteDialog);勘正:PasteDialogBuild 签名 (dlg) 三常量装配内置、
+  PlaySoundWidget::build 单参;跳过大件 5 个(OneKey 认证子页 1736B/
+  sshAuthTabBuild 1728B 等,待后批)
+- 车道 F → 23e935e6:5c 旧格式恢复腿 FUN_008ce8f6(1347B)真身化四段
+  (kitDockRestorePage 接线/段二直写/段三 ss restoreState/段四组循环读游);
+  **旧格式尾部差异五条定案**(单连续流无段界/组 BA=状态非名且无条件
+  restoreState/魔数 0xb9e7e614/无逆序清理/无新格式 flags 腿);勘正:现行
+  kind 分支无第三支(kind!=2 一律强制分裂);遗留:+0x48 表槽与 89f516
+  组工厂 cited(KitWindow 域)
+- 构建期遗留登记:PaneVariantCast.cpp 引用不存在的 EditorViewFace::
+  staticMetaObject(既有,收尾期处理)
+
+账面:真实现 1170 / 引用档 2387 / --audit 0 违规 / --dups 0(现取)。
+
 ### ⚠ ActionHandler → SuperCommander(终端内核,单独立项)
 >
 > - `ActionHandler` 的 metacall 本体 **4022B**(语料名错标成 `ActionHandler_dtor`),
