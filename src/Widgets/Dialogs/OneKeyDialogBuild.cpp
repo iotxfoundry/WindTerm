@@ -16,6 +16,7 @@
 
 #include "App/ThemeIcons.h"
 #include "Widgets/Dialogs/OneKeyDialogPages.h"
+#include "Widgets/Dialogs/OneKeyLockLeg.h"
 
 namespace {
 constexpr int kStretch0 = 0;
@@ -30,11 +31,6 @@ void authSubPage(void *dlg, const QString &kind)
 	Q_UNUSED(dlg);
 	Q_UNUSED(kind); // FUN_006c2170 — cited(树表/滑槽接线全在池,未转写)
 }
-
-// 0x006c4792(642B)锁定腿:masterPassword 确认(0x006c4a56 触发)后
-//   +200(C8)置位;锁/解锁两态文案(0xc9dd18 "Click the &key …" /
-//   0xc9dd68 "Click the &lock …" + 🔑/🔒 emoji + </font>)→ FUN_005d4f90(cited)。
-void applyLockState(void *dlg, bool unlocked) { Q_UNUSED(dlg); Q_UNUSED(unlocked); } // FUN_006c4792 — cited
 } // namespace
 
 // 0x006c5300(639B)真身。
@@ -56,7 +52,7 @@ void oneKeyDialogBuild(void *dlg, QLayout *layout)
 	oneKeyPageSsh(dlg, nullptr);                        // 0x006c2878 @006c5432
 	// king::oneKeyAccount 页 0x006bf160 — cited(不在本带)
 	oneKeyPageSession(dlg, nullptr);                    // 0x006c4fa0 @006c5440
-	applyLockState(dlg, false);                         // FUN_006c4792 @006c544a(=0)
+	oneKeyApplyLock(dlg, false);                        // FUN_006c4792 @006c544a(=0,真身在 OneKeyLockLeg)
 	grid->addWidget(stack, 0, 0, 1, 8);                 // @006c5454
 	grid->addWidget(lockBtn, 1, 0, 1, 6);               // @006c5467
 	grid->addWidget(box, 1, 6, 1, 2);                   // @006c547a

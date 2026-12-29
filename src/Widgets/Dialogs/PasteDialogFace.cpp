@@ -1,13 +1,16 @@
 // PasteDialogFace.cpp — PasteDialog(批 433)
 #include "Widgets/Dialogs/PasteDialogFace.h"
 
+#include "Widgets/Dialogs/PasteDialogBuild.h"
+
 // FUN_006caf18(221B,0021:58520)ctor 真身
 PasteDialogFace::PasteDialogFace(QWidget *parent)
 	: QDialog(parent, Qt::WindowFlags(0)) // @006caf18
 {
 	setWindowTitle(QStringLiteral("Paste")); // tr(0xc9df92)
 	setAttribute(Qt::WA_DeleteOnClose /*0x37*/, true);
-	wire();  // @FUN_006ca710(570B)
+	pasteDialogBuild(this); // 语料 ctor 尾段:s_king__start_6ca94a(param_1)
+	wire();                 // @FUN_006ca710(570B)
 }
 
 // FUN_006ca710(570B)接线真身(结构段)

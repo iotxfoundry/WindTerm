@@ -9,6 +9,7 @@
 #include <QLineEdit>
 #include <QJsonObject>
 #include <QRadioButton>
+#include <QTimer>
 #include <QToolButton>
 #include <QVBoxLayout>
 #include <QVariant>
@@ -88,8 +89,33 @@ RunToolDialogFace::RunToolDialogFace(QWidget *parent)
 		m_items68.append(e); // @0070803x(FUN_00708c5e 6 项)
 	for (const Entry &e : kOutputActions)
 		m_items70.append(e); // @007081c3(8 项)
-	setupUi();               // @0070839e
-	// FUN_0070716e(this)@007083a4 — cited(装配后处理体未转写)。
+	setupUi();                                 // @0070839e
+	wire();                                    // @007083a4(FUN_0070716e 真身,见下)
+}
+
+// FUN_0070716e(434B,0022.c:32129)接线真身(装配后处理体)。
+//   单Shot 尾腿 FUN_00706dd3(194B)逐句转写(asm 0x706e20..0x706e39):
+//   combo->lineEdit()->selectAll();Ok(0x400)setEnabled(currentText 非空)。
+void RunToolDialogFace::wire()
+{
+	connect(m_tool50, &QAbstractButton::clicked, this, [this]() {
+		// FUN_00706e9e(473B)文件选择腿 — cited(currentText →
+		//   QFileDialog::getOpenFileName → QDir::toNativeSeparators →
+		//   combo->lineEdit()->insert;折叠实参未逐枚回 asm)。
+	});
+	connect(m_combo40, &QComboBox::editTextChanged, this, [this](const QString &) {
+		// FUN_00706ca0(78B) — cited(编辑文本变化闭包)。
+	});
+	// 字符串面 connect:"2accepted()" → "1accept()" / "2rejected()" →
+	//   "1reject()"(sender = +0x38 盒)@0070719x/1bx。
+	connect(m_buttons38, &QDialogButtonBox::accepted, this, &QDialog::accept);
+	connect(m_buttons38, &QDialogButtonBox::rejected, this, &QDialog::reject);
+	QTimer::singleShot(0, this, [this]() {                     // FUN_00706dd3 @0070720x
+		if (QLineEdit *le = m_combo40->lineEdit())
+			le->selectAll();                                   // @00706e0x 前段
+		if (QAbstractButton *ok = m_buttons38->button(QDialogButtonBox::Ok))
+			ok->setEnabled(!m_combo40->currentText().isEmpty()); // asm:@00706e30 setne
+	});
 }
 
 // FUN_00708402(1825B,0022.c:35342)真身(键面):

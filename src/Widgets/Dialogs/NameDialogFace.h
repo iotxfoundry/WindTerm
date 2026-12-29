@@ -5,6 +5,7 @@
 class QDialogButtonBox;
 class QFormLayout;
 class QLabel;
+class SearchEditFace;
 
 // NameDialogFace — 语料 NameDialog(通用"Create <名>"输入框,批 347)。
 //
@@ -52,7 +53,7 @@ protected:
 	QString m_name38;                // +0x38
 	QDialogButtonBox *m_buttons40 = nullptr; // +0x40(0x30,0x400400)
 	QLabel *m_label48 = nullptr;     // +0x48(0x30,提示行)
-	QWidget *m_edit50 = nullptr;     // +0x50(0x70 searchEdit)
+	SearchEditFace *m_edit50 = nullptr; // +0x50(0x70 searchEdit)
 };
 
 // FUN_006bd250(242B,0021.c:50039)通用"表单加一行 + 重排 Tab 序"真身。

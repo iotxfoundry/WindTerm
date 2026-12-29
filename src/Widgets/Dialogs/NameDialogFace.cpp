@@ -8,6 +8,7 @@
 #include <QFormLayout>
 #include <QLabel>
 #include <QLayoutItem>
+#include <QLineEdit>
 #include <QVBoxLayout>
 
 // FUN_006bd7f6(319B,0021.c:50242)ctor 真身:
@@ -38,16 +39,19 @@ void NameDialogFace::build()
 	m_label48 = new QLabel(hint);                             // @006bd58b(0x30)
 
 	m_edit50 = new SearchEditFace(this);                      // @006bd5f3(0x70,searchEdit_init)
-	m_buttons40 = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel); // @006bd6xx(0x400400)
+	m_buttons40 = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel); // @006bd613(0x400400)
 	if (QAbstractButton *ok = m_buttons40->button(QDialogButtonBox::Ok))
-		ok->setText(QStringLiteral("Create"));                // tr(0xc9da96)
+		ok->setEnabled(false);                                // asm:@006bd629 xor esi → Ok 初始灰显
+	if (QAbstractButton *ok = m_buttons40->button(QDialogButtonBox::Ok))
+		ok->setText(QStringLiteral("Create"));                // tr(0xc9da96)@006bd65d
 
-	vbox->addWidget(m_label48);                               // 装配序(实参折叠)
-	vbox->addLayout(form);
-	vbox->addWidget(m_buttons40);
-	form->addRow(QStringLiteral("&Name:"), m_edit50);         // tr(0xc9da9d)
-	setLayout(vbox);                                          // @006bd7xx
-	// FUN_0075c132(0.35, 0, qApp, this)@006bd7xx — cited(窗口尺寸比例腿)
+	form->addRow(QStringLiteral("&Name:"), m_edit50);         // tr(0xc9da9d);asm:rdx=+0x50 @006bd6b6
+	vbox->addWidget(m_label48);                               // @006bd6d9
+	vbox->addLayout(form);                                    // @006bd6e3
+	vbox->addWidget(m_buttons40);                             // @006bd6ed
+	setLayout(vbox);                                          // @006bd6f7
+	// FUN_0075c132(0.35 /*0x3fd6666666666666*/, 0, qApp, this)
+	//   @006bd710 — cited(窗口尺寸比例腿)。
 }
 
 // FUN_006bd34a(449B)接线真身(结构段):
@@ -72,9 +76,13 @@ void NameDialogFace::setAcceptEnabled(bool on)
 
 void NameDialogFace::wire()
 {
-	// connect(+0x50 searchEdit 的文本变化 → 闭包 impl FUN_006bdced)@006bd34a
-	//   — 编辑器件(searchEdit_init)未建模 ⇒ cited(不发明信号面);
-	//   行为面已由 onTextChanged 承载。
+	// FUN_006bd34a(449B)第一路:@006bd36x connectImpl(+0x50,
+	//   QLineEdit::textChanged → 闭包 impl FUN_006bdced,context this)。
+	//   SearchEditFace 已建模(QLineEdit 派生)→ 信号面按语料接线。
+	connect(static_cast<QLineEdit *>(m_edit50), &QLineEdit::textChanged, this,
+	        &NameDialogFace::onTextChanged);
+	// 第二/三路:@006bd3ax/bx connectImpl(+0x40,accepted(0x1b9)/
+	//   rejected(0x1c1)→ 闭包 FUN_006b2420,method 0x1b9/0x1c1)。
 	connect(m_buttons40, &QDialogButtonBox::accepted, this, &QDialog::accept);
 	connect(m_buttons40, &QDialogButtonBox::rejected, this, &QDialog::reject);
 }

@@ -30,6 +30,7 @@ class RunToolDialogFace : public QDialog {
 public:
 	explicit RunToolDialogFace(QWidget *parent = nullptr); // ctor 00707f8e
 	void setupUi();                                        // 00707ada
+	void wire();                                           // FUN_0070716e(434B,装配后接线腿)
 
 	// FUN_00708402(1825B,0022.c:35342)命令对象构造:
 	//   文案 = +0x40 currentText();空 → 返空对象;

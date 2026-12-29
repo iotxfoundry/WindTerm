@@ -9,17 +9,18 @@ class QString;
 // 0x006c4792(dlg, unlocked):
 //   +200(C8) = unlocked;
 //   解锁(true):
-//     qt_qFindChildren(&PTR_staticMetaObject_01199bc0)遍历子件
-//       → 每子件 currentIndex() → s_terminal_expect_username_6c3eb6
-//         (dlg, idx, 无效行块)— cited(表单回填);
+//     qt_qFindChildren(QMetaObject 0x01199bc0 = ListWidgetFace,name 空,
+//       递归 1)遍历 → 每件 currentIndex()(sret local_78)→
+//       s_terminal_expect_username_6c3eb6(dlg, &idx, 无效行块)
+//       (@006c485a/68,真身转写;QList 清理 006c7220 = 语言面);
 //     标题 = tr("Click the &key to prevent further changes.") 0xc9dd18
 //       + "🔑 <font color=\"darkorange\">"(0xc9dd48)+ "</font>"(0xc9d328)
-//       → FUN_005d4f90(锁钮文本,cited);
+//       → FUN_005d4f90(锁钮文本 — cited);
 //   锁定(false):
 //     标题 = tr("Click the &lock to make changes.") 0xc9dd68
 //       + "🔒 <font color=\"darkorange\">"(0xc9dd90)+ "</font>" 同上;
-//   FUN_006c3c0e(dlg, unlocked)(653B 页使能腿,见下);
-//   按钮盒 Ok(0x400)→ setEnabled(ok 按钮 == unlocked)。
+//   FUN_006c3c0e(dlg, unlocked)(653B 页使能腿 — cited);
+//   按钮盒 Ok(0x400)→ setEnabled(asm @006c4931:movzbl 0xc8(%rbp) → esi)。
 //
 // 0x006c4a56(dlg)(227B):**点击锁钮**:
 //   +200 已解锁 → FUN_006c4792(dlg, 0) 直接锁回;

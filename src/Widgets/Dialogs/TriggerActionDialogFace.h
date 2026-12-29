@@ -16,6 +16,9 @@
 //   connect(dlg, **QDialog::finished** → 闭包 impl **FUN_0070331a**
 //     (捕获 dlg + 宿主))。
 //   第二参数(param_2,char)控制模态/父显示面(cited)。
+class TriggerActionWidgetFace;
+class SearchEditFace;
+
 class TriggerActionDialogFace : public QDialog {
 	Q_OBJECT
 public:
@@ -29,5 +32,7 @@ public:
 	void body();
 
 protected:
-	QWidget *m_body38 = nullptr; // +0x38(子件容器 = 页栈宿主)
+	QWidget *m_edit30 = nullptr; // +0x30(0x70 searchEdit,标签输入)
+	QWidget *m_body38 = nullptr; // +0x38(0x78 TriggerActionWidget,kind 6;页栈宿主)
+	QDialogButtonBox *m_box40 = nullptr; // +0x40(0x400400 Ok|Cancel)
 };
